@@ -1,6 +1,6 @@
 {
   "sourceKey": "hackernews",
-  "savedAt": "2026-11-28T19:55:51Z",
+  "savedAt": "2026-11-28T21:36:41Z",
   "label": "Hacker News 热门",
   "description": "近 7 天 HN 高互动讨论（2026-11-28，共 20 条）",
   "updateFrequency": "twice-daily",
@@ -10,7 +10,7 @@
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "description": "<a href=\"https:&#x2F;&#x2F;nvidianews.nvidia.com&#x2F;news&#x2F;nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director\" rel=\"nofollow\">https:&#x2F;&#x2F;nvidianews.nvidia.com&#x2F;news&#x2F;nvidia-board-reinstates-j...</a><p><a href=\"https:&#x2F;&#x2F;www.cnbc.com&#x2F;2026&#x2F;11&#x2F;23&#x2F;nvidia-jensen-huang-congress-trump.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnbc.com&#x2F;2026&#x2F;11&#x2F;23&#x2F;nvidia-jensen-huang-congress...</a>",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-      "score": 2861,
+      "score": 2862,
       "comments": 3833,
       "owner": "jaz",
       "published": "2026-11-23T14:00:18Z",
@@ -30,8 +30,8 @@
       "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
       "description": "See also <i>The matrix multiplication exponent is nine fourths [pdf]</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50637220\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50637220</a>",
       "url": "https://scottaaronson.blog/?p=10379",
-      "score": 2044,
-      "comments": 1889,
+      "score": 2046,
+      "comments": 1890,
       "owner": "Kotlopou",
       "published": "2026-11-25T19:11:27Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50646108"
@@ -100,8 +100,8 @@
       "title": "AI made self-hosting fun again",
       "description": "",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "score": 1142,
-      "comments": 534,
+      "score": 1143,
+      "comments": 538,
       "owner": "jlelse",
       "published": "2026-11-26T21:47:45Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50660180"
@@ -120,7 +120,7 @@
       "title": "The matrix multiplication exponent is nine fourths [pdf]",
       "description": "See also <i>Holy shit holy shit holy shit holy shit: the magnitude of what’s now happening</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50646108\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50646108</a>",
       "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-      "score": 1071,
+      "score": 1072,
       "comments": 613,
       "owner": "E-Reverance",
       "published": "2026-11-25T01:19:26Z",
@@ -157,6 +157,16 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50627340"
     },
     {
+      "title": "Farewell",
+      "description": "",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "score": 940,
+      "comments": 383,
+      "owner": "nolist_policy",
+      "published": "2026-11-28T11:42:26Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50676672"
+    },
+    {
       "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
       "description": "",
       "url": "https://buttons.joshwcomeau.com/",
@@ -165,16 +175,6 @@
       "owner": "gaurang_tandon",
       "published": "2026-11-25T03:23:07Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50638032"
-    },
-    {
-      "title": "Farewell",
-      "description": "",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "score": 889,
-      "comments": 371,
-      "owner": "nolist_policy",
-      "published": "2026-11-28T11:42:26Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50676672"
     },
     {
       "title": "What Happened to Silicon Valley?",
@@ -187,24 +187,24 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50602947"
     },
     {
-      "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "description": "",
-      "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
-      "score": 829,
-      "comments": 453,
-      "owner": "DeepLogin",
-      "published": "2026-11-24T02:27:02Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50622774"
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "score": 848,
+      "comments": 293,
+      "owner": "abedelez",
+      "published": "2026-11-28T10:37:40Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50676390"
     },
     {
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+      "title": "Audible removes download option for purchased audiobooks",
       "description": "",
-      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "score": 782,
-      "comments": 319,
-      "owner": "Retell15",
-      "published": "2026-11-22T21:01:16Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50603845"
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "score": 843,
+      "comments": 359,
+      "owner": "DeepLogin",
+      "published": "2026-11-28T11:51:27Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50676723"
     }
   ]
 }
