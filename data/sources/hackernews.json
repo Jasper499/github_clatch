@@ -1,6 +1,6 @@
 {
   "sourceKey": "hackernews",
-  "savedAt": "2026-11-29T07:10:14Z",
+  "savedAt": "2026-11-29T10:00:17Z",
   "label": "Hacker News 热门",
   "description": "近 7 天 HN 高互动讨论（2026-11-29，共 20 条）",
   "updateFrequency": "twice-daily",
@@ -21,7 +21,7 @@
       "description": "",
       "url": "https://ladybird.org/posts/alpha/",
       "score": 2474,
-      "comments": 747,
+      "comments": 748,
       "owner": "janvdberg",
       "published": "2026-11-23T16:13:12Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50614249"
@@ -50,7 +50,7 @@
       "title": "1Password Security Incident",
       "description": "",
       "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-      "score": 1714,
+      "score": 1715,
       "comments": 732,
       "owner": "lxhrstn",
       "published": "2026-11-25T17:18:26Z",
@@ -70,8 +70,8 @@
       "title": "Audible removes download option for purchased audiobooks",
       "description": "",
       "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "score": 1283,
-      "comments": 478,
+      "score": 1328,
+      "comments": 493,
       "owner": "DeepLogin",
       "published": "2026-11-28T11:51:27Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50676723"
@@ -100,11 +100,21 @@
       "title": "AI made self-hosting fun again",
       "description": "",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "score": 1150,
-      "comments": 541,
+      "score": 1151,
+      "comments": 542,
       "owner": "jlelse",
       "published": "2026-11-26T21:47:45Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50660180"
+    },
+    {
+      "title": "Farewell",
+      "description": "",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "score": 1113,
+      "comments": 427,
+      "owner": "nolist_policy",
+      "published": "2026-11-28T11:42:26Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50676672"
     },
     {
       "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
@@ -117,16 +127,6 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50606192"
     },
     {
-      "title": "Farewell",
-      "description": "",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "score": 1102,
-      "comments": 425,
-      "owner": "nolist_policy",
-      "published": "2026-11-28T11:42:26Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50676672"
-    },
-    {
       "title": "The matrix multiplication exponent is nine fourths [pdf]",
       "description": "See also <i>Holy shit holy shit holy shit holy shit: the magnitude of what’s now happening</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50646108\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50646108</a>",
       "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
@@ -135,16 +135,6 @@
       "owner": "E-Reverance",
       "published": "2026-11-25T01:19:26Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50637220"
-    },
-    {
-      "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-      "description": "",
-      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-      "score": 1043,
-      "comments": 1013,
-      "owner": "happosai",
-      "published": "2026-11-22T08:57:34Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50597612"
     },
     {
       "title": "2035 came early",
@@ -170,8 +160,8 @@
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "description": "",
       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "score": 960,
-      "comments": 375,
+      "score": 966,
+      "comments": 381,
       "owner": "abedelez",
       "published": "2026-11-28T10:37:40Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50676390"
@@ -197,10 +187,20 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50602947"
     },
     {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "description": "",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "score": 838,
+      "comments": 340,
+      "owner": "tosh",
+      "published": "2026-11-28T15:55:54Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50678901"
+    },
+    {
       "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
       "description": "",
       "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
-      "score": 829,
+      "score": 830,
       "comments": 453,
       "owner": "DeepLogin",
       "published": "2026-11-24T02:27:02Z",
