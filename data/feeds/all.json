@@ -6,148 +6,52 @@
   "description": "GitHub / HN / Weibo / Journals / Skills aggregator",
   "items": [
     {
-      "id": "weibo:https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D%23&t=31&band_rank=1&Refer=top",
-      "title": "[热搜榜] 国考多岗位无人报名",
-      "date_published": "2026-11-29T07:09:40Z"
+      "id": "hackernews:https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "title": "[Hacker News 热门] Nvidia Reinstates Jensen Huang as CEO",
+      "date_published": "2026-11-29T07:10:14Z"
     },
     {
-      "id": "weibo:https://s.weibo.com/weibo?q=TEC%20%E7%99%BD%E5%B0%8F%E7%BA%AF&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=TEC%20%E7%99%BD%E5%B0%8F%E7%BA%AF&t=31&band_rank=1&Refer=top",
-      "title": "[热搜榜] TEC 白小纯",
-      "date_published": "2026-11-29T07:09:40Z"
+      "id": "hackernews:https://ladybird.org/posts/alpha/",
+      "url": "https://ladybird.org/posts/alpha/",
+      "title": "[Hacker News 热门] Ladybird is now in alpha",
+      "date_published": "2026-11-29T07:10:14Z"
     },
     {
-      "id": "weibo:https://s.weibo.com/weibo?q=%23%E6%9D%83%E5%A8%81%E6%95%B0%E8%AF%BB%E8%A7%82%E4%B8%AD%E5%9B%BD%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%83%E5%A8%81%E6%95%B0%E8%AF%BB%E8%A7%82%E4%B8%AD%E5%9B%BD%23&t=31&band_rank=1&Refer=top",
-      "title": "[热搜榜] 权威数读观中国",
-      "date_published": "2026-11-29T07:09:40Z"
+      "id": "hackernews:https://scottaaronson.blog/?p=10379",
+      "url": "https://scottaaronson.blog/?p=10379",
+      "title": "[Hacker News 热门] Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+      "date_published": "2026-11-29T07:10:14Z"
     },
     {
-      "id": "weibo:https://s.weibo.com/weibo?q=%E8%80%81%E6%9D%BF%E8%AE%A9%E6%88%91%E5%92%8C%E5%88%86%E9%85%92%E5%99%A8%E6%BB%9A%E5%87%BA%E5%8E%BB&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%E8%80%81%E6%9D%BF%E8%AE%A9%E6%88%91%E5%92%8C%E5%88%86%E9%85%92%E5%99%A8%E6%BB%9A%E5%87%BA%E5%8E%BB&t=31&band_rank=1&Refer=top",
-      "title": "[热搜榜] 老板让我和分酒器滚出去",
-      "date_published": "2026-11-29T07:09:40Z"
+      "id": "hackernews:https://twitter.com/ylecun/status/2124550037912920090",
+      "url": "https://twitter.com/ylecun/status/2124550037912920090",
+      "title": "[Hacker News 热门] \"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+      "date_published": "2026-11-29T07:10:14Z"
     },
     {
-      "id": "weibo:https://s.weibo.com/weibo?q=%23%E6%9B%9DiG%E7%BB%99%E4%BA%86ELK%E9%A1%B6%E8%96%AA%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9DiG%E7%BB%99%E4%BA%86ELK%E9%A1%B6%E8%96%AA%23&t=31&band_rank=1&Refer=top",
-      "title": "[热搜榜] 曝iG给了ELK顶薪",
-      "date_published": "2026-11-29T07:09:40Z"
+      "id": "hackernews:https://1password.com/blog/update-on-nov-2026-security-incident",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "title": "[Hacker News 热门] 1Password Security Incident",
+      "date_published": "2026-11-29T07:10:14Z"
     },
     {
-      "id": "weibo:https://s.weibo.com/weibo?q=%E4%B9%98%E9%A3%8E2027%20%E6%96%87%E5%90%89%E5%84%BF&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%E4%B9%98%E9%A3%8E2027%20%E6%96%87%E5%90%89%E5%84%BF&t=31&band_rank=1&Refer=top",
-      "title": "[热搜榜] 乘风2027 文吉儿",
-      "date_published": "2026-11-29T07:09:40Z"
+      "id": "hackernews:https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "title": "[Hacker News 热门] Jensen Huang Reinstated as Nvidia CEO",
+      "date_published": "2026-11-29T07:10:14Z"
     },
     {
-      "id": "weibo:https://s.weibo.com/weibo?q=%23iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%23iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%23&t=31&band_rank=1&Refer=top",
-      "title": "[热搜榜] iPhoneDuo直播中爆屏",
-      "date_published": "2026-11-29T07:09:40Z"
+      "id": "hackernews:https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "title": "[Hacker News 热门] Audible removes download option for purchased audiobooks",
+      "date_published": "2026-11-29T07:10:14Z"
     },
     {
-      "id": "weibo:https://s.weibo.com/weibo?q=%23%E6%9C%80%E9%80%82%E5%90%88%E5%8E%BB%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%88%B4%E7%9A%84%E9%A1%B9%E9%93%BE%E5%87%BA%E7%8E%B0%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9C%80%E9%80%82%E5%90%88%E5%8E%BB%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%88%B4%E7%9A%84%E9%A1%B9%E9%93%BE%E5%87%BA%E7%8E%B0%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "title": "[热搜榜] 最适合去后会友期戴的项链出现了",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboRealtime:https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E4%B8%89%E5%B1%80%E4%BB%85%E8%AE%A9%E5%AF%B9%E6%89%8B%E5%BE%9710%E5%88%86&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E4%B8%89%E5%B1%80%E4%BB%85%E8%AE%A9%E5%AF%B9%E6%89%8B%E5%BE%9710%E5%88%86&t=31&band_rank=1&Refer=top",
-      "title": "[实时] 孙颖莎三局仅让对手得10分",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboRealtime:https://s.weibo.com/weibo?q=%2317%E5%85%8B%E9%87%91%E6%88%92%E6%8C%87%E6%88%B49%E4%B8%AA%E6%9C%88%E6%8E%89%E4%BA%862%E5%85%8B%E7%A6%8F%E5%AD%97%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%2317%E5%85%8B%E9%87%91%E6%88%92%E6%8C%87%E6%88%B49%E4%B8%AA%E6%9C%88%E6%8E%89%E4%BA%862%E5%85%8B%E7%A6%8F%E5%AD%97%23&t=31&band_rank=1&Refer=top",
-      "title": "[实时] 17克金戒指戴9个月掉了2克福字",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboRealtime:https://s.weibo.com/weibo?q=%23%E5%AD%98%E8%B4%B7%E6%AC%BE%E5%88%A9%E7%8E%87%E6%96%B0%E8%A7%84%E5%AF%B9%E4%BD%A0%E6%88%91%E6%9C%89%E5%93%AA%E4%BA%9B%E5%BD%B1%E5%93%8D%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%98%E8%B4%B7%E6%AC%BE%E5%88%A9%E7%8E%87%E6%96%B0%E8%A7%84%E5%AF%B9%E4%BD%A0%E6%88%91%E6%9C%89%E5%93%AA%E4%BA%9B%E5%BD%B1%E5%93%8D%23&t=31&band_rank=1&Refer=top",
-      "title": "[实时] 存贷款利率新规对你我有哪些影响",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboRealtime:https://s.weibo.com/weibo?q=%23%E6%9D%83%E5%A8%81%E6%95%B0%E8%AF%BB%E8%A7%82%E4%B8%AD%E5%9B%BD%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%83%E5%A8%81%E6%95%B0%E8%AF%BB%E8%A7%82%E4%B8%AD%E5%9B%BD%23&t=31&band_rank=1&Refer=top",
-      "title": "[实时] 权威数读观中国",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboRealtime:https://s.weibo.com/weibo?q=%E5%A5%B3%E7%94%9F%E8%B7%91%E5%85%AB%E7%99%BE%E5%90%8E%E7%96%91%E4%BC%BC%E8%84%91%E5%87%BA%E8%A1%80%E5%8E%BB%E4%B8%96&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E7%94%9F%E8%B7%91%E5%85%AB%E7%99%BE%E5%90%8E%E7%96%91%E4%BC%BC%E8%84%91%E5%87%BA%E8%A1%80%E5%8E%BB%E4%B8%96&t=31&band_rank=1&Refer=top",
-      "title": "[实时] 女生跑八百后疑似脑出血去世",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboRealtime:https://s.weibo.com/weibo?q=TEC%20%E7%99%BD%E5%B0%8F%E7%BA%AF&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=TEC%20%E7%99%BD%E5%B0%8F%E7%BA%AF&t=31&band_rank=1&Refer=top",
-      "title": "[实时] TEC 白小纯",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboRealtime:https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA&t=31&band_rank=1&Refer=top",
-      "title": "[实时] 厄尔尼诺",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboRealtime:https://s.weibo.com/weibo?q=%23%E5%88%98%E8%80%80%E6%96%87%E5%9B%9E%E5%A4%8D%E7%B2%89%E4%B8%9D%E5%8F%AB%E6%88%91%E5%B9%B2%E5%98%9B%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E8%80%80%E6%96%87%E5%9B%9E%E5%A4%8D%E7%B2%89%E4%B8%9D%E5%8F%AB%E6%88%91%E5%B9%B2%E5%98%9B%23&t=31&band_rank=1&Refer=top",
-      "title": "[实时] 刘耀文回复粉丝叫我干嘛",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboLocal:https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA&t=31&band_rank=1&Refer=top",
-      "title": "[同城] 厄尔尼诺",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboLocal:https://s.weibo.com/weibo?q=%E5%A5%B3%E7%94%9F%E6%8D%A1%E5%8D%81%E5%9B%9B%E4%B8%87%E6%88%92%E6%8C%87%E5%BD%92%E8%BF%98%E5%90%8E%E9%85%AC%E8%B0%A2%E7%BA%A0%E7%BA%B7&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E7%94%9F%E6%8D%A1%E5%8D%81%E5%9B%9B%E4%B8%87%E6%88%92%E6%8C%87%E5%BD%92%E8%BF%98%E5%90%8E%E9%85%AC%E8%B0%A2%E7%BA%A0%E7%BA%B7&t=31&band_rank=1&Refer=top",
-      "title": "[同城] 女生捡十四万戒指归还后酬谢纠纷",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboLocal:https://s.weibo.com/weibo?q=%2317%E5%85%8B%E9%87%91%E6%88%92%E6%8C%87%E6%88%B49%E4%B8%AA%E6%9C%88%E6%8E%89%E4%BA%862%E5%85%8B%E7%A6%8F%E5%AD%97%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%2317%E5%85%8B%E9%87%91%E6%88%92%E6%8C%87%E6%88%B49%E4%B8%AA%E6%9C%88%E6%8E%89%E4%BA%862%E5%85%8B%E7%A6%8F%E5%AD%97%23&t=31&band_rank=1&Refer=top",
-      "title": "[同城] 17克金戒指戴9个月掉了2克福字",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboLocal:https://s.weibo.com/weibo?q=%23%E8%A2%AB%E9%80%81%E5%85%BB%E7%94%B7%E5%AD%90%E8%B4%A8%E9%97%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E7%A9%B7%E8%BF%98%E8%A6%81%E7%94%9F%E4%BA%8C%E8%83%8E%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%A2%AB%E9%80%81%E5%85%BB%E7%94%B7%E5%AD%90%E8%B4%A8%E9%97%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E7%A9%B7%E8%BF%98%E8%A6%81%E7%94%9F%E4%BA%8C%E8%83%8E%23&t=31&band_rank=1&Refer=top",
-      "title": "[同城] 被送养男子质问为什么穷还要生二胎",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboLocal:https://s.weibo.com/weibo?q=%2350%E4%BD%99%E4%BA%BA%E6%91%98%E6%A9%98%E4%BB%85%E7%95%9910%E5%85%83%E6%9E%9C%E5%86%9C%E6%8B%92%E7%BB%9D%E5%92%8C%E8%A7%A3%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%2350%E4%BD%99%E4%BA%BA%E6%91%98%E6%A9%98%E4%BB%85%E7%95%9910%E5%85%83%E6%9E%9C%E5%86%9C%E6%8B%92%E7%BB%9D%E5%92%8C%E8%A7%A3%23&t=31&band_rank=1&Refer=top",
-      "title": "[同城] 50余人摘橘仅留10元果农拒绝和解",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboLocal:https://s.weibo.com/weibo?q=%E5%A5%B3%E7%94%9F%E8%B7%91%E5%85%AB%E7%99%BE%E5%90%8E%E7%96%91%E4%BC%BC%E8%84%91%E5%87%BA%E8%A1%80%E5%8E%BB%E4%B8%96&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E7%94%9F%E8%B7%91%E5%85%AB%E7%99%BE%E5%90%8E%E7%96%91%E4%BC%BC%E8%84%91%E5%87%BA%E8%A1%80%E5%8E%BB%E4%B8%96&t=31&band_rank=1&Refer=top",
-      "title": "[同城] 女生跑八百后疑似脑出血去世",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboLocal:https://s.weibo.com/weibo?q=%23%E8%B4%B7%E6%AC%BE%E9%80%BE%E6%9C%9F%E7%BD%9A%E6%81%AF%E4%B8%8D%E5%86%8D%E4%B8%80%E5%88%80%E5%88%87%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%B7%E6%AC%BE%E9%80%BE%E6%9C%9F%E7%BD%9A%E6%81%AF%E4%B8%8D%E5%86%8D%E4%B8%80%E5%88%80%E5%88%87%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "title": "[同城] 贷款逾期罚息不再一刀切了",
-      "date_published": "2026-11-29T07:09:40Z"
-    },
-    {
-      "id": "weiboLocal:https://s.weibo.com/weibo?q=%23%E5%AD%98%E8%B4%B7%E6%AC%BE%E5%88%A9%E7%8E%87%E6%96%B0%E8%A7%84%E5%AF%B9%E4%BD%A0%E6%88%91%E6%9C%89%E5%93%AA%E4%BA%9B%E5%BD%B1%E5%93%8D%23&t=31&band_rank=1&Refer=top",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%98%E8%B4%B7%E6%AC%BE%E5%88%A9%E7%8E%87%E6%96%B0%E8%A7%84%E5%AF%B9%E4%BD%A0%E6%88%91%E6%9C%89%E5%93%AA%E4%BA%9B%E5%BD%B1%E5%93%8D%23&t=31&band_rank=1&Refer=top",
-      "title": "[同城] 存贷款利率新规对你我有哪些影响",
-      "date_published": "2026-11-29T07:09:40Z"
+      "id": "hackernews:https://z.ai/blog/glm-5.4",
+      "url": "https://z.ai/blog/glm-5.4",
+      "title": "[Hacker News 热门] GLM-5.4: Toward generalized coding with our first loop transformer",
+      "date_published": "2026-11-29T07:10:14Z"
     }
   ]
 }
