@@ -6,100 +6,52 @@
   "description": "GitHub / HN / Weibo / Journals / Skills aggregator",
   "items": [
     {
-      "id": "github:https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "title": "[GitHub 热门新项目] trustno1-coder/VIctory-NVIDIA",
-      "date_published": "2026-11-30T09:25:14Z"
+      "id": "hackernews:https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "title": "[Hacker News 热门] Nvidia Reinstates Jensen Huang as CEO",
+      "date_published": "2026-11-30T09:25:46Z"
     },
     {
-      "id": "github:https://github.com/nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "title": "[GitHub 热门新项目] nexu-io/opengame",
-      "date_published": "2026-11-30T09:25:14Z"
+      "id": "hackernews:https://ladybird.org/posts/alpha/",
+      "url": "https://ladybird.org/posts/alpha/",
+      "title": "[Hacker News 热门] Ladybird is now in alpha",
+      "date_published": "2026-11-30T09:25:46Z"
     },
     {
-      "id": "github:https://github.com/alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "title": "[GitHub 热门新项目] alesha-pro/llm.asm",
-      "date_published": "2026-11-30T09:25:14Z"
+      "id": "hackernews:https://scottaaronson.blog/?p=10379",
+      "url": "https://scottaaronson.blog/?p=10379",
+      "title": "[Hacker News 热门] Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+      "date_published": "2026-11-30T09:25:46Z"
     },
     {
-      "id": "github:https://github.com/Reukix/Reloc",
-      "url": "https://github.com/Reukix/Reloc",
-      "title": "[GitHub 热门新项目] Reukix/Reloc",
-      "date_published": "2026-11-30T09:25:14Z"
+      "id": "hackernews:https://twitter.com/ylecun/status/2124550037912920090",
+      "url": "https://twitter.com/ylecun/status/2124550037912920090",
+      "title": "[Hacker News 热门] \"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+      "date_published": "2026-11-30T09:25:46Z"
     },
     {
-      "id": "github:https://github.com/fxceless/victory-fork",
-      "url": "https://github.com/fxceless/victory-fork",
-      "title": "[GitHub 热门新项目] fxceless/victory-fork",
-      "date_published": "2026-11-30T09:25:14Z"
+      "id": "hackernews:https://1password.com/blog/update-on-nov-2026-security-incident",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "title": "[Hacker News 热门] 1Password Security Incident",
+      "date_published": "2026-11-30T09:25:46Z"
     },
     {
-      "id": "github:https://github.com/gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "title": "[GitHub 热门新项目] gary23w/f-ck_data_brokers",
-      "date_published": "2026-11-30T09:25:14Z"
+      "id": "hackernews:https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "title": "[Hacker News 热门] Jensen Huang Reinstated as Nvidia CEO",
+      "date_published": "2026-11-30T09:25:46Z"
     },
     {
-      "id": "github:https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-      "title": "[GitHub 热门新项目] Leaf82770/windows-mica-backdrop-customizer",
-      "date_published": "2026-11-30T09:25:14Z"
+      "id": "hackernews:https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "title": "[Hacker News 热门] Audible removes download option for purchased audiobooks",
+      "date_published": "2026-11-30T09:25:46Z"
     },
     {
-      "id": "github:https://github.com/quartzdev666/windows-pdf-editor",
-      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-      "title": "[GitHub 热门新项目] quartzdev666/windows-pdf-editor",
-      "date_published": "2026-11-30T09:25:14Z"
-    },
-    {
-      "id": "githubActive:https://github.com/public-apis/public-apis",
-      "url": "https://github.com/public-apis/public-apis",
-      "title": "[GitHub 活跃项目] public-apis/public-apis",
-      "date_published": "2026-11-30T09:25:14Z"
-    },
-    {
-      "id": "githubActive:https://github.com/morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "title": "[GitHub 活跃项目] morluto/rea",
-      "date_published": "2026-11-30T09:25:14Z"
-    },
-    {
-      "id": "githubActive:https://github.com/freeCodeCamp/freeCodeCamp",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "title": "[GitHub 活跃项目] freeCodeCamp/freeCodeCamp",
-      "date_published": "2026-11-30T09:25:14Z"
-    },
-    {
-      "id": "githubActive:https://github.com/EbookFoundation/free-programming-books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "title": "[GitHub 活跃项目] EbookFoundation/free-programming-books",
-      "date_published": "2026-11-30T09:25:14Z"
-    },
-    {
-      "id": "githubActive:https://github.com/openclaw/openclaw",
-      "url": "https://github.com/openclaw/openclaw",
-      "title": "[GitHub 活跃项目] openclaw/openclaw",
-      "date_published": "2026-11-30T09:25:14Z"
-    },
-    {
-      "id": "githubActive:https://github.com/nilbuild/developer-roadmap",
-      "url": "https://github.com/nilbuild/developer-roadmap",
-      "title": "[GitHub 活跃项目] nilbuild/developer-roadmap",
-      "date_published": "2026-11-30T09:25:14Z"
-    },
-    {
-      "id": "githubActive:https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "title": "[GitHub 活跃项目] awesome-selfhosted/awesome-selfhosted",
-      "date_published": "2026-11-30T09:25:14Z"
-    },
-    {
-      "id": "githubActive:https://github.com/vinta/awesome-python",
-      "url": "https://github.com/vinta/awesome-python",
-      "title": "[GitHub 活跃项目] vinta/awesome-python",
-      "date_published": "2026-11-30T09:25:14Z"
+      "id": "hackernews:https://z.ai/blog/glm-5.4",
+      "url": "https://z.ai/blog/glm-5.4",
+      "title": "[Hacker News 热门] GLM-5.4: Toward generalized coding with our first loop transformer",
+      "date_published": "2026-11-30T09:25:46Z"
     }
   ]
 }
