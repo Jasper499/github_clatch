@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-01T043211Z",
+  "day": "2026-12-01",
+  "sourceKey": "hackernews",
+  "savedAt": "2026-12-01T04:32:11Z",
+  "label": "Hacker News 热门",
+  "description": "近 7 天 HN 高互动讨论（2026-12-01，共 20 条）",
+  "updateFrequency": "twice-daily",
+  "fetchedDate": "2026-12-01",
+  "items": [
+    {
+      "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+      "description": "See also <i>The matrix multiplication exponent is nine fourths [pdf]</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50637220\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50637220</a>",
+      "url": "https://scottaaronson.blog/?p=10379",
+      "score": 2053,
+      "comments": 1897,
+      "owner": "Kotlopou",
+      "published": "2026-11-25T19:11:27Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50646108"
+    },
+    {
+      "title": "1Password Security Incident",
+      "description": "",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "score": 1722,
+      "comments": 735,
+      "owner": "lxhrstn",
+      "published": "2026-11-25T17:18:26Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50644817"
+    },
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "description": "",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "score": 1519,
+      "comments": 562,
+      "owner": "DeepLogin",
+      "published": "2026-11-28T11:51:27Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50676723"
+    },
+    {
+      "title": "AI made self-hosting fun again",
+      "description": "",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "score": 1171,
+      "comments": 555,
+      "owner": "jlelse",
+      "published": "2026-11-26T21:47:45Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50660180"
+    },
+    {
+      "title": "Farewell",
+      "description": "",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "score": 1168,
+      "comments": 462,
+      "owner": "nolist_policy",
+      "published": "2026-11-28T11:42:26Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50676672"
+    },
+    {
+      "title": "The matrix multiplication exponent is nine fourths [pdf]",
+      "description": "See also <i>Holy shit holy shit holy shit holy shit: the magnitude of what’s now happening</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50646108\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50646108</a>",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "score": 1076,
+      "comments": 618,
+      "owner": "E-Reverance",
+      "published": "2026-11-25T01:19:26Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50637220"
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "description": "",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "score": 1050,
+      "comments": 404,
+      "owner": "tosh",
+      "published": "2026-11-28T15:55:54Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50678901"
+    },
+    {
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "description": "",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "score": 1044,
+      "comments": 350,
+      "owner": "nvmdbljstm",
+      "published": "2026-11-30T12:09:28Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50698797"
+    },
+    {
+      "title": "2035 came early",
+      "description": "",
+      "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+      "score": 1041,
+      "comments": 383,
+      "owner": "setheron",
+      "published": "2026-11-24T06:30:33Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50624497"
+    },
+    {
+      "title": "LLM agents work for their parent companies, not for you",
+      "description": "",
+      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+      "score": 1034,
+      "comments": 417,
+      "owner": "surprisetalk",
+      "published": "2026-11-24T12:40:15Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50627340"
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "description": "",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "score": 996,
+      "comments": 398,
+      "owner": "abedelez",
+      "published": "2026-11-28T10:37:40Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50676390"
+    },
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "description": "",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "score": 965,
+      "comments": 476,
+      "owner": "amaccuish",
+      "published": "2026-11-29T18:35:02Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50690685"
+    },
+    {
+      "title": "Banned from Google?",
+      "description": "",
+      "url": "https://bannedfromgoogle.com/",
+      "score": 956,
+      "comments": 439,
+      "owner": "ondas",
+      "published": "2026-11-29T23:02:27Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50693315"
+    },
+    {
+      "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
+      "description": "",
+      "url": "https://buttons.joshwcomeau.com/",
+      "score": 910,
+      "comments": 137,
+      "owner": "gaurang_tandon",
+      "published": "2026-11-25T03:23:07Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50638032"
+    },
+    {
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "description": "",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "score": 836,
+      "comments": 416,
+      "owner": "rreyes1979",
+      "published": "2026-11-30T12:24:47Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50698903"
+    },
+    {
+      "title": "Claude sabotaging ML research tasks?",
+      "description": "",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "score": 830,
+      "comments": 343,
+      "owner": "baobabKoodaa",
+      "published": "2026-11-27T08:28:08Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50664325"
+    },
+    {
+      "title": "Group chat where your AI talks behind your back",
+      "description": "",
+      "url": "https://construct22.com/",
+      "score": 741,
+      "comments": 298,
+      "owner": "utiiiD",
+      "published": "2026-11-27T06:44:34Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50663595"
+    },
+    {
+      "title": "Tell HN: Happy Thanksgiving",
+      "description": "Hopefully it’s a great day spent with your friends and family. And if it’s not, make it a great day anyway!",
+      "url": "https://news.ycombinator.com/item?id=50655664",
+      "score": 725,
+      "comments": 158,
+      "owner": "ericmay",
+      "published": "2026-11-26T14:26:54Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50655664"
+    },
+    {
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "description": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;pcUgy\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;pcUgy</a>",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+      "score": 694,
+      "comments": 554,
+      "owner": "rmason",
+      "published": "2026-11-25T21:18:02Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50647673"
+    },
+    {
+      "title": "Michael Nielsen took down his book on neural nets",
+      "description": "",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "score": 683,
+      "comments": 545,
+      "owner": "brandonb",
+      "published": "2026-11-27T19:31:01Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50670757"
+    }
+  ]
+}
