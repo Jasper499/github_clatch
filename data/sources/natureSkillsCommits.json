@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-01T01:49:28Z",
+  "savedAt": "2026-12-01T04:46:56Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "efcd39d975ef7db817c9513e91ea83f6556739eb",
+  "latestSha": "510c84db7651ee11501ba36b2eabb756571949e7",
   "items": [
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/510c84db7651ee11501ba36b2eabb756571949e7",
+      "sha": "510c84d",
+      "fullSha": "510c84db7651ee11501ba36b2eabb756571949e7",
+      "owner": "github-actions",
+      "published": "2026-12-01",
+      "label": "commit"
+    },
     {
       "title": "chore: update star history",
       "description": "chore: update star history",
@@ -143,16 +153,6 @@
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/b6559d0ac3d74ca53b191189449aa7441f9409e3",
       "sha": "b6559d0",
       "fullSha": "b6559d0ac3d74ca53b191189449aa7441f9409e3",
-      "owner": "Yuan1z0825",
-      "published": "2026-11-19",
-      "label": "commit"
-    },
-    {
-      "title": "Merge pull request #290 from DrZoggg/geo/openalex-work-bylines-g288",
-      "description": "Merge pull request #290 from DrZoggg/geo/openalex-work-bylines-g288\n\nPreserve work-specific OpenAlex bylines in search results",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/cb53f057fb11ddf93d8948671f594ed792d46477",
-      "sha": "cb53f05",
-      "fullSha": "cb53f057fb11ddf93d8948671f594ed792d46477",
       "owner": "Yuan1z0825",
       "published": "2026-11-19",
       "label": "commit"

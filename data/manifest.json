@@ -2054,6 +2054,12 @@
     ],
     "natureSkills": [
       {
+        "date": "2026-12-01T044656Z",
+        "day": "2026-12-01",
+        "savedAt": "2026-12-01T04:46:56Z",
+        "itemCount": 18
+      },
+      {
         "date": "2026-12-01T014928Z",
         "day": "2026-12-01",
         "savedAt": "2026-12-01T01:49:28Z",
@@ -2766,15 +2772,15 @@
         "day": "2026-11-01",
         "savedAt": "2026-11-01T02:20:54Z",
         "itemCount": 18
-      },
-      {
-        "date": "2026-10-31T183841Z",
-        "day": "2026-10-31",
-        "savedAt": "2026-10-31T18:38:41Z",
-        "itemCount": 18
       }
     ],
     "natureSkillsCommits": [
+      {
+        "date": "2026-12-01T044656Z",
+        "day": "2026-12-01",
+        "savedAt": "2026-12-01T04:46:56Z",
+        "itemCount": 15
+      },
       {
         "date": "2026-12-01T014928Z",
         "day": "2026-12-01",
@@ -3487,12 +3493,6 @@
         "date": "2026-11-01T022054Z",
         "day": "2026-11-01",
         "savedAt": "2026-11-01T02:20:54Z",
-        "itemCount": 15
-      },
-      {
-        "date": "2026-10-31T183841Z",
-        "day": "2026-10-31",
-        "savedAt": "2026-10-31T18:38:41Z",
         "itemCount": 15
       }
     ],
@@ -7107,7 +7107,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-01T04:39:24Z",
+  "updatedAt": "2026-12-01T04:46:56Z",
   "search": {
     "github": [
       {
@@ -7291,35 +7291,25 @@
     "natureSkills": [
       {
         "month": "2026-12",
-        "items": 18,
-        "bytes": 9045
+        "items": 36,
+        "bytes": 18088
       },
       {
         "month": "2026-11",
         "items": 2124,
         "bytes": 1067076
-      },
-      {
-        "month": "2026-10",
-        "items": 18,
-        "bytes": 9045
       }
     ],
     "natureSkillsCommits": [
       {
         "month": "2026-12",
-        "items": 15,
-        "bytes": 5464
+        "items": 30,
+        "bytes": 10783
       },
       {
         "month": "2026-11",
         "items": 1755,
         "bytes": 760973
-      },
-      {
-        "month": "2026-10",
-        "items": 15,
-        "bytes": 8467
       }
     ],
     "scientificSkills": [

@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-01T04:39:24Z",
+  "updatedAt": "2026-12-01T04:46:56Z",
   "periodDays": 7,
   "weekLabel": "2026-11-23 ~ 2026-11-30",
   "githubUpdatedAt": "2026-11-30T09:25:14Z",
   "hackernewsUpdatedAt": "2026-12-01T04:32:11Z",
   "weiboUpdatedAt": "2026-12-01T01:48:41Z",
   "journalsUpdatedAt": "2026-12-01T04:39:24Z",
-  "natureSkillsUpdatedAt": "2026-12-01T01:49:28Z",
+  "natureSkillsUpdatedAt": "2026-12-01T04:46:56Z",
   "scientificSkillsUpdatedAt": "2026-11-30T12:17:38Z",
-  "natureSkillsLatestSha": "efcd39d975ef7db817c9513e91ea83f6556739eb",
+  "natureSkillsLatestSha": "510c84db7651ee11501ba36b2eabb756571949e7",
   "scientificSkillsLatestSha": "4c84072e38c381581b8217a314211d24cc20a4d3",
   "catalog": [
     {
@@ -155,10 +155,10 @@
     },
     "natureSkills": {
       "label": "Skills 清单",
-      "description": "跟踪 Yuan1z0825/nature-skills：共 17 个技能（最近同步 2026-11-28）",
+      "description": "跟踪 Yuan1z0825/nature-skills：共 17 个技能（最近同步 2026-12-01）",
       "updateFrequency": "daily",
       "repo": "Yuan1z0825/nature-skills",
-      "latestSha": "efcd39d975ef7db817c9513e91ea83f6556739eb",
+      "latestSha": "510c84db7651ee11501ba36b2eabb756571949e7",
       "itemCount": 18
     },
     "natureSkillsCommits": {
@@ -166,7 +166,7 @@
       "description": "最近 15 条提交动态",
       "updateFrequency": "daily",
       "repo": "Yuan1z0825/nature-skills",
-      "latestSha": "efcd39d975ef7db817c9513e91ea83f6556739eb",
+      "latestSha": "510c84db7651ee11501ba36b2eabb756571949e7",
       "itemCount": 15
     },
     "scientificSkills": {
@@ -207,7 +207,7 @@
       "itemCount": 20
     }
   },
-  "generatedAt": "2026-12-01T04:39:24Z",
+  "generatedAt": "2026-12-01T04:46:56Z",
   "journalsPeriod": "2026-10-17 ~ 2026-12-01",
   "chinaDailyUpdatedAt": "2026-11-30T12:59:29Z"
 }
