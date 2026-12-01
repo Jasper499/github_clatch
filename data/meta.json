@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T16:36:34Z",
+  "updatedAt": "2026-12-01T18:16:34Z",
   "periodDays": 7,
   "weekLabel": "2026-11-23 ~ 2026-11-30",
   "githubUpdatedAt": "2026-11-30T09:25:14Z",
   "hackernewsUpdatedAt": "2026-12-01T04:32:11Z",
   "weiboUpdatedAt": "2026-12-01T16:36:34Z",
-  "journalsUpdatedAt": "2026-12-01T04:39:24Z",
+  "journalsUpdatedAt": "2026-12-01T18:16:34Z",
   "natureSkillsUpdatedAt": "2026-12-01T04:46:56Z",
   "scientificSkillsUpdatedAt": "2026-12-01T05:02:08Z",
   "natureSkillsLatestSha": "510c84db7651ee11501ba36b2eabb756571949e7",
@@ -149,9 +149,9 @@
     },
     "media": {
       "label": "Medical Image Analysis",
-      "description": "近 45 天 MedIA 期刊 MRI 相关论文（2026-10-17 ~ 2026-12-01，共 13 篇，本地已存 OA PDF 1 篇）",
+      "description": "近 45 天 MedIA 期刊 MRI 相关论文（2026-10-17 ~ 2026-12-01，共 12 篇，本地已存 OA PDF 1 篇）",
       "updateFrequency": "biweekly",
-      "itemCount": 13
+      "itemCount": 12
     },
     "natureSkills": {
       "label": "Skills 清单",
@@ -207,7 +207,7 @@
       "itemCount": 20
     }
   },
-  "generatedAt": "2026-12-01T16:36:34Z",
+  "generatedAt": "2026-12-01T18:16:34Z",
   "journalsPeriod": "2026-10-17 ~ 2026-12-01",
   "chinaDailyUpdatedAt": "2026-12-01T05:02:58Z"
 }

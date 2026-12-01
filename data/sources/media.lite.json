@@ -1,8 +1,8 @@
 {
   "sourceKey": "media",
-  "savedAt": "2026-12-01T04:39:24Z",
+  "savedAt": "2026-12-01T18:16:34Z",
   "label": "Medical Image Analysis",
-  "description": "近 45 天 MedIA 期刊 MRI 相关论文（2026-10-17 ~ 2026-12-01，共 13 篇，本地已存 OA PDF 1 篇）",
+  "description": "近 45 天 MedIA 期刊 MRI 相关论文（2026-10-17 ~ 2026-12-01，共 12 篇，本地已存 OA PDF 1 篇）",
   "updateFrequency": "biweekly",
   "items": [
     {
@@ -20,20 +20,6 @@
       "pdfSourceUrl": "https://doi.org/10.1016/j.media.2026.104376"
     },
     {
-      "title": "ISLES’24: Final stroke infarct prediction with multimodal imaging and clinical data. Where do we stand?",
-      "description": "Accurate estimation of brain infarction (i.e., irreversibly damaged tissue) is critical for guiding treatment decisions in acute ischemic stroke. Reliable infarct prediction informs key clinical interventions, including the need for patient transfer to comprehensive stroke centers, the potential benefit of additional r…",
-      "url": "https://doi.org/10.1016/j.media.2026.104362",
-      "doi": "10.1016/j.media.2026.104362",
-      "authors": "Ezequiel de la Rosa, Ruisheng Su, Mauricio Reyes, Evamaria O. Riedel, et al.",
-      "published": "2027-02-01",
-      "journal": "MedIA",
-      "owner": "MedIA",
-      "isOpenAccess": true,
-      "pdfAvailable": false,
-      "pdfUrl": null,
-      "pdfSourceUrl": "https://www.sciencedirect.com/science/article/pii/S1361841526004317/pdf"
-    },
-    {
       "title": "Dual-domain regularized deep unrolled MR fingerprinting reconstruction using structural and spatial constraints",
       "description": "Magnetic resonance fingerprinting (MRF) is a promising quantitative imaging technique for simultaneous multi-parametric tissue characterization. Existing MRF reconstruction methods primarily rely on characteristics of the matricized/tensorized MRF data. However, the underlying nonlinear structural information in the fi…",
       "url": "https://doi.org/10.1016/j.media.2026.104405",
@@ -46,6 +32,20 @@
       "pdfAvailable": false,
       "pdfUrl": null,
       "pdfSourceUrl": ""
+    },
+    {
+      "title": "ISLES’24: Final stroke infarct prediction with multimodal imaging and clinical data. Where do we stand?",
+      "description": "Accurate estimation of brain infarction (i.e., irreversibly damaged tissue) is critical for guiding treatment decisions in acute ischemic stroke. Reliable infarct prediction informs key clinical interventions, including the need for patient transfer to comprehensive stroke centers, the potential benefit of additional r…",
+      "url": "https://doi.org/10.1016/j.media.2026.104362",
+      "doi": "10.1016/j.media.2026.104362",
+      "authors": "Ezequiel de la Rosa, Ruisheng Su, Mauricio Reyes, Evamaria O. Riedel, et al.",
+      "published": "2027-02-01",
+      "journal": "MedIA",
+      "owner": "MedIA",
+      "isOpenAccess": true,
+      "pdfAvailable": false,
+      "pdfUrl": null,
+      "pdfSourceUrl": "https://www.sciencedirect.com/science/article/pii/S1361841526004317/pdf"
     },
     {
       "title": "Axonal signal fraction imaging from diffusion MRI",
@@ -172,20 +172,6 @@
       "pdfAvailable": false,
       "pdfUrl": null,
       "pdfSourceUrl": ""
-    },
-    {
-      "title": "Multi-center validation of DeSURVAE for meningioma tumor segmentation on contrast-enhanced MRI: robustness, domain shift, and performance confounders",
-      "description": "Automated meningioma segmentation methods have often reported strong benchmark performance, yet real-world deployment remains constrained by domain shift across sites, heterogeneous imaging protocols, and persistent failure on small lesions. Here, we present a large-scale, multi-center validation of DeSURVAE, our BraTS…",
-      "url": "https://doi.org/10.1016/j.media.2026.104408",
-      "doi": "10.1016/j.media.2026.104408",
-      "authors": "Nima Sadeghzadeh, Jason A. Correia, Samantha J. Holdsworth, Jiantao Shen, et al.",
-      "published": "2027-02-01",
-      "journal": "MedIA",
-      "owner": "MedIA",
-      "isOpenAccess": true,
-      "pdfAvailable": false,
-      "pdfUrl": null,
-      "pdfSourceUrl": "https://doi.org/10.1016/j.media.2026.104408"
     }
   ]
 }
