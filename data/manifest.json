@@ -3498,6 +3498,12 @@
     ],
     "scientificSkills": [
       {
+        "date": "2026-12-01T050209Z",
+        "day": "2026-12-01",
+        "savedAt": "2026-12-01T05:02:09Z",
+        "itemCount": 178
+      },
+      {
         "date": "2026-12-01T044744Z",
         "day": "2026-12-01",
         "savedAt": "2026-12-01T04:47:44Z",
@@ -4210,15 +4216,15 @@
         "day": "2026-11-01",
         "savedAt": "2026-11-01T02:41:05Z",
         "itemCount": 178
-      },
-      {
-        "date": "2026-10-31T184430Z",
-        "day": "2026-10-31",
-        "savedAt": "2026-10-31T18:44:30Z",
-        "itemCount": 178
       }
     ],
     "scientificSkillsCommits": [
+      {
+        "date": "2026-12-01T050209Z",
+        "day": "2026-12-01",
+        "savedAt": "2026-12-01T05:02:09Z",
+        "itemCount": 15
+      },
       {
         "date": "2026-12-01T044744Z",
         "day": "2026-12-01",
@@ -4931,12 +4937,6 @@
         "date": "2026-11-01T024105Z",
         "day": "2026-11-01",
         "savedAt": "2026-11-01T02:41:05Z",
-        "itemCount": 15
-      },
-      {
-        "date": "2026-10-31T184431Z",
-        "day": "2026-10-31",
-        "savedAt": "2026-10-31T18:44:31Z",
         "itemCount": 15
       }
     ],
@@ -7107,7 +7107,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-01T04:47:44Z",
+  "updatedAt": "2026-12-01T05:02:09Z",
   "search": {
     "github": [
       {
@@ -7315,35 +7315,25 @@
     "scientificSkills": [
       {
         "month": "2026-12",
-        "items": 178,
-        "bytes": 99464
+        "items": 356,
+        "bytes": 198926
       },
       {
         "month": "2026-11",
         "items": 21004,
         "bytes": 11736518
-      },
-      {
-        "month": "2026-10",
-        "items": 178,
-        "bytes": 99464
       }
     ],
     "scientificSkillsCommits": [
       {
         "month": "2026-12",
-        "items": 15,
-        "bytes": 6871
+        "items": 30,
+        "bytes": 13740
       },
       {
         "month": "2026-11",
         "items": 1770,
         "bytes": 831317
-      },
-      {
-        "month": "2026-10",
-        "items": 15,
-        "bytes": 7689
       }
     ],
     "weiboRealtime": [
