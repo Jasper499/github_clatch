@@ -1,8 +1,8 @@
 {
   "sourceKey": "media",
-  "savedAt": "2026-11-15T08:32:14Z",
+  "savedAt": "2026-12-01T04:39:24Z",
   "label": "Medical Image Analysis",
-  "description": "近 45 天 MedIA 期刊 MRI 相关论文（2026-10-01 ~ 2026-11-15，共 11 篇，本地已存 OA PDF 1 篇）",
+  "description": "近 45 天 MedIA 期刊 MRI 相关论文（2026-10-17 ~ 2026-12-01，共 13 篇，本地已存 OA PDF 1 篇）",
   "updateFrequency": "biweekly",
   "items": [
     {
@@ -34,6 +34,34 @@
       "pdfSourceUrl": "https://www.sciencedirect.com/science/article/pii/S1361841526004317/pdf"
     },
     {
+      "title": "Dual-domain regularized deep unrolled MR fingerprinting reconstruction using structural and spatial constraints",
+      "description": "Magnetic resonance fingerprinting (MRF) is a promising quantitative imaging technique for simultaneous multi-parametric tissue characterization. Existing MRF reconstruction methods primarily rely on characteristics of the matricized/tensorized MRF data. However, the underlying nonlinear structural information in the fi…",
+      "url": "https://doi.org/10.1016/j.media.2026.104405",
+      "doi": "10.1016/j.media.2026.104405",
+      "authors": "Peng Li, Yuping Ji, Yue Hu",
+      "published": "2027-02-01",
+      "journal": "MedIA",
+      "owner": "MedIA",
+      "isOpenAccess": false,
+      "pdfAvailable": false,
+      "pdfUrl": null,
+      "pdfSourceUrl": ""
+    },
+    {
+      "title": "Axonal signal fraction imaging from diffusion MRI",
+      "description": "Axonal loss is a hallmark of a wide range of brain diseases and has motivated the development of diffusion magnetic resonance imaging (dMRI) methods for estimating the axonal signal fraction (ASF), a quantity proportional to the axonal volume fraction within a voxel. Most existing approaches rely on multi-compartment m…",
+      "url": "https://doi.org/10.1016/j.media.2026.104398",
+      "doi": "10.1016/j.media.2026.104398",
+      "authors": "Thina L. Thøgersen, Mario Corral-Bolaños, Tim B. Dyrby, Marco Pizzolato",
+      "published": "2027-02-01",
+      "journal": "MedIA",
+      "owner": "MedIA",
+      "isOpenAccess": true,
+      "pdfAvailable": false,
+      "pdfUrl": null,
+      "pdfSourceUrl": "https://doi.org/10.1016/j.media.2026.104398"
+    },
+    {
       "title": "ContextMRI: Enhancing compressed sensing MRI through metadata conditioning",
       "description": "Compressed sensing MRI seeks to accelerate MRI acquisition processes by sampling fewer k-space measurements and then reconstructing the missing data algorithmically. The success of these approaches often relies on strong priors or learned statistical models. While recent diffusion model-based priors have shown great po…",
       "url": "https://doi.org/10.1016/j.media.2026.104353",
@@ -60,6 +88,48 @@
       "pdfAvailable": false,
       "pdfUrl": null,
       "pdfSourceUrl": "https://www.sciencedirect.com/science/article/pii/S1361841526004329/pdf"
+    },
+    {
+      "title": "Unsupervised denoising of diffusion-weighted images with bias and variance corrected noise modeling",
+      "description": "MedIA · 2027-02-01",
+      "url": "https://doi.org/10.1016/j.media.2026.104392",
+      "doi": "10.1016/j.media.2026.104392",
+      "authors": "Jine Xie, Zhicheng Zhang, Yunwei Chen, Yanqiu Feng, et al.",
+      "published": "2027-02-01",
+      "journal": "MedIA",
+      "owner": "MedIA",
+      "isOpenAccess": false,
+      "pdfAvailable": false,
+      "pdfUrl": null,
+      "pdfSourceUrl": ""
+    },
+    {
+      "title": "LifespanFix: Semi-supervised cortical correction across the human lifespan",
+      "description": "Accurate characterization of the cerebral cortex in brain magnetic resonance imaging (MRI) is essential for reliable morphometric analyses across the human lifespan. However, the cortex's thin and highly convoluted architecture, together with imaging artifacts, frequently introduces topological and anatomical defects i…",
+      "url": "https://doi.org/10.1016/j.media.2026.104389",
+      "doi": "10.1016/j.media.2026.104389",
+      "authors": "Tong Wang, Yue Sun, Limei Wang, Gang Li, et al.",
+      "published": "2027-02-01",
+      "journal": "MedIA",
+      "owner": "MedIA",
+      "isOpenAccess": true,
+      "pdfAvailable": false,
+      "pdfUrl": null,
+      "pdfSourceUrl": "https://www.sciencedirect.com/science/article/pii/S1361841526004585/pdf"
+    },
+    {
+      "title": "DAF: Deterministic affinity-guided latent flow for flexible many-to-many multiphase liver MRI synthesis",
+      "description": "Dynamic contrast-enhanced magnetic resonance imaging (DCE-MRI) provides a crucial basis for diagnosing focal liver lesions (FLLs) by quantifying liver hemodynamics. However, its clinical application is constrained by the safety risks of gadolinium-based contrast agents (e.g., allergic reactions and gadolinium depositio…",
+      "url": "https://doi.org/10.1016/j.media.2026.104402",
+      "doi": "10.1016/j.media.2026.104402",
+      "authors": "Shunjie Dong, Yulin Pu, Zhehan Shen, Xueyang Zou, et al.",
+      "published": "2027-02-01",
+      "journal": "MedIA",
+      "owner": "MedIA",
+      "isOpenAccess": false,
+      "pdfAvailable": false,
+      "pdfUrl": null,
+      "pdfSourceUrl": ""
     },
     {
       "title": "Ensemble-based uncertainty enables large-scale 3D segmentation quality control in population imaging",
@@ -104,60 +174,18 @@
       "pdfSourceUrl": ""
     },
     {
-      "title": "UPER: A Unified Polyhedral Representation for universal multi-dimensional diffusion MRI image modeling",
-      "description": "Medical computer vision presents unique challenges compared to natural images, largely due to the high dimensionality of the data (e.g., 3D and 4D imaging) and limited training samples. Certain medical imaging modalities, such as Diffusion-weighted Magnetic Resonance Imaging (dMRI) - a critical tool for examining brain…",
-      "url": "https://doi.org/10.1016/j.media.2026.104336",
-      "doi": "10.1016/j.media.2026.104336",
-      "authors": "Tianyuan Yao, Zhiyuan Li, Michael E. Kim, Chenyu Gao, et al.",
-      "published": "2027-01-01",
+      "title": "Multi-center validation of DeSURVAE for meningioma tumor segmentation on contrast-enhanced MRI: robustness, domain shift, and performance confounders",
+      "description": "Automated meningioma segmentation methods have often reported strong benchmark performance, yet real-world deployment remains constrained by domain shift across sites, heterogeneous imaging protocols, and persistent failure on small lesions. Here, we present a large-scale, multi-center validation of DeSURVAE, our BraTS…",
+      "url": "https://doi.org/10.1016/j.media.2026.104408",
+      "doi": "10.1016/j.media.2026.104408",
+      "authors": "Nima Sadeghzadeh, Jason A. Correia, Samantha J. Holdsworth, Jiantao Shen, et al.",
+      "published": "2027-02-01",
       "journal": "MedIA",
       "owner": "MedIA",
       "isOpenAccess": true,
       "pdfAvailable": false,
       "pdfUrl": null,
-      "pdfSourceUrl": "https://www.sciencedirect.com/science/article/pii/S1361841526004056/pdf"
-    },
-    {
-      "title": "MoRe-3DGSMR: Motion-resolved reconstruction framework for free-breathing pulmonary MRI based on 3D Gaussian representation",
-      "description": "MedIA · 2027-01-01",
-      "url": "https://doi.org/10.1016/j.media.2026.104326",
-      "doi": "10.1016/j.media.2026.104326",
-      "authors": "Tengya Peng, Ruyi Zha, Qing Zou",
-      "published": "2027-01-01",
-      "journal": "MedIA",
-      "owner": "MedIA",
-      "isOpenAccess": false,
-      "pdfAvailable": false,
-      "pdfUrl": null,
-      "pdfSourceUrl": ""
-    },
-    {
-      "title": "Multi-contrast MRI acceleration via post-reconstruction fusion",
-      "description": "Magnetic Resonance Imaging (MRI) is the gold standard for neuroimaging, yet routine brain protocols require multiple high-resolution 3D contrasts (e.g., T1, T2, and T2-FLAIR), resulting in long scan times. Many deep-learning acceleration methods assume access to raw k-space and rely on non-Cartesian trajectories or pse…",
-      "url": "https://doi.org/10.1016/j.media.2026.104297",
-      "doi": "10.1016/j.media.2026.104297",
-      "authors": "Alexander Nazarov, Nahum Kiryati, Dani Roizen, Ariel Kerpel, et al.",
-      "published": "2027-01-01",
-      "journal": "MedIA",
-      "owner": "MedIA",
-      "isOpenAccess": true,
-      "pdfAvailable": false,
-      "pdfUrl": null,
-      "pdfSourceUrl": "https://www.sciencedirect.com/science/article/pii/S136184152600366X/pdf"
-    },
-    {
-      "title": "A unified and domain-robust framework enables controllable multimodal brain MRI synthesis",
-      "description": "Multimodal magnetic resonance image (MRI) synthesis can shorten examinations, reduce cost, and furnish contrasts that are difficult or impossible to acquire, but current models remain hard to control and brittle to shifts in scanner, protocol, and pathology. We present a unified, domain-robust synthesis framework that …",
-      "url": "https://doi.org/10.1016/j.media.2026.104348",
-      "doi": "10.1016/j.media.2026.104348",
-      "authors": "Haoye Zheng, Zhen Xing, Liuhong Zhu, Jianfeng Bao, et al.",
-      "published": "2027-01-01",
-      "journal": "MedIA",
-      "owner": "MedIA",
-      "isOpenAccess": false,
-      "pdfAvailable": false,
-      "pdfUrl": null,
-      "pdfSourceUrl": ""
+      "pdfSourceUrl": "https://doi.org/10.1016/j.media.2026.104408"
     }
   ]
 }
