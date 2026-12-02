@@ -1,80 +1,90 @@
 {
   "sourceKey": "weiboLocal",
-  "savedAt": "2026-12-02T02:04:47Z",
+  "savedAt": "2026-12-02T14:08:23Z",
   "label": "同城",
-  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-02，共 7 条，约每 6 小时更新）",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-02，共 8 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
   "fetchedDate": "2026-12-02",
   "items": [
     {
-      "title": "中国46项非遗位居世界第一",
+      "title": "残疾人是社会大家庭平等成员",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD46%E9%A1%B9%E9%9D%9E%E9%81%97%E4%BD%8D%E5%B1%85%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%23&t=31&band_rank=1&Refer=top",
-      "score": 1057954,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AE%8B%E7%96%BE%E4%BA%BA%E6%98%AF%E7%A4%BE%E4%BC%9A%E5%A4%A7%E5%AE%B6%E5%BA%AD%E5%B9%B3%E7%AD%89%E6%88%90%E5%91%98%23&t=31&band_rank=1&Refer=top",
+      "score": 792724,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796129422
+      "onboardTime": 1796214081
     },
     {
-      "title": "工作人员解释乳腺彩超为何配备男医生",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E8%A7%A3%E9%87%8A%E4%B9%B3%E8%85%BA%E5%BD%A9%E8%B6%85%E4%B8%BA%E4%BD%95%E9%85%8D%E5%A4%87%E7%94%B7%E5%8C%BB%E7%94%9F%23&t=31&band_rank=1&Refer=top",
-      "score": 438158,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796150835
-    },
-    {
-      "title": "哈尔滨一初中2026级新生仅3人",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E5%B0%94%E6%BB%A8%E4%B8%80%E5%88%9D%E4%B8%AD2026%E7%BA%A7%E6%96%B0%E7%94%9F%E4%BB%853%E4%BA%BA%23&t=31&band_rank=1&Refer=top",
-      "score": 424015,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796140939
-    },
-    {
-      "title": "深圳博主四套房全缩水",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E6%B7%B1%E5%9C%B3%E5%8D%9A%E4%B8%BB%E5%9B%9B%E5%A5%97%E6%88%BF%E5%85%A8%E7%BC%A9%E6%B0%B4&t=31&band_rank=1&Refer=top",
-      "score": 387145,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796171064
-    },
-    {
-      "title": "女童被陌生男子搂肩乘务员敏锐带离",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E8%A2%AB%E9%99%8C%E7%94%9F%E7%94%B7%E5%AD%90%E6%90%82%E8%82%A9%E4%B9%98%E5%8A%A1%E5%91%98%E6%95%8F%E9%94%90%E5%B8%A6%E7%A6%BB%23&t=31&band_rank=1&Refer=top",
-      "score": 374953,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796168722
-    },
-    {
-      "title": "香港红磡突发名表劫案",
+      "title": "张雪峰女儿模仿父亲手势与郑大合影",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%A6%99%E6%B8%AF%E7%BA%A2%E7%A3%A1%E7%AA%81%E5%8F%91%E5%90%8D%E8%A1%A8%E5%8A%AB%E6%A1%88%23&t=31&band_rank=1&Refer=top",
-      "score": 268154,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%A5%B3%E5%84%BF%E6%A8%A1%E4%BB%BF%E7%88%B6%E4%BA%B2%E6%89%8B%E5%8A%BF%E4%B8%8E%E9%83%91%E5%A4%A7%E5%90%88%E5%BD%B1%23&t=31&band_rank=1&Refer=top",
+      "score": 480254,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1796175201
+      "onboardTime": 1796215941
     },
     {
-      "title": "女儿拒生3胎父亲称晚年没盼头",
+      "title": "智力1岁长相甜美女孩母亲担心以后",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%99%BA%E5%8A%9B1%E5%B2%81%E9%95%BF%E7%9B%B8%E7%94%9C%E7%BE%8E%E5%A5%B3%E5%AD%A9%E6%AF%8D%E4%BA%B2%E6%8B%85%E5%BF%83%E4%BB%A5%E5%90%8E%23&t=31&band_rank=1&Refer=top",
+      "score": 459875,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796219360
+    },
+    {
+      "title": "广东明确拟推动延长婚假",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BF%E4%B8%9C%E6%98%8E%E7%A1%AE%E6%8B%9F%E6%8E%A8%E5%8A%A8%E5%BB%B6%E9%95%BF%E5%A9%9A%E5%81%87%23&t=31&band_rank=1&Refer=top",
+      "score": 459283,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796219061
+    },
+    {
+      "title": "智力1岁女孩妈妈患肾病无法再生育",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%84%BF%E6%8B%92%E7%94%9F3%E8%83%8E%E7%88%B6%E4%BA%B2%E7%A7%B0%E6%99%9A%E5%B9%B4%E6%B2%A1%E7%9B%BC%E5%A4%B4%23&t=31&band_rank=1&Refer=top",
-      "score": 191344,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%99%BA%E5%8A%9B1%E5%B2%81%E5%A5%B3%E5%AD%A9%E5%A6%88%E5%A6%88%E6%82%A3%E8%82%BE%E7%97%85%E6%97%A0%E6%B3%95%E5%86%8D%E7%94%9F%E8%82%B2%23&t=31&band_rank=1&Refer=top",
+      "score": 449340,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796152394
+      "onboardTime": 1796214620
+    },
+    {
+      "title": "天使面容蓝妮妮康复10年决定放弃",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E4%BD%BF%E9%9D%A2%E5%AE%B9%E8%93%9D%E5%A6%AE%E5%A6%AE%E5%BA%B7%E5%A4%8D10%E5%B9%B4%E5%86%B3%E5%AE%9A%E6%94%BE%E5%BC%83%23&t=31&band_rank=1&Refer=top",
+      "score": 440262,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796214922
+    },
+    {
+      "title": "患艾滋男子赤膊拍照被健身房退卡",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%82%A3%E8%89%BE%E6%BB%8B%E7%94%B7%E5%AD%90%E8%B5%A4%E8%86%8A%E6%8B%8D%E7%85%A7%E8%A2%AB%E5%81%A5%E8%BA%AB%E6%88%BF%E9%80%80%E5%8D%A1%23&t=31&band_rank=1&Refer=top",
+      "score": 438230,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796204600
+    },
+    {
+      "title": "男子自诊糖尿病买胰岛素注射进ICU",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E8%87%AA%E8%AF%8A%E7%B3%96%E5%B0%BF%E7%97%85%E4%B9%B0%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%B3%A8%E5%B0%84%E8%BF%9BICU%23&t=31&band_rank=1&Refer=top",
+      "score": 436918,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796220082
     }
   ]
 }
