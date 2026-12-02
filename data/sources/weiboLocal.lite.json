@@ -1,120 +1,80 @@
 {
   "sourceKey": "weiboLocal",
-  "savedAt": "2026-12-01T16:36:34Z",
+  "savedAt": "2026-12-02T02:04:47Z",
   "label": "同城",
-  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-01，共 11 条，约每 6 小时更新）",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-02，共 7 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
-  "fetchedDate": "2026-12-01",
+  "fetchedDate": "2026-12-02",
   "items": [
     {
       "title": "中国46项非遗位居世界第一",
       "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD46%E9%A1%B9%E9%9D%9E%E9%81%97%E4%BD%8D%E5%B1%85%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%23&t=31&band_rank=1&Refer=top",
-      "score": 473631,
+      "score": 1057954,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
       "onboardTime": 1796129422
     },
     {
-      "title": "湖南首例艾滋病感染者现状",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E9%A6%96%E4%BE%8B%E8%89%BE%E6%BB%8B%E7%97%85%E6%84%9F%E6%9F%93%E8%80%85%E7%8E%B0%E7%8A%B6%23&t=31&band_rank=1&Refer=top",
-      "score": 184328,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796139918
-    },
-    {
-      "title": "优衣库婴幼儿衣服拆包不退",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E4%BC%98%E8%A1%A3%E5%BA%93%E5%A9%B4%E5%B9%BC%E5%84%BF%E8%A1%A3%E6%9C%8D%E6%8B%86%E5%8C%85%E4%B8%8D%E9%80%80&t=31&band_rank=1&Refer=top",
-      "score": 182350,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796137581
-    },
-    {
-      "title": "被拒聘师范生赔偿金最高提至10万",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%A2%AB%E6%8B%92%E8%81%98%E5%B8%88%E8%8C%83%E7%94%9F%E8%B5%94%E5%81%BF%E9%87%91%E6%9C%80%E9%AB%98%E6%8F%90%E8%87%B310%E4%B8%87%23&t=31&band_rank=1&Refer=top",
-      "score": 175002,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796142138
-    },
-    {
-      "title": "婚礼前一天发现93年新娘是86年的",
+      "title": "工作人员解释乳腺彩超为何配备男医生",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A9%9A%E7%A4%BC%E5%89%8D%E4%B8%80%E5%A4%A9%E5%8F%91%E7%8E%B093%E5%B9%B4%E6%96%B0%E5%A8%98%E6%98%AF86%E5%B9%B4%E7%9A%84%23&t=31&band_rank=1&Refer=top",
-      "score": 167361,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E8%A7%A3%E9%87%8A%E4%B9%B3%E8%85%BA%E5%BD%A9%E8%B6%85%E4%B8%BA%E4%BD%95%E9%85%8D%E5%A4%87%E7%94%B7%E5%8C%BB%E7%94%9F%23&t=31&band_rank=1&Refer=top",
+      "score": 438158,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796126240
-    },
-    {
-      "title": "24岁女主播遭入室杀害知情人发声",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%2324%E5%B2%81%E5%A5%B3%E4%B8%BB%E6%92%AD%E9%81%AD%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%E7%9F%A5%E6%83%85%E4%BA%BA%E5%8F%91%E5%A3%B0%23&t=31&band_rank=1&Refer=top",
-      "score": 164402,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796141598
-    },
-    {
-      "title": "商家回应狗试穿婴儿衣服后退货",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%95%86%E5%AE%B6%E5%9B%9E%E5%BA%94%E7%8B%97%E8%AF%95%E7%A9%BF%E5%A9%B4%E5%84%BF%E8%A1%A3%E6%9C%8D%E5%90%8E%E9%80%80%E8%B4%A7%23&t=31&band_rank=1&Refer=top",
-      "score": 164102,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796127921
-    },
-    {
-      "title": "槟榔割脸人俱乐部",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E6%A7%9F%E6%A6%94%E5%89%B2%E8%84%B8%E4%BA%BA%E4%BF%B1%E4%B9%90%E9%83%A8&t=31&band_rank=1&Refer=top",
-      "score": 162247,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796141300
+      "onboardTime": 1796150835
     },
     {
       "title": "哈尔滨一初中2026级新生仅3人",
-      "description": "新 · 民生新闻",
+      "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E5%93%88%E5%B0%94%E6%BB%A8%E4%B8%80%E5%88%9D%E4%B8%AD2026%E7%BA%A7%E6%96%B0%E7%94%9F%E4%BB%853%E4%BA%BA%23&t=31&band_rank=1&Refer=top",
-      "score": 151257,
+      "score": 424015,
       "owner": "微博同城",
-      "label": "新",
+      "label": "",
       "category": "民生新闻",
       "onboardTime": 1796140939
     },
     {
-      "title": "顾客上个厕所回来老板把剩菜吃了",
+      "title": "深圳博主四套房全缩水",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%A1%BE%E5%AE%A2%E4%B8%8A%E4%B8%AA%E5%8E%95%E6%89%80%E5%9B%9E%E6%9D%A5%E8%80%81%E6%9D%BF%E6%8A%8A%E5%89%A9%E8%8F%9C%E5%90%83%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "score": 132278,
+      "url": "https://s.weibo.com/weibo?q=%E6%B7%B1%E5%9C%B3%E5%8D%9A%E4%B8%BB%E5%9B%9B%E5%A5%97%E6%88%BF%E5%85%A8%E7%BC%A9%E6%B0%B4&t=31&band_rank=1&Refer=top",
+      "score": 387145,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796135120
+      "onboardTime": 1796171064
     },
     {
-      "title": "一人一句推荐中餐美食",
+      "title": "女童被陌生男子搂肩乘务员敏锐带离",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E4%BA%BA%E4%B8%80%E5%8F%A5%E6%8E%A8%E8%8D%90%E4%B8%AD%E9%A4%90%E7%BE%8E%E9%A3%9F%23&t=31&band_rank=1&Refer=top",
-      "score": 113424,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E8%A2%AB%E9%99%8C%E7%94%9F%E7%94%B7%E5%AD%90%E6%90%82%E8%82%A9%E4%B9%98%E5%8A%A1%E5%91%98%E6%95%8F%E9%94%90%E5%B8%A6%E7%A6%BB%23&t=31&band_rank=1&Refer=top",
+      "score": 374953,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796120299
+      "onboardTime": 1796168722
+    },
+    {
+      "title": "香港红磡突发名表劫案",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A6%99%E6%B8%AF%E7%BA%A2%E7%A3%A1%E7%AA%81%E5%8F%91%E5%90%8D%E8%A1%A8%E5%8A%AB%E6%A1%88%23&t=31&band_rank=1&Refer=top",
+      "score": 268154,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796175201
+    },
+    {
+      "title": "女儿拒生3胎父亲称晚年没盼头",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%84%BF%E6%8B%92%E7%94%9F3%E8%83%8E%E7%88%B6%E4%BA%B2%E7%A7%B0%E6%99%9A%E5%B9%B4%E6%B2%A1%E7%9B%BC%E5%A4%B4%23&t=31&band_rank=1&Refer=top",
+      "score": 191344,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796152394
     }
   ]
 }

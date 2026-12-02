@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T20:30:46Z",
+  "updatedAt": "2026-12-02T02:04:47Z",
   "periodDays": 7,
   "weekLabel": "2026-11-23 ~ 2026-11-30",
   "githubUpdatedAt": "2026-11-30T09:25:14Z",
   "hackernewsUpdatedAt": "2026-12-01T18:17:20Z",
-  "weiboUpdatedAt": "2026-12-01T16:36:34Z",
+  "weiboUpdatedAt": "2026-12-02T02:04:47Z",
   "journalsUpdatedAt": "2026-12-01T18:16:34Z",
   "natureSkillsUpdatedAt": "2026-12-01T20:30:46Z",
   "scientificSkillsUpdatedAt": "2026-12-01T05:02:08Z",
@@ -130,9 +130,9 @@
     },
     "weibo": {
       "label": "热搜榜",
-      "description": "微博热搜榜（2026-12-01，共 30 条，约每 6 小时更新）",
+      "description": "微博热搜榜（2026-12-02，共 30 条，约每 6 小时更新）",
       "updateFrequency": "every-6h",
-      "fetchedDate": "2026-12-01",
+      "fetchedDate": "2026-12-02",
       "itemCount": 30
     },
     "mrm": {
@@ -187,17 +187,17 @@
     },
     "weiboRealtime": {
       "label": "实时",
-      "description": "微博实时上升榜（按上榜时间排序，2026-12-01，共 30 条，约每 6 小时更新）",
+      "description": "微博实时上升榜（按上榜时间排序，2026-12-02，共 30 条，约每 6 小时更新）",
       "updateFrequency": "every-6h",
-      "fetchedDate": "2026-12-01",
+      "fetchedDate": "2026-12-02",
       "itemCount": 30
     },
     "weiboLocal": {
       "label": "同城",
-      "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-01，共 11 条，约每 6 小时更新）",
+      "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-02，共 7 条，约每 6 小时更新）",
       "updateFrequency": "every-6h",
-      "fetchedDate": "2026-12-01",
-      "itemCount": 11
+      "fetchedDate": "2026-12-02",
+      "itemCount": 7
     },
     "chinaDaily": {
       "label": "China Daily 热门",
@@ -207,7 +207,7 @@
       "itemCount": 20
     }
   },
-  "generatedAt": "2026-12-01T20:30:46Z",
+  "generatedAt": "2026-12-02T02:04:48Z",
   "journalsPeriod": "2026-10-17 ~ 2026-12-01",
   "chinaDailyUpdatedAt": "2026-12-01T20:29:55Z"
 }
