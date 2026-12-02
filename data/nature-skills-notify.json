@@ -1,44 +1,44 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-01T20:30:46Z",
+  "changed": true,
+  "fetchedAt": "2026-12-02T12:20:10Z",
   "previousSha": "510c84db7651ee11501ba36b2eabb756571949e7",
-  "latestSha": "510c84db7651ee11501ba36b2eabb756571949e7",
+  "latestSha": "3f036d8db022eadd1efb3058a432d69a3f3debad",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "chore: update star history",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/510c84db7651ee11501ba36b2eabb756571949e7",
-    "sha": "510c84d",
-    "published": "2026-12-01"
+    "title": "Merge pull request #302 from YBB1212/feat/nature-rockmech",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/3f036d8db022eadd1efb3058a432d69a3f3debad",
+    "sha": "3f036d8",
+    "published": "2026-12-02"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
+    {
+      "title": "Merge pull request #302 from YBB1212/feat/nature-rockmech",
+      "sha": "3f036d8",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/3f036d8db022eadd1efb3058a432d69a3f3debad"
+    },
+    {
+      "title": "Merge pull request #300 from Specstreamai/feat/specstream-extract-fal…",
+      "sha": "c754f75",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c754f750d139a732a975ef0c5cb14766d370af7f"
+    },
     {
       "title": "chore: update star history",
       "sha": "510c84d",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/510c84db7651ee11501ba36b2eabb756571949e7"
     },
     {
-      "title": "chore: update star history",
-      "sha": "efcd39d",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/efcd39d975ef7db817c9513e91ea83f6556739eb"
+      "title": "docs(nature-rockmech): state that the nature- prefix is the repo name…",
+      "sha": "f46d7c7",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f46d7c7cb8c35faf734aa4114335fb86718658e4"
     },
     {
-      "title": "Merge pull request #299 from DrZoggg/fix-pubmed-test-subelement-20261125",
-      "sha": "96a89bc",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/96a89bc7ef78e3bece9a50bb9ad08ddea4dc0e1e"
-    },
-    {
-      "title": "Update README.md",
-      "sha": "c300047",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c300047218d1015f3edeeea33a72cd298a7e9de5"
-    },
-    {
-      "title": "Use stdlib SubElement to construct PubMed test fixtures",
-      "sha": "ce67cdf",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ce67cdfc71e4b81d28068d831d07e5821413b36f"
+      "title": "feat: add nature-rockmech overlay for rock-mechanics and mining-engin…",
+      "sha": "a528750",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/a5287502de03766b5e3acbd8b03b33c63ed0f3f9"
     }
   ]
 }
