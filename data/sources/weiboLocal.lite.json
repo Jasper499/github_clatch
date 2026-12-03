@@ -1,90 +1,130 @@
 {
   "sourceKey": "weiboLocal",
-  "savedAt": "2026-12-02T14:08:23Z",
+  "savedAt": "2026-12-03T06:58:34Z",
   "label": "同城",
-  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-02，共 8 条，约每 6 小时更新）",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-03，共 12 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
-  "fetchedDate": "2026-12-02",
+  "fetchedDate": "2026-12-03",
   "items": [
     {
-      "title": "残疾人是社会大家庭平等成员",
+      "title": "父亲贷款凑15万彩礼儿子订婚14天分手",
+      "description": "热 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%88%B6%E4%BA%B2%E8%B4%B7%E6%AC%BE%E5%87%9115%E4%B8%87%E5%BD%A9%E7%A4%BC%E5%84%BF%E5%AD%90%E8%AE%A2%E5%A9%9A14%E5%A4%A9%E5%88%86%E6%89%8B%23&t=31&band_rank=1&Refer=top",
+      "score": 1419258,
+      "owner": "微博同城",
+      "label": "热",
+      "category": "民生新闻",
+      "onboardTime": 1796275159
+    },
+    {
+      "title": "中千万大奖瞒妻子12年男子称消耗完了",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%AE%8B%E7%96%BE%E4%BA%BA%E6%98%AF%E7%A4%BE%E4%BC%9A%E5%A4%A7%E5%AE%B6%E5%BA%AD%E5%B9%B3%E7%AD%89%E6%88%90%E5%91%98%23&t=31&band_rank=1&Refer=top",
-      "score": 792724,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%8D%83%E4%B8%87%E5%A4%A7%E5%A5%96%E7%9E%92%E5%A6%BB%E5%AD%9012%E5%B9%B4%E7%94%B7%E5%AD%90%E7%A7%B0%E6%B6%88%E8%80%97%E5%AE%8C%E4%BA%86%23&t=31&band_rank=1&Refer=top",
+      "score": 855411,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796214081
+      "onboardTime": 1796271921
     },
     {
-      "title": "张雪峰女儿模仿父亲手势与郑大合影",
+      "title": "与于东来酒吧热舞女子已抵达许昌",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%A5%B3%E5%84%BF%E6%A8%A1%E4%BB%BF%E7%88%B6%E4%BA%B2%E6%89%8B%E5%8A%BF%E4%B8%8E%E9%83%91%E5%A4%A7%E5%90%88%E5%BD%B1%23&t=31&band_rank=1&Refer=top",
-      "score": 480254,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8E%E4%BA%8E%E4%B8%9C%E6%9D%A5%E9%85%92%E5%90%A7%E7%83%AD%E8%88%9E%E5%A5%B3%E5%AD%90%E5%B7%B2%E6%8A%B5%E8%BE%BE%E8%AE%B8%E6%98%8C%23&t=31&band_rank=1&Refer=top",
+      "score": 458823,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1796215941
+      "onboardTime": 1796278762
     },
     {
-      "title": "智力1岁长相甜美女孩母亲担心以后",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%99%BA%E5%8A%9B1%E5%B2%81%E9%95%BF%E7%9B%B8%E7%94%9C%E7%BE%8E%E5%A5%B3%E5%AD%A9%E6%AF%8D%E4%BA%B2%E6%8B%85%E5%BF%83%E4%BB%A5%E5%90%8E%23&t=31&band_rank=1&Refer=top",
-      "score": 459875,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796219360
-    },
-    {
-      "title": "广东明确拟推动延长婚假",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BF%E4%B8%9C%E6%98%8E%E7%A1%AE%E6%8B%9F%E6%8E%A8%E5%8A%A8%E5%BB%B6%E9%95%BF%E5%A9%9A%E5%81%87%23&t=31&band_rank=1&Refer=top",
-      "score": 459283,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796219061
-    },
-    {
-      "title": "智力1岁女孩妈妈患肾病无法再生育",
+      "title": "一句前夫哥玩笑被罚500",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%99%BA%E5%8A%9B1%E5%B2%81%E5%A5%B3%E5%AD%A9%E5%A6%88%E5%A6%88%E6%82%A3%E8%82%BE%E7%97%85%E6%97%A0%E6%B3%95%E5%86%8D%E7%94%9F%E8%82%B2%23&t=31&band_rank=1&Refer=top",
-      "score": 449340,
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%8F%A5%E5%89%8D%E5%A4%AB%E5%93%A5%E7%8E%A9%E7%AC%91%E8%A2%AB%E7%BD%9A500&t=31&band_rank=1&Refer=top",
+      "score": 429897,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796214620
+      "onboardTime": 1796264240
     },
     {
-      "title": "天使面容蓝妮妮康复10年决定放弃",
+      "title": "丈夫瞒妻12年千万彩票奖被判分500万",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E4%BD%BF%E9%9D%A2%E5%AE%B9%E8%93%9D%E5%A6%AE%E5%A6%AE%E5%BA%B7%E5%A4%8D10%E5%B9%B4%E5%86%B3%E5%AE%9A%E6%94%BE%E5%BC%83%23&t=31&band_rank=1&Refer=top",
-      "score": 440262,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%88%E5%A4%AB%E7%9E%92%E5%A6%BB12%E5%B9%B4%E5%8D%83%E4%B8%87%E5%BD%A9%E7%A5%A8%E5%A5%96%E8%A2%AB%E5%88%A4%E5%88%86500%E4%B8%87%23&t=31&band_rank=1&Refer=top",
+      "score": 414294,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796214922
+      "onboardTime": 1796273360
     },
     {
-      "title": "患艾滋男子赤膊拍照被健身房退卡",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%82%A3%E8%89%BE%E6%BB%8B%E7%94%B7%E5%AD%90%E8%B5%A4%E8%86%8A%E6%8B%8D%E7%85%A7%E8%A2%AB%E5%81%A5%E8%BA%AB%E6%88%BF%E9%80%80%E5%8D%A1%23&t=31&band_rank=1&Refer=top",
-      "score": 438230,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796204600
-    },
-    {
-      "title": "男子自诊糖尿病买胰岛素注射进ICU",
+      "title": "订婚14天分手女方称已怀孕",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E8%87%AA%E8%AF%8A%E7%B3%96%E5%B0%BF%E7%97%85%E4%B9%B0%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%B3%A8%E5%B0%84%E8%BF%9BICU%23&t=31&band_rank=1&Refer=top",
-      "score": 436918,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%A2%E5%A9%9A14%E5%A4%A9%E5%88%86%E6%89%8B%E5%A5%B3%E6%96%B9%E7%A7%B0%E5%B7%B2%E6%80%80%E5%AD%95%23&t=31&band_rank=1&Refer=top",
+      "score": 238876,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1796220082
+      "onboardTime": 1796280081
+    },
+    {
+      "title": "厄尔尼诺 冬天开花",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%20%E5%86%AC%E5%A4%A9%E5%BC%80%E8%8A%B1%23&t=31&band_rank=1&Refer=top",
+      "score": 238565,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796269581
+    },
+    {
+      "title": "男子闯红灯被罚50元大喊我是低保",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E9%97%AF%E7%BA%A2%E7%81%AF%E8%A2%AB%E7%BD%9A50%E5%85%83%E5%A4%A7%E5%96%8A%E6%88%91%E6%98%AF%E4%BD%8E%E4%BF%9D%23&t=31&band_rank=1&Refer=top",
+      "score": 238527,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796280919
+    },
+    {
+      "title": "高钾吸管",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E9%92%BE%E5%90%B8%E7%AE%A1&t=31&band_rank=1&Refer=top",
+      "score": 238002,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796277080
+    },
+    {
+      "title": "好心收留无家可归女子反被顺走三千",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%BD%E5%BF%83%E6%94%B6%E7%95%99%E6%97%A0%E5%AE%B6%E5%8F%AF%E5%BD%92%E5%A5%B3%E5%AD%90%E5%8F%8D%E8%A2%AB%E9%A1%BA%E8%B5%B0%E4%B8%89%E5%8D%83&t=31&band_rank=1&Refer=top",
+      "score": 237473,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796278160
+    },
+    {
+      "title": "尼泊尔泥石流3915人遇难",
+      "description": "突发/灾害",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B0%BC%E6%B3%8A%E5%B0%94%E6%B3%A5%E7%9F%B3%E6%B5%813915%E4%BA%BA%E9%81%87%E9%9A%BE%23&t=31&band_rank=1&Refer=top",
+      "score": 237438,
+      "owner": "微博同城",
+      "label": "",
+      "category": "突发/灾害",
+      "onboardTime": 1796265859
+    },
+    {
+      "title": "情侣跪地抢救的老人离世其家属发声",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%83%85%E4%BE%A3%E8%B7%AA%E5%9C%B0%E6%8A%A2%E6%95%91%E7%9A%84%E8%80%81%E4%BA%BA%E7%A6%BB%E4%B8%96%E5%85%B6%E5%AE%B6%E5%B1%9E%E5%8F%91%E5%A3%B0%23&t=31&band_rank=1&Refer=top",
+      "score": 237193,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796278999
     }
   ]
 }
