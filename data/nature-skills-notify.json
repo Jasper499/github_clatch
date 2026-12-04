@@ -1,20 +1,25 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-03T16:40:57Z",
+  "changed": true,
+  "fetchedAt": "2026-12-04T09:17:50Z",
   "previousSha": "3f036d8db022eadd1efb3058a432d69a3f3debad",
-  "latestSha": "3f036d8db022eadd1efb3058a432d69a3f3debad",
+  "latestSha": "6a259d65ec230815560d67dec4f56154a4cfbd49",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "Merge pull request #302 from YBB1212/feat/nature-rockmech",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/3f036d8db022eadd1efb3058a432d69a3f3debad",
-    "sha": "3f036d8",
-    "published": "2026-12-02"
+    "title": "chore: update star history",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/6a259d65ec230815560d67dec4f56154a4cfbd49",
+    "sha": "6a259d6",
+    "published": "2026-12-04"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
+    {
+      "title": "chore: update star history",
+      "sha": "6a259d6",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/6a259d65ec230815560d67dec4f56154a4cfbd49"
+    },
     {
       "title": "Merge pull request #302 from YBB1212/feat/nature-rockmech",
       "sha": "3f036d8",
@@ -34,11 +39,6 @@
       "title": "docs(nature-rockmech): state that the nature- prefix is the repo name…",
       "sha": "f46d7c7",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/f46d7c7cb8c35faf734aa4114335fb86718658e4"
-    },
-    {
-      "title": "feat: add nature-rockmech overlay for rock-mechanics and mining-engin…",
-      "sha": "a528750",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/a5287502de03766b5e3acbd8b03b33c63ed0f3f9"
     }
   ]
 }

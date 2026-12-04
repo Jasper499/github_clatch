@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-03T16:40:57Z",
+  "savedAt": "2026-12-04T09:17:50Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "3f036d8db022eadd1efb3058a432d69a3f3debad",
+  "latestSha": "6a259d65ec230815560d67dec4f56154a4cfbd49",
   "items": [
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/6a259d65ec230815560d67dec4f56154a4cfbd49",
+      "sha": "6a259d6",
+      "fullSha": "6a259d65ec230815560d67dec4f56154a4cfbd49",
+      "owner": "github-actions",
+      "published": "2026-12-04",
+      "label": "commit"
+    },
     {
       "title": "Merge pull request #302 from YBB1212/feat/nature-rockmech",
       "description": "Merge pull request #302 from YBB1212/feat/nature-rockmech\n\nfeat: add nature-rockmech overlay for rock-mechanics and mining-engineering journals",
@@ -144,16 +154,6 @@
       "sha": "9b34a65",
       "fullSha": "9b34a650df0efa4b18118255ba995d881e2d24f0",
       "owner": "Flyme886",
-      "published": "2026-11-22",
-      "label": "commit"
-    },
-    {
-      "title": "chore: update star history",
-      "description": "chore: update star history",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/8a7713697d4567b3337cb20cddc55613d88f518e",
-      "sha": "8a77136",
-      "fullSha": "8a7713697d4567b3337cb20cddc55613d88f518e",
-      "owner": "github-actions",
       "published": "2026-11-22",
       "label": "commit"
     }
