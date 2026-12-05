@@ -1,6 +1,6 @@
 {
   "sourceKey": "hackernews",
-  "savedAt": "2026-12-05T07:30:45Z",
+  "savedAt": "2026-12-05T10:23:22Z",
   "label": "Hacker News 热门",
   "description": "近 7 天 HN 高互动讨论（2026-12-05，共 20 条）",
   "updateFrequency": "twice-daily",
@@ -10,7 +10,7 @@
       "title": "NSA advises immediate transition to post-quantum cryptography",
       "description": "",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "score": 2764,
+      "score": 2765,
       "comments": 1296,
       "owner": "intunderflow",
       "published": "2026-12-02T15:52:27Z",
@@ -20,8 +20,8 @@
       "title": "Warren Buffett has died",
       "description": "<a href=\"https:&#x2F;&#x2F;berkshirehathaway.com&#x2F;dec0126.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;berkshirehathaway.com&#x2F;dec0126.pdf</a><p><a href=\"https:&#x2F;&#x2F;www.nbcnews.com&#x2F;business&#x2F;business-news&#x2F;warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676\" rel=\"nofollow\">https:&#x2F;&#x2F;www.nbcnews.com&#x2F;business&#x2F;business-news&#x2F;warren-buffet...</a>",
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "score": 2110,
-      "comments": 875,
+      "score": 2111,
+      "comments": 877,
       "owner": "United857",
       "published": "2026-12-01T23:04:12Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50722317"
@@ -50,7 +50,7 @@
       "title": "I wish we’d stop talking about how we’re going to cure cancer",
       "description": "",
       "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-      "score": 1290,
+      "score": 1292,
       "comments": 833,
       "owner": "surprisetalk",
       "published": "2026-12-03T12:40:15Z",
@@ -90,7 +90,7 @@
       "title": "Don't Trust People Who Talk Like This",
       "description": "",
       "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-      "score": 1082,
+      "score": 1083,
       "comments": 457,
       "owner": "baud147258",
       "published": "2026-12-02T12:37:23Z",
@@ -100,7 +100,7 @@
       "title": "Rex is now available to everyone",
       "description": "",
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "score": 1074,
+      "score": 1080,
       "comments": 375,
       "owner": "kylebarron",
       "published": "2026-12-03T17:20:53Z",
@@ -127,6 +127,16 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50690685"
     },
     {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "description": "",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "score": 999,
+      "comments": 236,
+      "owner": "cpach",
+      "published": "2026-12-02T21:26:00Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50736464"
+    },
+    {
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "description": "",
       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
@@ -135,16 +145,6 @@
       "owner": "abedelez",
       "published": "2026-11-28T10:37:40Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50676390"
-    },
-    {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "description": "",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "score": 997,
-      "comments": 235,
-      "owner": "cpach",
-      "published": "2026-12-02T21:26:00Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50736464"
     },
     {
       "title": "Banned from Google?",
@@ -160,8 +160,8 @@
       "title": "Qwen4-35B-A3B",
       "description": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b</a>",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "score": 982,
-      "comments": 240,
+      "score": 986,
+      "comments": 242,
       "owner": "Philpax",
       "published": "2026-12-04T02:12:12Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50755448"
@@ -170,8 +170,8 @@
       "title": "Prelude 9B open European model",
       "description": "",
       "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "score": 969,
-      "comments": 267,
+      "score": 973,
+      "comments": 268,
       "owner": "magru",
       "published": "2026-12-03T17:32:51Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50749376"
@@ -190,21 +190,21 @@
       "title": "Cloudflare will be fully post-quantum in 2027",
       "description": "",
       "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "score": 913,
+      "score": 914,
       "comments": 459,
       "owner": "jupenur",
       "published": "2026-12-03T12:26:38Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50744609"
     },
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "description": "",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "score": 877,
-      "comments": 565,
-      "owner": "jekude",
-      "published": "2026-12-02T20:28:54Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50735572"
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 898,
+      "comments": 614,
+      "owner": "cbeuw",
+      "published": "2026-12-04T16:00:11Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50762585"
     }
   ]
 }
