@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-06T07:17:58Z",
+  "updatedAt": "2026-12-06T07:18:34Z",
   "periodDays": 7,
   "weekLabel": "2026-11-23 ~ 2026-11-30",
   "githubUpdatedAt": "2026-11-30T09:25:14Z",
-  "hackernewsUpdatedAt": "2026-12-05T21:47:49Z",
+  "hackernewsUpdatedAt": "2026-12-06T07:18:34Z",
   "weiboUpdatedAt": "2026-12-06T07:17:58Z",
   "journalsUpdatedAt": "2026-12-01T18:16:34Z",
   "natureSkillsUpdatedAt": "2026-12-05T21:56:38Z",
@@ -123,9 +123,9 @@
     },
     "hackernews": {
       "label": "Hacker News 热门",
-      "description": "近 7 天 HN 高互动讨论（2026-12-05，共 20 条）",
+      "description": "近 7 天 HN 高互动讨论（2026-12-06，共 20 条）",
       "updateFrequency": "twice-daily",
-      "fetchedDate": "2026-12-05",
+      "fetchedDate": "2026-12-06",
       "itemCount": 20
     },
     "weibo": {
@@ -207,7 +207,7 @@
       "itemCount": 20
     }
   },
-  "generatedAt": "2026-12-06T07:17:58Z",
+  "generatedAt": "2026-12-06T07:18:34Z",
   "journalsPeriod": "2026-10-17 ~ 2026-12-01",
   "chinaDailyUpdatedAt": "2026-12-05T11:31:58Z"
 }
