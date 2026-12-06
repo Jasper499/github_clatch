@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-06T202129Z",
+  "day": "2026-12-06",
+  "sourceKey": "weiboLocal",
+  "savedAt": "2026-12-06T20:21:29Z",
+  "label": "同城",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-06，共 2 条，约每 6 小时更新）",
+  "updateFrequency": "every-6h",
+  "fetchedDate": "2026-12-06",
+  "items": [
+    {
+      "title": "九大海军参展机型抢先看",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%A4%A7%E6%B5%B7%E5%86%9B%E5%8F%82%E5%B1%95%E6%9C%BA%E5%9E%8B%E6%8A%A2%E5%85%88%E7%9C%8B%23&t=31&band_rank=1&Refer=top",
+      "score": 71511,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796566039
+    },
+    {
+      "title": "女方父亲称彩礼已花完",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E6%96%B9%E7%88%B6%E4%BA%B2%E7%A7%B0%E5%BD%A9%E7%A4%BC%E5%B7%B2%E8%8A%B1%E5%AE%8C&t=31&band_rank=1&Refer=top",
+      "score": 35069,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796562741
+    }
+  ]
+}
