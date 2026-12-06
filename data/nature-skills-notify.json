@@ -1,20 +1,25 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-05T21:56:38Z",
+  "changed": true,
+  "fetchedAt": "2026-12-06T09:27:12Z",
   "previousSha": "6a259d65ec230815560d67dec4f56154a4cfbd49",
-  "latestSha": "6a259d65ec230815560d67dec4f56154a4cfbd49",
+  "latestSha": "91f6da071e3b45b633cc75aaac52e19d3660d468",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "chore: update star history",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/6a259d65ec230815560d67dec4f56154a4cfbd49",
-    "sha": "6a259d6",
-    "published": "2026-12-04"
+    "title": "Update README customer support QR image",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/91f6da071e3b45b633cc75aaac52e19d3660d468",
+    "sha": "91f6da0",
+    "published": "2026-12-06"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
+    {
+      "title": "Update README customer support QR image",
+      "sha": "91f6da0",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/91f6da071e3b45b633cc75aaac52e19d3660d468"
+    },
     {
       "title": "chore: update star history",
       "sha": "6a259d6",
@@ -34,11 +39,6 @@
       "title": "chore: update star history",
       "sha": "510c84d",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/510c84db7651ee11501ba36b2eabb756571949e7"
-    },
-    {
-      "title": "docs(nature-rockmech): state that the nature- prefix is the repo name…",
-      "sha": "f46d7c7",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f46d7c7cb8c35faf734aa4114335fb86718658e4"
     }
   ]
 }
