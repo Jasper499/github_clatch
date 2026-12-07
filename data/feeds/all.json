@@ -6,100 +6,52 @@
   "description": "GitHub / HN / Weibo / Journals / Skills aggregator",
   "items": [
     {
-      "id": "github:https://github.com/wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "title": "[GitHub 热门新项目] wrong-nebula/forma",
-      "date_published": "2026-12-07T07:53:33Z"
+      "id": "hackernews:https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "title": "[Hacker News 热门] NSA advises immediate transition to post-quantum cryptography",
+      "date_published": "2026-12-07T08:56:53Z"
     },
     {
-      "id": "github:https://github.com/larpcity/larp",
-      "url": "https://github.com/larpcity/larp",
-      "title": "[GitHub 热门新项目] larpcity/larp",
-      "date_published": "2026-12-07T07:53:33Z"
+      "id": "hackernews:https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "title": "[Hacker News 热门] Warren Buffett has died",
+      "date_published": "2026-12-07T08:56:53Z"
     },
     {
-      "id": "github:https://github.com/mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "title": "[GitHub 热门新项目] mxhm11cr/WSM",
-      "date_published": "2026-12-07T07:53:33Z"
+      "id": "hackernews:https://www.aboutamazon.com/amazon-ergo",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "title": "[Hacker News 热门] Amazon Ergo: A fast, cost-effective open-weights model",
+      "date_published": "2026-12-07T08:56:53Z"
     },
     {
-      "id": "github:https://github.com/openai/mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "title": "[GitHub 热门新项目] openai/mcpfs",
-      "date_published": "2026-12-07T07:53:33Z"
+      "id": "hackernews:https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "title": "[Hacker News 热门] I wish we’d stop talking about how we’re going to cure cancer",
+      "date_published": "2026-12-07T08:56:53Z"
     },
     {
-      "id": "github:https://github.com/luka0x12/Lyra",
-      "url": "https://github.com/luka0x12/Lyra",
-      "title": "[GitHub 热门新项目] luka0x12/Lyra",
-      "date_published": "2026-12-07T07:53:33Z"
+      "id": "hackernews:https://tornikeo.com/your-attention-costs-100k/",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "title": "[Hacker News 热门] Your Attention Costs $100k",
+      "date_published": "2026-12-07T08:56:53Z"
     },
     {
-      "id": "github:https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "title": "[GitHub 热门新项目] okimesem1983/blender-ai-mcp-addon",
-      "date_published": "2026-12-07T07:53:33Z"
+      "id": "hackernews:https://www.anthropic.com/news/joint-statement-cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "[Hacker News 热门] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "date_published": "2026-12-07T08:56:53Z"
     },
     {
-      "id": "github:https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "title": "[GitHub 热门新项目] paipiange/uncensored-nsfw-ai-zh",
-      "date_published": "2026-12-07T07:53:33Z"
+      "id": "hackernews:https://words.filippo.io/nsa-advisory/",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "title": "[Hacker News 热门] What to Make of the NSA Advisory",
+      "date_published": "2026-12-07T08:56:53Z"
     },
     {
-      "id": "github:https://github.com/seeARMS/keystone",
-      "url": "https://github.com/seeARMS/keystone",
-      "title": "[GitHub 热门新项目] seeARMS/keystone",
-      "date_published": "2026-12-07T07:53:33Z"
-    },
-    {
-      "id": "githubActive:https://github.com/public-apis/public-apis",
-      "url": "https://github.com/public-apis/public-apis",
-      "title": "[GitHub 活跃项目] public-apis/public-apis",
-      "date_published": "2026-12-07T07:53:33Z"
-    },
-    {
-      "id": "githubActive:https://github.com/morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "title": "[GitHub 活跃项目] morluto/rea",
-      "date_published": "2026-12-07T07:53:33Z"
-    },
-    {
-      "id": "githubActive:https://github.com/freeCodeCamp/freeCodeCamp",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "title": "[GitHub 活跃项目] freeCodeCamp/freeCodeCamp",
-      "date_published": "2026-12-07T07:53:33Z"
-    },
-    {
-      "id": "githubActive:https://github.com/EbookFoundation/free-programming-books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "title": "[GitHub 活跃项目] EbookFoundation/free-programming-books",
-      "date_published": "2026-12-07T07:53:33Z"
-    },
-    {
-      "id": "githubActive:https://github.com/openclaw/openclaw",
-      "url": "https://github.com/openclaw/openclaw",
-      "title": "[GitHub 活跃项目] openclaw/openclaw",
-      "date_published": "2026-12-07T07:53:33Z"
-    },
-    {
-      "id": "githubActive:https://github.com/nilbuild/developer-roadmap",
-      "url": "https://github.com/nilbuild/developer-roadmap",
-      "title": "[GitHub 活跃项目] nilbuild/developer-roadmap",
-      "date_published": "2026-12-07T07:53:33Z"
-    },
-    {
-      "id": "githubActive:https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "title": "[GitHub 活跃项目] awesome-selfhosted/awesome-selfhosted",
-      "date_published": "2026-12-07T07:53:33Z"
-    },
-    {
-      "id": "githubActive:https://github.com/mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "title": "[GitHub 活跃项目] mattpocock/skills",
-      "date_published": "2026-12-07T07:53:33Z"
+      "id": "hackernews:https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "title": "[Hacker News 热门] People report Claude sabotages any ML-related projects/tasks",
+      "date_published": "2026-12-07T08:56:53Z"
     }
   ]
 }
