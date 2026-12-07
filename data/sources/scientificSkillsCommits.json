@@ -1,12 +1,23 @@
 {
   "sourceKey": "scientificSkillsCommits",
-  "savedAt": "2026-12-06T22:03:13Z",
+  "savedAt": "2026-12-07T11:12:35Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "K-Dense-AI/scientific-agent-skills",
-  "latestSha": "4c84072e38c381581b8217a314211d24cc20a4d3",
+  "latestSha": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
   "items": [
+    {
+      "title": "chore: update security scan report [skip ci]",
+      "description": "chore: update security scan report [skip ci]",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "sha": "06ce43d",
+      "fullSha": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "owner": "github-actions",
+      "published": "2026-12-07",
+      "label": "commit",
+      "repo": "K-Dense-AI/scientific-agent-skills"
+    },
     {
       "title": "chore: update security scan report [skip ci]",
       "description": "chore: update security scan report [skip ci]",
@@ -156,17 +167,6 @@
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/200dd3e8728276cfd8ae29435e66a45fb4e2a14e",
       "sha": "200dd3e",
       "fullSha": "200dd3e8728276cfd8ae29435e66a45fb4e2a14e",
-      "owner": "timothykassis",
-      "published": "2026-10-01",
-      "label": "commit",
-      "repo": "K-Dense-AI/scientific-agent-skills"
-    },
-    {
-      "title": "Updatea all skills to lates API endpoints, packages and docs",
-      "description": "Updatea all skills to lates API endpoints, packages and docs",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/a92663a0214b3b9fa1ba6b958284ffd919c00a0c",
-      "sha": "a92663a",
-      "fullSha": "a92663a0214b3b9fa1ba6b958284ffd919c00a0c",
       "owner": "timothykassis",
       "published": "2026-10-01",
       "label": "commit",
