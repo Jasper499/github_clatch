@@ -1,20 +1,25 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-06T21:57:55Z",
+  "changed": true,
+  "fetchedAt": "2026-12-07T09:25:42Z",
   "previousSha": "91f6da071e3b45b633cc75aaac52e19d3660d468",
-  "latestSha": "91f6da071e3b45b633cc75aaac52e19d3660d468",
+  "latestSha": "497aced63d4e31d4f433c63ba28fd5d217e3378e",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "Update README customer support QR image",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/91f6da071e3b45b633cc75aaac52e19d3660d468",
-    "sha": "91f6da0",
-    "published": "2026-12-06"
+    "title": "chore: update star history",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/497aced63d4e31d4f433c63ba28fd5d217e3378e",
+    "sha": "497aced",
+    "published": "2026-12-07"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
+    {
+      "title": "chore: update star history",
+      "sha": "497aced",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/497aced63d4e31d4f433c63ba28fd5d217e3378e"
+    },
     {
       "title": "Update README customer support QR image",
       "sha": "91f6da0",
@@ -34,11 +39,6 @@
       "title": "Merge pull request #300 from Specstreamai/feat/specstream-extract-fal…",
       "sha": "c754f75",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/c754f750d139a732a975ef0c5cb14766d370af7f"
-    },
-    {
-      "title": "chore: update star history",
-      "sha": "510c84d",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/510c84db7651ee11501ba36b2eabb756571949e7"
     }
   ]
 }

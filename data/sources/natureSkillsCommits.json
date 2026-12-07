@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-06T21:57:55Z",
+  "savedAt": "2026-12-07T09:25:42Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "91f6da071e3b45b633cc75aaac52e19d3660d468",
+  "latestSha": "497aced63d4e31d4f433c63ba28fd5d217e3378e",
   "items": [
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/497aced63d4e31d4f433c63ba28fd5d217e3378e",
+      "sha": "497aced",
+      "fullSha": "497aced63d4e31d4f433c63ba28fd5d217e3378e",
+      "owner": "github-actions",
+      "published": "2026-12-07",
+      "label": "commit"
+    },
     {
       "title": "Update README customer support QR image",
       "description": "Update README customer support QR image",
@@ -143,16 +153,6 @@
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/c6701dbea29afa7c596d029b957b7edc92130ea5",
       "sha": "c6701db",
       "fullSha": "c6701dbea29afa7c596d029b957b7edc92130ea5",
-      "owner": "Flyme886",
-      "published": "2026-11-22",
-      "label": "commit"
-    },
-    {
-      "title": "Restore previous Nature AI service banner",
-      "description": "Restore previous Nature AI service banner",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/d16b3e2c113fb1ca9149af76504b9e10286a55bb",
-      "sha": "d16b3e2",
-      "fullSha": "d16b3e2c113fb1ca9149af76504b9e10286a55bb",
       "owner": "Flyme886",
       "published": "2026-11-22",
       "label": "commit"
