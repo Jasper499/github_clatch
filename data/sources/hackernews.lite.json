@@ -1,6 +1,6 @@
 {
   "sourceKey": "hackernews",
-  "savedAt": "2026-12-07T08:56:53Z",
+  "savedAt": "2026-12-07T11:11:35Z",
   "label": "Hacker News 热门",
   "description": "近 7 天 HN 高互动讨论（2026-12-07，共 20 条）",
   "updateFrequency": "twice-daily",
@@ -50,8 +50,8 @@
       "title": "Your Attention Costs $100k",
       "description": "",
       "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "score": 1250,
-      "comments": 492,
+      "score": 1255,
+      "comments": 496,
       "owner": "tornikeo",
       "published": "2026-12-05T10:41:53Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50772169"
@@ -60,8 +60,8 @@
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "description": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a>",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 1230,
-      "comments": 824,
+      "score": 1233,
+      "comments": 827,
       "owner": "aghuang",
       "published": "2026-12-05T17:22:31Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50775641"
@@ -141,30 +141,30 @@
       "description": "",
       "url": "https://openeurollm.eu/blog/prelude-announcement",
       "score": 984,
-      "comments": 271,
+      "comments": 272,
       "owner": "magru",
       "published": "2026-12-03T17:32:51Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50749376"
     },
     {
+      "title": "LLM UI smells and how to avoid them",
+      "description": "",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "score": 982,
+      "comments": 316,
+      "owner": "supermatt",
+      "published": "2026-12-06T13:36:11Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50783703"
+    },
+    {
       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
       "description": "",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "score": 954,
+      "score": 955,
       "comments": 477,
       "owner": "rreyes1979",
       "published": "2026-11-30T12:24:47Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50698903"
-    },
-    {
-      "title": "LLM UI smells and how to avoid them",
-      "description": "",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 933,
-      "comments": 309,
-      "owner": "supermatt",
-      "published": "2026-12-06T13:36:11Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50783703"
     },
     {
       "title": "Cloudflare will be fully post-quantum in 2027",
@@ -180,8 +180,8 @@
       "title": "Making open-source models reliable research assistants for mathematicians",
       "description": "",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 895,
-      "comments": 316,
+      "score": 924,
+      "comments": 322,
       "owner": "iamjs",
       "published": "2026-12-06T16:04:41Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50784883"
@@ -200,7 +200,7 @@
       "title": "I quit big tech to build with AI",
       "description": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.<p>Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver&#x2F;LLM boundaries, or the 89→15 step rebuild.",
       "url": "https://drawsolve.com/blog/building-with-ai",
-      "score": 881,
+      "score": 882,
       "comments": 494,
       "owner": "James_Stryker_D",
       "published": "2026-12-04T00:55:48Z",
