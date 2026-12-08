@@ -1,24 +1,34 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-08T03:39:21Z",
+  "changed": true,
+  "fetchedAt": "2026-12-08T20:50:24Z",
   "previousSha": "497aced63d4e31d4f433c63ba28fd5d217e3378e",
-  "latestSha": "497aced63d4e31d4f433c63ba28fd5d217e3378e",
+  "latestSha": "99c942dcdc5df35b9ab68d335e5b8214483d0748",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "chore: update star history",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/497aced63d4e31d4f433c63ba28fd5d217e3378e",
-    "sha": "497aced",
-    "published": "2026-12-07"
+    "title": "Merge pull request #303 from yogev-nimble/docs/academic-search-keyles…",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/99c942dcdc5df35b9ab68d335e5b8214483d0748",
+    "sha": "99c942d",
+    "published": "2026-12-08"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
     {
+      "title": "Merge pull request #303 from yogev-nimble/docs/academic-search-keyles…",
+      "sha": "99c942d",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/99c942dcdc5df35b9ab68d335e5b8214483d0748"
+    },
+    {
       "title": "chore: update star history",
       "sha": "497aced",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/497aced63d4e31d4f433c63ba28fd5d217e3378e"
+    },
+    {
+      "title": "docs(nature-academic-search): optional keyless WebRouter reader for p…",
+      "sha": "bef1dbf",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/bef1dbf6ea05452789e458b3a089530fd164f440"
     },
     {
       "title": "Update README customer support QR image",
@@ -29,16 +39,6 @@
       "title": "chore: update star history",
       "sha": "6a259d6",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/6a259d65ec230815560d67dec4f56154a4cfbd49"
-    },
-    {
-      "title": "Merge pull request #302 from YBB1212/feat/nature-rockmech",
-      "sha": "3f036d8",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/3f036d8db022eadd1efb3058a432d69a3f3debad"
-    },
-    {
-      "title": "Merge pull request #300 from Specstreamai/feat/specstream-extract-fal…",
-      "sha": "c754f75",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c754f750d139a732a975ef0c5cb14766d370af7f"
     }
   ]
 }

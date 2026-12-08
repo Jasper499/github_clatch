@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-08T03:39:21Z",
+  "savedAt": "2026-12-08T20:50:24Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "497aced63d4e31d4f433c63ba28fd5d217e3378e",
+  "latestSha": "99c942dcdc5df35b9ab68d335e5b8214483d0748",
   "items": [
+    {
+      "title": "Merge pull request #303 from yogev-nimble/docs/academic-search-keyles…",
+      "description": "Merge pull request #303 from yogev-nimble/docs/academic-search-keyless-reader\n\ndocs(nature-academic-search): optional keyless WebRouter reader for publisher pages and PDF text",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/99c942dcdc5df35b9ab68d335e5b8214483d0748",
+      "sha": "99c942d",
+      "fullSha": "99c942dcdc5df35b9ab68d335e5b8214483d0748",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-08",
+      "label": "commit"
+    },
     {
       "title": "chore: update star history",
       "description": "chore: update star history",
@@ -15,6 +25,16 @@
       "fullSha": "497aced63d4e31d4f433c63ba28fd5d217e3378e",
       "owner": "github-actions",
       "published": "2026-12-07",
+      "label": "commit"
+    },
+    {
+      "title": "docs(nature-academic-search): optional keyless WebRouter reader for p…",
+      "description": "docs(nature-academic-search): optional keyless WebRouter reader for publisher pages and PDF text",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/bef1dbf6ea05452789e458b3a089530fd164f440",
+      "sha": "bef1dbf",
+      "fullSha": "bef1dbf6ea05452789e458b3a089530fd164f440",
+      "owner": "yogev-nimble",
+      "published": "2026-12-06",
       "label": "commit"
     },
     {
@@ -135,26 +155,6 @@
       "fullSha": "ce67cdfc71e4b81d28068d831d07e5821413b36f",
       "owner": "DrZoggg",
       "published": "2026-11-25",
-      "label": "commit"
-    },
-    {
-      "title": "chore: update star history",
-      "description": "chore: update star history",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/fe5d5d5c06f0eefe8bbb68fc945dc328f93c5fcb",
-      "sha": "fe5d5d5",
-      "fullSha": "fe5d5d5c06f0eefe8bbb68fc945dc328f93c5fcb",
-      "owner": "github-actions",
-      "published": "2026-11-25",
-      "label": "commit"
-    },
-    {
-      "title": "Use white-background Nature AI service image",
-      "description": "Use white-background Nature AI service image",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c6701dbea29afa7c596d029b957b7edc92130ea5",
-      "sha": "c6701db",
-      "fullSha": "c6701dbea29afa7c596d029b957b7edc92130ea5",
-      "owner": "Flyme886",
-      "published": "2026-11-22",
       "label": "commit"
     }
   ]
