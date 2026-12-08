@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-08T015117Z",
+  "day": "2026-12-08",
+  "sourceKey": "natureSkillsCommits",
+  "savedAt": "2026-12-08T01:51:17Z",
+  "label": "最近提交",
+  "description": "最近 15 条提交动态",
+  "updateFrequency": "daily",
+  "repo": "Yuan1z0825/nature-skills",
+  "latestSha": "497aced63d4e31d4f433c63ba28fd5d217e3378e",
+  "items": [
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/497aced63d4e31d4f433c63ba28fd5d217e3378e",
+      "sha": "497aced",
+      "fullSha": "497aced63d4e31d4f433c63ba28fd5d217e3378e",
+      "owner": "github-actions",
+      "published": "2026-12-07",
+      "label": "commit"
+    },
+    {
+      "title": "Update README customer support QR image",
+      "description": "Update README customer support QR image",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/91f6da071e3b45b633cc75aaac52e19d3660d468",
+      "sha": "91f6da0",
+      "fullSha": "91f6da071e3b45b633cc75aaac52e19d3660d468",
+      "owner": "Flyme886",
+      "published": "2026-12-06",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/6a259d65ec230815560d67dec4f56154a4cfbd49",
+      "sha": "6a259d6",
+      "fullSha": "6a259d65ec230815560d67dec4f56154a4cfbd49",
+      "owner": "github-actions",
+      "published": "2026-12-04",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #302 from YBB1212/feat/nature-rockmech",
+      "description": "Merge pull request #302 from YBB1212/feat/nature-rockmech\n\nfeat: add nature-rockmech overlay for rock-mechanics and mining-engineering journals",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/3f036d8db022eadd1efb3058a432d69a3f3debad",
+      "sha": "3f036d8",
+      "fullSha": "3f036d8db022eadd1efb3058a432d69a3f3debad",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-02",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #300 from Specstreamai/feat/specstream-extract-fal…",
+      "description": "Merge pull request #300 from Specstreamai/feat/specstream-extract-fallback\n\ndocs(nature-academic-search, nature-citation): optional SpecStream Extract reader for publisher pages, PDFs and supplementary files",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c754f750d139a732a975ef0c5cb14766d370af7f",
+      "sha": "c754f75",
+      "fullSha": "c754f750d139a732a975ef0c5cb14766d370af7f",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-02",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/510c84db7651ee11501ba36b2eabb756571949e7",
+      "sha": "510c84d",
+      "fullSha": "510c84db7651ee11501ba36b2eabb756571949e7",
+      "owner": "github-actions",
+      "published": "2026-12-01",
+      "label": "commit"
+    },
+    {
+      "title": "docs(nature-rockmech): state that the nature- prefix is the repo name…",
+      "description": "docs(nature-rockmech): state that the nature- prefix is the repo namespace, not the journal",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f46d7c7cb8c35faf734aa4114335fb86718658e4",
+      "sha": "f46d7c7",
+      "fullSha": "f46d7c7cb8c35faf734aa4114335fb86718658e4",
+      "owner": "YBB1212",
+      "published": "2026-11-30",
+      "label": "commit"
+    },
+    {
+      "title": "feat: add nature-rockmech overlay for rock-mechanics and mining-engin…",
+      "description": "feat: add nature-rockmech overlay for rock-mechanics and mining-engineering journals\n\nAdds skills/nature-rockmech, an overlay skill that adapts the shared writing\ndiscipline to English-language rock-mechanics and mining-engineering journals\n(IJRMMS, RMRE, TUST, IJMST, JRMGE).\n\nThe overlay follows the existing static/dynamic split: SKILL.md routes through\nits own manifest.yaml, reuses ../nature-shared/core/* by relative path, and\nleaves every upstream file untouched apart from the two README index entries.\n\nTwo axes:\n- paper_type: experimental / numerical / mixed / review / research\n- journal:    elsevier-rockmech (default) / ijrmms / rmre / ijmst\n\nSection and language fragments are intentionally NOT duplicated; they continue\nto load from nature-polishing, so upstream updates keep flowing.\n\nDomain content is reverse-engineered from 45 full-text papers (35\nengineering-journal papers plus 10 Nature-portfolio contrast samples). Every\ntechnical rule in the fragments carries an evidence ID (e.g. [E23]) that\nresolves in references/evidence-matrix.md; rules without a sample behind them\nare marked [推断]. references/nature-tier-contrast.md exists only to rebut\nNature-side advice when it is aimed at an engineering-journal manuscript.\n\nStatus is Beta with the remaining gaps recorded in manifest.yaml and README:\n3 of 35 samples report mesh independence (0 of 10 Nature samples), no sample\ngives Rayleigh damping, and the rules have not yet been validated on a live\nsubmission.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/a5287502de03766b5e3acbd8b03b33c63ed0f3f9",
+      "sha": "a528750",
+      "fullSha": "a5287502de03766b5e3acbd8b03b33c63ed0f3f9",
+      "owner": "YBB1212",
+      "published": "2026-11-30",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/efcd39d975ef7db817c9513e91ea83f6556739eb",
+      "sha": "efcd39d",
+      "fullSha": "efcd39d975ef7db817c9513e91ea83f6556739eb",
+      "owner": "github-actions",
+      "published": "2026-11-28",
+      "label": "commit"
+    },
+    {
+      "title": "docs(nature-academic-search, nature-citation): optional SpecStream Ex…",
+      "description": "docs(nature-academic-search, nature-citation): optional SpecStream Extract reader for publisher pages, PDFs and supplementary files",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/5edc6c49d10f14e219eed4bc24bffb6e21e101e9",
+      "sha": "5edc6c4",
+      "fullSha": "5edc6c49d10f14e219eed4bc24bffb6e21e101e9",
+      "owner": "Specstreamai",
+      "published": "2026-11-26",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #299 from DrZoggg/fix-pubmed-test-subelement-20261125",
+      "description": "Merge pull request #299 from DrZoggg/fix-pubmed-test-subelement-20261125\n\nFix PubMed test fixture construction with stdlib SubElement",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/96a89bc7ef78e3bece9a50bb9ad08ddea4dc0e1e",
+      "sha": "96a89bc",
+      "fullSha": "96a89bc7ef78e3bece9a50bb9ad08ddea4dc0e1e",
+      "owner": "Yuan1z0825",
+      "published": "2026-11-26",
+      "label": "commit"
+    },
+    {
+      "title": "Update README.md",
+      "description": "Update README.md",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c300047218d1015f3edeeea33a72cd298a7e9de5",
+      "sha": "c300047",
+      "fullSha": "c300047218d1015f3edeeea33a72cd298a7e9de5",
+      "owner": "Flyme886",
+      "published": "2026-11-25",
+      "label": "commit"
+    },
+    {
+      "title": "Use stdlib SubElement to construct PubMed test fixtures",
+      "description": "Use stdlib SubElement to construct PubMed test fixtures",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ce67cdfc71e4b81d28068d831d07e5821413b36f",
+      "sha": "ce67cdf",
+      "fullSha": "ce67cdfc71e4b81d28068d831d07e5821413b36f",
+      "owner": "DrZoggg",
+      "published": "2026-11-25",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/fe5d5d5c06f0eefe8bbb68fc945dc328f93c5fcb",
+      "sha": "fe5d5d5",
+      "fullSha": "fe5d5d5c06f0eefe8bbb68fc945dc328f93c5fcb",
+      "owner": "github-actions",
+      "published": "2026-11-25",
+      "label": "commit"
+    },
+    {
+      "title": "Use white-background Nature AI service image",
+      "description": "Use white-background Nature AI service image",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c6701dbea29afa7c596d029b957b7edc92130ea5",
+      "sha": "c6701db",
+      "fullSha": "c6701dbea29afa7c596d029b957b7edc92130ea5",
+      "owner": "Flyme886",
+      "published": "2026-11-22",
+      "label": "commit"
+    }
+  ]
+}
