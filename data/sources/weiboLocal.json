@@ -1,80 +1,100 @@
 {
   "sourceKey": "weiboLocal",
-  "savedAt": "2026-12-07T07:52:45Z",
+  "savedAt": "2026-12-08T01:50:41Z",
   "label": "同城",
-  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-07，共 7 条，约每 6 小时更新）",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-08，共 9 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
-  "fetchedDate": "2026-12-07",
+  "fetchedDate": "2026-12-08",
   "items": [
     {
-      "title": "女子被捂死扔下楼男友从无罪改判死缓",
-      "description": "热 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%A2%AB%E6%8D%82%E6%AD%BB%E6%89%94%E4%B8%8B%E6%A5%BC%E7%94%B7%E5%8F%8B%E4%BB%8E%E6%97%A0%E7%BD%AA%E6%94%B9%E5%88%A4%E6%AD%BB%E7%BC%93%23&t=31&band_rank=1&Refer=top",
-      "score": 1370815,
-      "owner": "微博同城",
-      "label": "热",
-      "category": "民生新闻",
-      "onboardTime": 1796621179
-    },
-    {
-      "title": "退婚未退彩礼女孩称抑郁症加重",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%80%80%E5%A9%9A%E6%9C%AA%E9%80%80%E5%BD%A9%E7%A4%BC%E5%A5%B3%E5%AD%A9%E7%A7%B0%E6%8A%91%E9%83%81%E7%97%87%E5%8A%A0%E9%87%8D%23&t=31&band_rank=1&Refer=top",
-      "score": 424571,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796625980
-    },
-    {
-      "title": "谭乔说辞职存款不到10万",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%B0%AD%E4%B9%94%E8%AF%B4%E8%BE%9E%E8%81%8C%E5%AD%98%E6%AC%BE%E4%B8%8D%E5%88%B010%E4%B8%87%23&t=31&band_rank=1&Refer=top",
-      "score": 322896,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796628920
-    },
-    {
-      "title": "原来物业最怕的是精准投诉",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E5%8E%9F%E6%9D%A5%E7%89%A9%E4%B8%9A%E6%9C%80%E6%80%95%E7%9A%84%E6%98%AF%E7%B2%BE%E5%87%86%E6%8A%95%E8%AF%89&t=31&band_rank=1&Refer=top",
-      "score": 303582,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796628500
-    },
-    {
-      "title": "万事问小艺享受很容易",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%87%E4%BA%8B%E9%97%AE%E5%B0%8F%E8%89%BA%E4%BA%AB%E5%8F%97%E5%BE%88%E5%AE%B9%E6%98%93%23&t=31&band_rank=1&Refer=top",
-      "score": 285637,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796627540
-    },
-    {
-      "title": "华人厨师遇害案12岁嫌犯",
+      "title": "桂D7B755隧道教科书式救援",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%87%E5%AE%B3%E6%A1%8812%E5%B2%81%E5%AB%8C%E7%8A%AF&t=31&band_rank=1&Refer=top",
-      "score": 155575,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%A1%82D7B755%E9%9A%A7%E9%81%93%E6%95%99%E7%A7%91%E4%B9%A6%E5%BC%8F%E6%95%91%E6%8F%B4%23&t=31&band_rank=1&Refer=top",
+      "score": 937866,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796621421
+      "onboardTime": 1796688441
     },
     {
-      "title": "女子辞职后发现怀孕仲裁复职被驳",
+      "title": "已婚女子趁男友午睡将其杀害",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B7%B2%E5%A9%9A%E5%A5%B3%E5%AD%90%E8%B6%81%E7%94%B7%E5%8F%8B%E5%8D%88%E7%9D%A1%E5%B0%86%E5%85%B6%E6%9D%80%E5%AE%B3%23&t=31&band_rank=1&Refer=top",
+      "score": 547435,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796693179
+    },
+    {
+      "title": "95后女生1年花3万元保养身体",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%2395%E5%90%8E%E5%A5%B3%E7%94%9F1%E5%B9%B4%E8%8A%B13%E4%B8%87%E5%85%83%E4%BF%9D%E5%85%BB%E8%BA%AB%E4%BD%93%23&t=31&band_rank=1&Refer=top",
+      "score": 355952,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796689461
+    },
+    {
+      "title": "独生女转走母亲57万遗产遭外婆起诉",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%BE%9E%E8%81%8C%E5%90%8E%E5%8F%91%E7%8E%B0%E6%80%80%E5%AD%95%E4%BB%B2%E8%A3%81%E5%A4%8D%E8%81%8C%E8%A2%AB%E9%A9%B3%23&t=31&band_rank=1&Refer=top",
-      "score": 134886,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8B%AC%E7%94%9F%E5%A5%B3%E8%BD%AC%E8%B5%B0%E6%AF%8D%E4%BA%B257%E4%B8%87%E9%81%97%E4%BA%A7%E9%81%AD%E5%A4%96%E5%A9%86%E8%B5%B7%E8%AF%89%23&t=31&band_rank=1&Refer=top",
+      "score": 336706,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796607679
+      "onboardTime": 1796656221
+    },
+    {
+      "title": "几十名挑山工抬1.5吨变压器游客发声",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%87%A0%E5%8D%81%E5%90%8D%E6%8C%91%E5%B1%B1%E5%B7%A5%E6%8A%AC1.5%E5%90%A8%E5%8F%98%E5%8E%8B%E5%99%A8%E6%B8%B8%E5%AE%A2%E5%8F%91%E5%A3%B0%23&t=31&band_rank=1&Refer=top",
+      "score": 329921,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796688320
+    },
+    {
+      "title": "女童抑郁住院期间遭患者家属猥亵",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E6%8A%91%E9%83%81%E4%BD%8F%E9%99%A2%E6%9C%9F%E9%97%B4%E9%81%AD%E6%82%A3%E8%80%85%E5%AE%B6%E5%B1%9E%E7%8C%A5%E4%BA%B5%23&t=31&band_rank=1&Refer=top",
+      "score": 313346,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796652801
+    },
+    {
+      "title": "178厘米儿子不满14岁还得挂儿科",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%23&t=31&band_rank=1&Refer=top",
+      "score": 287173,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796650641
+    },
+    {
+      "title": "浙江瑞安一女子被轿车拖行一路尖叫",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%99%E6%B1%9F%E7%91%9E%E5%AE%89%E4%B8%80%E5%A5%B3%E5%AD%90%E8%A2%AB%E8%BD%BF%E8%BD%A6%E6%8B%96%E8%A1%8C%E4%B8%80%E8%B7%AF%E5%B0%96%E5%8F%AB%23&t=31&band_rank=1&Refer=top",
+      "score": 127181,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796693600
+    },
+    {
+      "title": "女童遭猥亵决定书写主动邀约引争议",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E9%81%AD%E7%8C%A5%E4%BA%B5%E5%86%B3%E5%AE%9A%E4%B9%A6%E5%86%99%E4%B8%BB%E5%8A%A8%E9%82%80%E7%BA%A6%E5%BC%95%E4%BA%89%E8%AE%AE%23&t=31&band_rank=1&Refer=top",
+      "score": 103986,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796694621
     }
   ]
 }
