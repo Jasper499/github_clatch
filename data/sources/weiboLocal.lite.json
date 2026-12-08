@@ -1,100 +1,110 @@
 {
   "sourceKey": "weiboLocal",
-  "savedAt": "2026-12-08T01:50:41Z",
+  "savedAt": "2026-12-08T13:59:30Z",
   "label": "同城",
-  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-08，共 9 条，约每 6 小时更新）",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-08，共 10 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
   "fetchedDate": "2026-12-08",
   "items": [
     {
-      "title": "桂D7B755隧道教科书式救援",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%A1%82D7B755%E9%9A%A7%E9%81%93%E6%95%99%E7%A7%91%E4%B9%A6%E5%BC%8F%E6%95%91%E6%8F%B4%23&t=31&band_rank=1&Refer=top",
-      "score": 937866,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796688441
-    },
-    {
-      "title": "已婚女子趁男友午睡将其杀害",
+      "title": "中国外贸彰显制造业大国硬核实力",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B7%B2%E5%A9%9A%E5%A5%B3%E5%AD%90%E8%B6%81%E7%94%B7%E5%8F%8B%E5%8D%88%E7%9D%A1%E5%B0%86%E5%85%B6%E6%9D%80%E5%AE%B3%23&t=31&band_rank=1&Refer=top",
-      "score": 547435,
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E5%BD%B0%E6%98%BE%E5%88%B6%E9%80%A0%E4%B8%9A%E5%A4%A7%E5%9B%BD%E7%A1%AC%E6%A0%B8%E5%AE%9E%E5%8A%9B%23&t=31&band_rank=1&Refer=top",
+      "score": 745452,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1796693179
+      "onboardTime": 1796733621
     },
     {
-      "title": "95后女生1年花3万元保养身体",
+      "title": "批评盛饭学生老师已被停职",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%89%B9%E8%AF%84%E7%9B%9B%E9%A5%AD%E5%AD%A6%E7%94%9F%E8%80%81%E5%B8%88%E5%B7%B2%E8%A2%AB%E5%81%9C%E8%81%8C%23&t=31&band_rank=1&Refer=top",
+      "score": 584582,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796732541
+    },
+    {
+      "title": "梁杰财表弟是退伍美军",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%2395%E5%90%8E%E5%A5%B3%E7%94%9F1%E5%B9%B4%E8%8A%B13%E4%B8%87%E5%85%83%E4%BF%9D%E5%85%BB%E8%BA%AB%E4%BD%93%23&t=31&band_rank=1&Refer=top",
-      "score": 355952,
+      "url": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2%E8%A1%A8%E5%BC%9F%E6%98%AF%E9%80%80%E4%BC%8D%E7%BE%8E%E5%86%9B&t=31&band_rank=1&Refer=top",
+      "score": 562255,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1796689461
+      "onboardTime": 1796733500
     },
     {
-      "title": "独生女转走母亲57万遗产遭外婆起诉",
+      "title": "女童住院遭7次猥亵医院也应担责",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8B%AC%E7%94%9F%E5%A5%B3%E8%BD%AC%E8%B5%B0%E6%AF%8D%E4%BA%B257%E4%B8%87%E9%81%97%E4%BA%A7%E9%81%AD%E5%A4%96%E5%A9%86%E8%B5%B7%E8%AF%89%23&t=31&band_rank=1&Refer=top",
-      "score": 336706,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E4%BD%8F%E9%99%A2%E9%81%AD7%E6%AC%A1%E7%8C%A5%E4%BA%B5%E5%8C%BB%E9%99%A2%E4%B9%9F%E5%BA%94%E6%8B%85%E8%B4%A3%23&t=31&band_rank=1&Refer=top",
+      "score": 544748,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796656221
+      "onboardTime": 1796728521
     },
     {
-      "title": "几十名挑山工抬1.5吨变压器游客发声",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%87%A0%E5%8D%81%E5%90%8D%E6%8C%91%E5%B1%B1%E5%B7%A5%E6%8A%AC1.5%E5%90%A8%E5%8F%98%E5%8E%8B%E5%99%A8%E6%B8%B8%E5%AE%A2%E5%8F%91%E5%A3%B0%23&t=31&band_rank=1&Refer=top",
-      "score": 329921,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796688320
-    },
-    {
-      "title": "女童抑郁住院期间遭患者家属猥亵",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E6%8A%91%E9%83%81%E4%BD%8F%E9%99%A2%E6%9C%9F%E9%97%B4%E9%81%AD%E6%82%A3%E8%80%85%E5%AE%B6%E5%B1%9E%E7%8C%A5%E4%BA%B5%23&t=31&band_rank=1&Refer=top",
-      "score": 313346,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796652801
-    },
-    {
-      "title": "178厘米儿子不满14岁还得挂儿科",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%23&t=31&band_rank=1&Refer=top",
-      "score": 287173,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796650641
-    },
-    {
-      "title": "浙江瑞安一女子被轿车拖行一路尖叫",
+      "title": "官方回应学生盛两碗米饭被批重大违纪",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%99%E6%B1%9F%E7%91%9E%E5%AE%89%E4%B8%80%E5%A5%B3%E5%AD%90%E8%A2%AB%E8%BD%BF%E8%BD%A6%E6%8B%96%E8%A1%8C%E4%B8%80%E8%B7%AF%E5%B0%96%E5%8F%AB%23&t=31&band_rank=1&Refer=top",
-      "score": 127181,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E5%AD%A6%E7%94%9F%E7%9B%9B%E4%B8%A4%E7%A2%97%E7%B1%B3%E9%A5%AD%E8%A2%AB%E6%89%B9%E9%87%8D%E5%A4%A7%E8%BF%9D%E7%BA%AA%23&t=31&band_rank=1&Refer=top",
+      "score": 224084,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1796693600
+      "onboardTime": 1796736022
     },
     {
-      "title": "女童遭猥亵决定书写主动邀约引争议",
+      "title": "孩子被喂布洛芬2年确诊肾病综合征",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E8%A2%AB%E5%96%82%E5%B8%83%E6%B4%9B%E8%8A%AC2%E5%B9%B4%E7%A1%AE%E8%AF%8A%E8%82%BE%E7%97%85%E7%BB%BC%E5%90%88%E5%BE%81%23&t=31&band_rank=1&Refer=top",
+      "score": 213490,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796711660
+    },
+    {
+      "title": "阜阳这项绝活火了三千年",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E9%81%AD%E7%8C%A5%E4%BA%B5%E5%86%B3%E5%AE%9A%E4%B9%A6%E5%86%99%E4%B8%BB%E5%8A%A8%E9%82%80%E7%BA%A6%E5%BC%95%E4%BA%89%E8%AE%AE%23&t=31&band_rank=1&Refer=top",
-      "score": 103986,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%98%9C%E9%98%B3%E8%BF%99%E9%A1%B9%E7%BB%9D%E6%B4%BB%E7%81%AB%E4%BA%86%E4%B8%89%E5%8D%83%E5%B9%B4%23&t=31&band_rank=1&Refer=top",
+      "score": 205656,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1796694621
+      "onboardTime": 1796738001
+    },
+    {
+      "title": "简阳茶楼2名劝架顾客身亡",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E7%AE%80%E9%98%B3%E8%8C%B6%E6%A5%BC2%E5%90%8D%E5%8A%9D%E6%9E%B6%E9%A1%BE%E5%AE%A2%E8%BA%AB%E4%BA%A1&t=31&band_rank=1&Refer=top",
+      "score": 162455,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796729540
+    },
+    {
+      "title": "父亲住院14天医保报销82%",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E7%88%B6%E4%BA%B2%E4%BD%8F%E9%99%A214%E5%A4%A9%E5%8C%BB%E4%BF%9D%E6%8A%A5%E9%94%8082%25&t=31&band_rank=1&Refer=top",
+      "score": 159424,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1796737822
+    },
+    {
+      "title": "初中年级第一到高一校排700",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E5%88%9D%E4%B8%AD%E5%B9%B4%E7%BA%A7%E7%AC%AC%E4%B8%80%E5%88%B0%E9%AB%98%E4%B8%80%E6%A0%A1%E6%8E%92700&t=31&band_rank=1&Refer=top",
+      "score": 158457,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796730140
     }
   ]
 }
