@@ -1,90 +1,70 @@
 {
   "sourceKey": "weiboLocal",
-  "savedAt": "2026-12-09T15:29:21Z",
+  "savedAt": "2026-12-09T20:39:25Z",
   "label": "同城",
-  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-09，共 8 条，约每 6 小时更新）",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-09，共 6 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
   "fetchedDate": "2026-12-09",
   "items": [
     {
-      "title": "马航MH370可能坠落地",
+      "title": "航展现场93岁老兵向运20b郑重敬礼",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E5%8F%AF%E8%83%BD%E5%9D%A0%E8%90%BD%E5%9C%B0%23&t=31&band_rank=1&Refer=top",
-      "score": 326109,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%88%AA%E5%B1%95%E7%8E%B0%E5%9C%BA93%E5%B2%81%E8%80%81%E5%85%B5%E5%90%91%E8%BF%9020b%E9%83%91%E9%87%8D%E6%95%AC%E7%A4%BC%23&t=31&band_rank=1&Refer=top",
+      "score": 90234,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796804240
+      "onboardTime": 1796817561
     },
     {
-      "title": "离职沟通会上手机突然恢复出厂设置",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%A6%BB%E8%81%8C%E6%B2%9F%E9%80%9A%E4%BC%9A%E4%B8%8A%E6%89%8B%E6%9C%BA%E7%AA%81%E7%84%B6%E6%81%A2%E5%A4%8D%E5%87%BA%E5%8E%82%E8%AE%BE%E7%BD%AE%23&t=31&band_rank=1&Refer=top",
-      "score": 312411,
+      "title": "梁杰财的妻子没在广东",
+      "description": "热 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E7%9A%84%E5%A6%BB%E5%AD%90%E6%B2%A1%E5%9C%A8%E5%B9%BF%E4%B8%9C%23&t=31&band_rank=1&Refer=top",
+      "score": 51312,
       "owner": "微博同城",
-      "label": "新",
+      "label": "热",
       "category": "民生新闻",
-      "onboardTime": 1796826382
+      "onboardTime": 1796830102
     },
     {
       "title": "印度人凌晨排队办中国签证",
       "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E4%BA%BA%E5%87%8C%E6%99%A8%E6%8E%92%E9%98%9F%E5%8A%9E%E4%B8%AD%E5%9B%BD%E7%AD%BE%E8%AF%81&t=31&band_rank=1&Refer=top",
-      "score": 293767,
+      "score": 36920,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
       "onboardTime": 1796818340
     },
     {
-      "title": "亿万富翁继承人嫌保姆点龙虾沙拉",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E7%BB%A7%E6%89%BF%E4%BA%BA%E5%AB%8C%E4%BF%9D%E5%A7%86%E7%82%B9%E9%BE%99%E8%99%BE%E6%B2%99%E6%8B%89&t=31&band_rank=1&Refer=top",
-      "score": 276437,
+      "title": "离职沟通会上手机突然恢复出厂设置",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%A6%BB%E8%81%8C%E6%B2%9F%E9%80%9A%E4%BC%9A%E4%B8%8A%E6%89%8B%E6%9C%BA%E7%AA%81%E7%84%B6%E6%81%A2%E5%A4%8D%E5%87%BA%E5%8E%82%E8%AE%BE%E7%BD%AE%23&t=31&band_rank=1&Refer=top",
+      "score": 36831,
       "owner": "微博同城",
-      "label": "新",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1796826382
+    },
+    {
+      "title": "亿万富翁继承人嫌保姆点龙虾沙拉",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E7%BB%A7%E6%89%BF%E4%BA%BA%E5%AB%8C%E4%BF%9D%E5%A7%86%E7%82%B9%E9%BE%99%E8%99%BE%E6%B2%99%E6%8B%89&t=31&band_rank=1&Refer=top",
+      "score": 36709,
+      "owner": "微博同城",
+      "label": "",
       "category": "民生新闻",
       "onboardTime": 1796827941
     },
     {
-      "title": "西安交通大学发布情况通报",
+      "title": "马航MH370可能坠落地",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%E5%8F%91%E5%B8%83%E6%83%85%E5%86%B5%E9%80%9A%E6%8A%A5%23&t=31&band_rank=1&Refer=top",
-      "score": 273254,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E5%8F%AF%E8%83%BD%E5%9D%A0%E8%90%BD%E5%9C%B0%23&t=31&band_rank=1&Refer=top",
+      "score": 30098,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1796824041
-    },
-    {
-      "title": "元旦可以请4休9",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%85%83%E6%97%A6%E5%8F%AF%E4%BB%A5%E8%AF%B74%E4%BC%919%23&t=31&band_rank=1&Refer=top",
-      "score": 254224,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796802261
-    },
-    {
-      "title": "梁杰财的妻子没在广东",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E7%9A%84%E5%A6%BB%E5%AD%90%E6%B2%A1%E5%9C%A8%E5%B9%BF%E4%B8%9C%23&t=31&band_rank=1&Refer=top",
-      "score": 242352,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1796830102
-    },
-    {
-      "title": "黄少玲遇害 家属失去经济支柱",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E5%B0%91%E7%8E%B2%E9%81%87%E5%AE%B3%20%E5%AE%B6%E5%B1%9E%E5%A4%B1%E5%8E%BB%E7%BB%8F%E6%B5%8E%E6%94%AF%E6%9F%B1&t=31&band_rank=1&Refer=top",
-      "score": 140564,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1796809401
+      "onboardTime": 1796804240
     }
   ]
 }
