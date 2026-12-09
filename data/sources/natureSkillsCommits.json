@@ -1,12 +1,32 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-09T06:06:30Z",
+  "savedAt": "2026-12-09T15:05:49Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "99c942dcdc5df35b9ab68d335e5b8214483d0748",
+  "latestSha": "2b72399b117c475ea1d1854695a00369e18288d2",
   "items": [
+    {
+      "title": "Merge pull request #305 from yogev-nimble/docs/academic-search-keyles…",
+      "description": "Merge pull request #305 from yogev-nimble/docs/academic-search-keyless-web-search\n\ndocs(nature-academic-search): optional keyless WebRouter web search for works the indexes miss",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/2b72399b117c475ea1d1854695a00369e18288d2",
+      "sha": "2b72399",
+      "fullSha": "2b72399b117c475ea1d1854695a00369e18288d2",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-09",
+      "label": "commit"
+    },
+    {
+      "title": "docs(nature-academic-search): optional keyless WebRouter web search f…",
+      "description": "docs(nature-academic-search): optional keyless WebRouter web search for works the indexes miss",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c3e8440ffd308127d7e5dab67f7c5ccdacc7f3d5",
+      "sha": "c3e8440",
+      "fullSha": "c3e8440ffd308127d7e5dab67f7c5ccdacc7f3d5",
+      "owner": "yogev-nimble",
+      "published": "2026-12-08",
+      "label": "commit"
+    },
     {
       "title": "Merge pull request #303 from yogev-nimble/docs/academic-search-keyles…",
       "description": "Merge pull request #303 from yogev-nimble/docs/academic-search-keyless-reader\n\ndocs(nature-academic-search): optional keyless WebRouter reader for publisher pages and PDF text",
@@ -135,26 +155,6 @@
       "fullSha": "96a89bc7ef78e3bece9a50bb9ad08ddea4dc0e1e",
       "owner": "Yuan1z0825",
       "published": "2026-11-26",
-      "label": "commit"
-    },
-    {
-      "title": "Update README.md",
-      "description": "Update README.md",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c300047218d1015f3edeeea33a72cd298a7e9de5",
-      "sha": "c300047",
-      "fullSha": "c300047218d1015f3edeeea33a72cd298a7e9de5",
-      "owner": "Flyme886",
-      "published": "2026-11-25",
-      "label": "commit"
-    },
-    {
-      "title": "Use stdlib SubElement to construct PubMed test fixtures",
-      "description": "Use stdlib SubElement to construct PubMed test fixtures",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ce67cdfc71e4b81d28068d831d07e5821413b36f",
-      "sha": "ce67cdf",
-      "fullSha": "ce67cdfc71e4b81d28068d831d07e5821413b36f",
-      "owner": "DrZoggg",
-      "published": "2026-11-25",
       "label": "commit"
     }
   ]
