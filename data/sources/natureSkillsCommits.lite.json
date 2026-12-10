@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-09T15:05:49Z",
+  "savedAt": "2026-12-10T14:18:36Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "2b72399b117c475ea1d1854695a00369e18288d2",
+  "latestSha": "c6c803f9eb1174d82d4935e8134016d464048991",
   "items": [
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c6c803f9eb1174d82d4935e8134016d464048991",
+      "sha": "c6c803f",
+      "fullSha": "c6c803f9eb1174d82d4935e8134016d464048991",
+      "owner": "github-actions",
+      "published": "2026-12-10",
+      "label": "commit"
+    },
     {
       "title": "Merge pull request #305 from yogev-nimble/docs/academic-search-keyles…",
       "description": "Merge pull request #305 from yogev-nimble/docs/academic-search-keyless-web-search\n\ndocs(nature-academic-search): optional keyless WebRouter web search for works the indexes miss",
@@ -144,16 +154,6 @@
       "sha": "5edc6c4",
       "fullSha": "5edc6c49d10f14e219eed4bc24bffb6e21e101e9",
       "owner": "Specstreamai",
-      "published": "2026-11-26",
-      "label": "commit"
-    },
-    {
-      "title": "Merge pull request #299 from DrZoggg/fix-pubmed-test-subelement-20261125",
-      "description": "Merge pull request #299 from DrZoggg/fix-pubmed-test-subelement-20261125\n\nFix PubMed test fixture construction with stdlib SubElement",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/96a89bc7ef78e3bece9a50bb9ad08ddea4dc0e1e",
-      "sha": "96a89bc",
-      "fullSha": "96a89bc7ef78e3bece9a50bb9ad08ddea4dc0e1e",
-      "owner": "Yuan1z0825",
       "published": "2026-11-26",
       "label": "commit"
     }
