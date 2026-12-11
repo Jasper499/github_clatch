@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-10T16:59:11Z",
+  "savedAt": "2026-12-11T18:23:28Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "c6c803f9eb1174d82d4935e8134016d464048991",
+  "latestSha": "16c929d45e0f173009e6dc56c79e15058ce98060",
   "items": [
+    {
+      "title": "Merge pull request #306 from gabsferreira/feat/searchapi-google-scholar",
+      "description": "Merge pull request #306 from gabsferreira/feat/searchapi-google-scholar\n\ndocs(nature-academic-search): optional Google Scholar results as JSON through SearchApi",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/16c929d45e0f173009e6dc56c79e15058ce98060",
+      "sha": "16c929d",
+      "fullSha": "16c929d45e0f173009e6dc56c79e15058ce98060",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-11",
+      "label": "commit"
+    },
     {
       "title": "chore: update star history",
       "description": "chore: update star history",
@@ -15,6 +25,16 @@
       "fullSha": "c6c803f9eb1174d82d4935e8134016d464048991",
       "owner": "github-actions",
       "published": "2026-12-10",
+      "label": "commit"
+    },
+    {
+      "title": "docs(nature-academic-search): optional Google Scholar results as JSON…",
+      "description": "docs(nature-academic-search): optional Google Scholar results as JSON through SearchApi\n\nGoogle Scholar is the T3 source in the routing tables, and the docs list it\nas an HTML scrape that runs into CAPTCHAs and IP bans. This adds an optional\nway to reach it with a key: with SEARCHAPI_API_KEY set, one GET to the\nSearchApi API (engine=google_scholar) returns the result page as JSON, with\ntitle, link, publication line, cited-by count and id, and the PDF link when\nScholar shows one. The same call with cites=&lt;id&gt; lists the papers that cite a\nresult, which WF6 step 2 can add to its citation-graph sources.\n\nrouting-and-ops.md gets a row in the optional API keys table and a section\nwith a curl + jq command, the parameters (as_ylo/as_yhi, num up to 20, page,\ncites), the zero-results and 401 answers, and the rule that the tier does not\nchange: results carry no DOI, so each pick is resolved through CrossRef or\nPubMed before it is cited. source-tiers.md lists the route under T3, WF6\nlinks to it, and both READMEs get one mirrored line. Nothing changes when the\nkey is unset.\n\nCo-Authored-By: Claude Fable 5.1 &lt;noreply@anthropic.com&gt;",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/dd4470de24596e82ee6e80ea7e1141898a211b96",
+      "sha": "dd4470d",
+      "fullSha": "dd4470de24596e82ee6e80ea7e1141898a211b96",
+      "owner": "gabsferreira",
+      "published": "2026-12-09",
       "label": "commit"
     },
     {
@@ -135,26 +155,6 @@
       "fullSha": "a5287502de03766b5e3acbd8b03b33c63ed0f3f9",
       "owner": "YBB1212",
       "published": "2026-11-30",
-      "label": "commit"
-    },
-    {
-      "title": "chore: update star history",
-      "description": "chore: update star history",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/efcd39d975ef7db817c9513e91ea83f6556739eb",
-      "sha": "efcd39d",
-      "fullSha": "efcd39d975ef7db817c9513e91ea83f6556739eb",
-      "owner": "github-actions",
-      "published": "2026-11-28",
-      "label": "commit"
-    },
-    {
-      "title": "docs(nature-academic-search, nature-citation): optional SpecStream Ex…",
-      "description": "docs(nature-academic-search, nature-citation): optional SpecStream Extract reader for publisher pages, PDFs and supplementary files",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/5edc6c49d10f14e219eed4bc24bffb6e21e101e9",
-      "sha": "5edc6c4",
-      "fullSha": "5edc6c49d10f14e219eed4bc24bffb6e21e101e9",
-      "owner": "Specstreamai",
-      "published": "2026-11-26",
       "label": "commit"
     }
   ]
