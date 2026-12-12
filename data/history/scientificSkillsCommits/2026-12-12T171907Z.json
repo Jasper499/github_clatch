@@ -1,14 +1,69 @@
 {
-  "date": "2026-11-07T190143Z",
-  "day": "2026-11-07",
+  "date": "2026-12-12T171907Z",
+  "day": "2026-12-12",
   "sourceKey": "scientificSkillsCommits",
-  "savedAt": "2026-11-07T19:01:43Z",
+  "savedAt": "2026-12-12T17:19:07Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "K-Dense-AI/scientific-agent-skills",
-  "latestSha": "a25cf9ec00e2745d03f8704acf6f6919694ccd9a",
+  "latestSha": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
   "items": [
+    {
+      "title": "chore: update security scan report [skip ci]",
+      "description": "chore: update security scan report [skip ci]",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "sha": "06ce43d",
+      "fullSha": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "owner": "github-actions",
+      "published": "2026-12-07",
+      "label": "commit",
+      "repo": "K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "title": "chore: update security scan report [skip ci]",
+      "description": "chore: update security scan report [skip ci]",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/4c84072e38c381581b8217a314211d24cc20a4d3",
+      "sha": "4c84072",
+      "fullSha": "4c84072e38c381581b8217a314211d24cc20a4d3",
+      "owner": "github-actions",
+      "published": "2026-11-30",
+      "label": "commit",
+      "repo": "K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "title": "chore: update security scan report [skip ci]",
+      "description": "chore: update security scan report [skip ci]",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/c21d13b3cc2894680229ba9959a53281acb9200e",
+      "sha": "c21d13b",
+      "fullSha": "c21d13b3cc2894680229ba9959a53281acb9200e",
+      "owner": "github-actions",
+      "published": "2026-11-23",
+      "label": "commit",
+      "repo": "K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "title": "chore: update security scan report [skip ci]",
+      "description": "chore: update security scan report [skip ci]",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/ec59a29a03d5c40f73ab40878df04860bc00e876",
+      "sha": "ec59a29",
+      "fullSha": "ec59a29a03d5c40f73ab40878df04860bc00e876",
+      "owner": "github-actions",
+      "published": "2026-11-16",
+      "label": "commit",
+      "repo": "K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "title": "chore: update security scan report [skip ci]",
+      "description": "chore: update security scan report [skip ci]",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/2d2065fb4520fa3f3f2bcf61cff26ec8b7eba4b5",
+      "sha": "2d2065f",
+      "fullSha": "2d2065fb4520fa3f3f2bcf61cff26ec8b7eba4b5",
+      "owner": "github-actions",
+      "published": "2026-11-09",
+      "label": "commit",
+      "repo": "K-Dense-AI/scientific-agent-skills"
+    },
     {
       "title": "chore: update security scan report [skip ci]",
       "description": "chore: update security scan report [skip ci]",
@@ -116,61 +171,6 @@
       "fullSha": "200dd3e8728276cfd8ae29435e66a45fb4e2a14e",
       "owner": "timothykassis",
       "published": "2026-10-01",
-      "label": "commit",
-      "repo": "K-Dense-AI/scientific-agent-skills"
-    },
-    {
-      "title": "Updatea all skills to lates API endpoints, packages and docs",
-      "description": "Updatea all skills to lates API endpoints, packages and docs",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/a92663a0214b3b9fa1ba6b958284ffd919c00a0c",
-      "sha": "a92663a",
-      "fullSha": "a92663a0214b3b9fa1ba6b958284ffd919c00a0c",
-      "owner": "timothykassis",
-      "published": "2026-10-01",
-      "label": "commit",
-      "repo": "K-Dense-AI/scientific-agent-skills"
-    },
-    {
-      "title": "Update readme",
-      "description": "Update readme",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/91497e335489dcb544ec8ddc8f6b7ce5fd6d1121",
-      "sha": "91497e3",
-      "fullSha": "91497e335489dcb544ec8ddc8f6b7ce5fd6d1121",
-      "owner": "timothykassis",
-      "published": "2026-10-01",
-      "label": "commit",
-      "repo": "K-Dense-AI/scientific-agent-skills"
-    },
-    {
-      "title": "test(generate-image): recognize unsupported size disclaimers",
-      "description": "test(generate-image): recognize unsupported size disclaimers\n\nKeep rejecting size flag examples while allowing both existing negative capability warnings. Scope the CLI rejection test to its actual behavior.",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/4537e63f1a50b31e46933cd77324a499f2be1299",
-      "sha": "4537e63",
-      "fullSha": "4537e63f1a50b31e46933cd77324a499f2be1299",
-      "owner": "timothykassis",
-      "published": "2026-10-01",
-      "label": "commit",
-      "repo": "K-Dense-AI/scientific-agent-skills"
-    },
-    {
-      "title": "remove: delete CLAUDE.md as repository guidance is now consolidated i…",
-      "description": "remove: delete CLAUDE.md as repository guidance is now consolidated in AGENTS.md",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/8b078d6bedfb99672cb703664ccf170f89665cb8",
-      "sha": "8b078d6",
-      "fullSha": "8b078d6bedfb99672cb703664ccf170f89665cb8",
-      "owner": "timothykassis",
-      "published": "2026-10-01",
-      "label": "commit",
-      "repo": "K-Dense-AI/scientific-agent-skills"
-    },
-    {
-      "title": "fix(analytical-method-validation): normalize JSON records like CSV",
-      "description": "fix(analytical-method-validation): normalize JSON records like CSV\n\nFixes #295. Strip JSON keys and string values, preserve zero and null handling, and compare CLI results across padded JSON and CSV inputs.",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/32960cda7b20f8db185fa36becd5c2a7e164713d",
-      "sha": "32960cd",
-      "fullSha": "32960cda7b20f8db185fa36becd5c2a7e164713d",
-      "owner": "timothykassis",
-      "published": "2026-09-30",
       "label": "commit",
       "repo": "K-Dense-AI/scientific-agent-skills"
     }
