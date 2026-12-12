@@ -1,20 +1,30 @@
 {
   "sourceKey": "hackernews",
-  "savedAt": "2026-12-11T17:50:28Z",
+  "savedAt": "2026-12-12T05:46:00Z",
   "label": "Hacker News 热门",
-  "description": "近 7 天 HN 高互动讨论（2026-12-11，共 20 条）",
+  "description": "近 7 天 HN 高互动讨论（2026-12-12，共 20 条）",
   "updateFrequency": "twice-daily",
-  "fetchedDate": "2026-12-11",
+  "fetchedDate": "2026-12-12",
   "items": [
     {
       "title": "GitHub Sponsors took a $1k fee on a $1k donation",
       "description": "",
       "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "score": 3064,
-      "comments": 866,
+      "score": 3089,
+      "comments": 885,
       "owner": "hyperknot",
       "published": "2026-12-10T12:11:35Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50837118"
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "description": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856</a>",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "score": 1910,
+      "comments": 923,
+      "owner": "theorchid",
+      "published": "2026-12-11T12:28:05Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50852005"
     },
     {
       "title": "Tell HN: Ten years ago I asked HN for help",
@@ -27,21 +37,11 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50805617"
     },
     {
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "description": "",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "score": 1403,
-      "comments": 645,
-      "owner": "theorchid",
-      "published": "2026-12-11T12:28:05Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50852005"
-    },
-    {
       "title": "Nano Banana 3",
       "description": "",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 1312,
-      "comments": 592,
+      "score": 1314,
+      "comments": 593,
       "owner": "ollin",
       "published": "2026-12-08T17:03:55Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50810966"
@@ -50,8 +50,8 @@
       "title": "The internet needs new locks. Don't let NSA pick them",
       "description": "",
       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "score": 1293,
-      "comments": 544,
+      "score": 1304,
+      "comments": 547,
       "owner": "charlieok",
       "published": "2026-12-09T18:16:47Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50826306"
@@ -60,17 +60,27 @@
       "title": "Your Attention Costs $100k",
       "description": "",
       "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "score": 1292,
+      "score": 1293,
       "comments": 508,
       "owner": "tornikeo",
       "published": "2026-12-05T10:41:53Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50772169"
     },
     {
+      "title": "GPT-6.3 Astra",
+      "description": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a>",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1289,
+      "comments": 724,
+      "owner": "sfkgtbor",
+      "published": "2026-12-11T18:57:48Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50857431"
+    },
+    {
       "title": "Thank You HN: Six Years of Mathematics",
       "description": "Six years ago, the HN comment <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.<p>One module led to another and earlier this year I completed my Master&#x27;s in Mathematics with Distinction.<p>I&#x27;ve written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:<p><a href=\"https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html\" rel=\"nofollow\">https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html</a><p>Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!",
       "url": "https://news.ycombinator.com/item?id=50798828",
-      "score": 1283,
+      "score": 1286,
       "comments": 171,
       "owner": "susam",
       "published": "2026-12-07T18:46:09Z",
@@ -90,8 +100,8 @@
       "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
       "description": "",
       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "score": 1176,
-      "comments": 722,
+      "score": 1197,
+      "comments": 727,
       "owner": "janee",
       "published": "2026-12-10T10:10:33Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50836021"
@@ -110,8 +120,8 @@
       "title": "Ask HN: I'm burned out",
       "description": "I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don&#x27;t think I&#x27;ve been this burnt out in my entire career.<p>It feels that I can&#x27;t keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to create things has gone up.<p>I can bring ideas to life with a lot more ease, but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before.<p>So, I don&#x27;t know, it feels pointless. What&#x27;s the point of me being able to create amazing software solutions, solve problems if no one wants it, if no one is really paying attention because everyone is so incredibly saturated with so much stuff that is coming, good and bad.<p>How&#x27;s everyone else coping with this? Any strategies, anything that you&#x27;re doing differently? And anyone that can relate to what I&#x27;m saying?",
       "url": "https://news.ycombinator.com/item?id=50808749",
-      "score": 1148,
-      "comments": 655,
+      "score": 1154,
+      "comments": 656,
       "owner": "allanmacgregor",
       "published": "2026-12-08T14:25:02Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50808749"
@@ -120,18 +130,28 @@
       "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
       "description": "<a href=\"https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf</a>",
       "url": "https://twitter.com/i/trending/2130681329087906197",
-      "score": 1141,
-      "comments": 674,
+      "score": 1147,
+      "comments": 679,
       "owner": "bigwheels",
       "published": "2026-12-09T18:43:50Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50826766"
     },
     {
+      "title": "Is your son an open source AI hacker?",
+      "description": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 1113,
+      "comments": 195,
+      "owner": "lxe",
+      "published": "2026-12-11T05:00:21Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50848787"
+    },
+    {
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "description": "",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 1109,
-      "comments": 678,
+      "score": 1111,
+      "comments": 679,
       "owner": "encyclopedism",
       "published": "2026-12-08T14:48:53Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50809071"
@@ -147,6 +167,16 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50810882"
     },
     {
+      "title": "Evangelion UI",
+      "description": "",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "score": 1052,
+      "comments": 189,
+      "owner": "frownyface",
+      "published": "2026-12-10T18:28:53Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50842081"
+    },
+    {
       "title": "Ask HN: Is learning a waste of time?",
       "description": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could &quot;clone it with AI&quot; in 25 minutes.<p>They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin.<p>It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn&#x27;t seem all that far fetched when looking 5-10 years into the future) what&#x27;s the point in learning these things?<p>If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won&#x27;t just be made obsolete by a smarter computer?<p>The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road.<p>Now I&#x27;m not so sure. And I don&#x27;t know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something?<p>How am I supposed to know what to invest my time into career-wise when things are changing so quickly?",
       "url": "https://news.ycombinator.com/item?id=50797973",
@@ -157,14 +187,14 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50797973"
     },
     {
-      "title": "Evangelion UI",
+      "title": "New Danish social network Theta reaches 86k users in two days",
       "description": "",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "score": 994,
-      "comments": 176,
-      "owner": "frownyface",
-      "published": "2026-12-10T18:28:53Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50842081"
+      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+      "score": 991,
+      "comments": 457,
+      "owner": "qznc",
+      "published": "2026-12-10T11:14:54Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50836606"
     },
     {
       "title": "Making open-source models reliable research assistants for mathematicians",
@@ -175,36 +205,6 @@
       "owner": "iamjs",
       "published": "2026-12-06T16:04:41Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50784883"
-    },
-    {
-      "title": "New Danish social network Theta reaches 86k users in two days",
-      "description": "",
-      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
-      "score": 972,
-      "comments": 448,
-      "owner": "qznc",
-      "published": "2026-12-10T11:14:54Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50836606"
-    },
-    {
-      "title": "Is your son an open source AI hacker?",
-      "description": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "score": 946,
-      "comments": 163,
-      "owner": "lxe",
-      "published": "2026-12-11T05:00:21Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50848787"
-    },
-    {
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "description": "",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "score": 891,
-      "comments": 499,
-      "owner": "DeepLogin",
-      "published": "2026-12-05T06:44:19Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50770970"
     }
   ]
 }
