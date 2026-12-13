@@ -1,6 +1,6 @@
 {
   "sourceKey": "hackernews",
-  "savedAt": "2026-12-13T13:13:18Z",
+  "savedAt": "2026-12-13T15:43:43Z",
   "label": "Hacker News 热门",
   "description": "近 7 天 HN 高互动讨论（2026-12-13，共 20 条）",
   "updateFrequency": "twice-daily",
@@ -10,8 +10,8 @@
       "title": "GitHub Sponsors took a $1k fee on a $1k donation",
       "description": "",
       "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "score": 3103,
-      "comments": 890,
+      "score": 3106,
+      "comments": 891,
       "owner": "hyperknot",
       "published": "2026-12-10T12:11:35Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50837118"
@@ -21,7 +21,7 @@
       "description": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856</a>",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "score": 2087,
-      "comments": 1007,
+      "comments": 1009,
       "owner": "theorchid",
       "published": "2026-12-11T12:28:05Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50852005"
@@ -30,8 +30,8 @@
       "title": "GPT-6.3 Astra",
       "description": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a>",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "score": 1731,
-      "comments": 983,
+      "score": 1735,
+      "comments": 986,
       "owner": "sfkgtbor",
       "published": "2026-12-11T18:57:48Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50857431"
@@ -97,14 +97,14 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50808749"
     },
     {
-      "title": "LLM UI smells and how to avoid them",
-      "description": "",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 1162,
-      "comments": 369,
-      "owner": "supermatt",
-      "published": "2026-12-06T13:36:11Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50783703"
+      "title": "Is your son an open source AI hacker?",
+      "description": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 1156,
+      "comments": 201,
+      "owner": "lxe",
+      "published": "2026-12-11T05:00:21Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50848787"
     },
     {
       "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
@@ -115,16 +115,6 @@
       "owner": "bigwheels",
       "published": "2026-12-09T18:43:50Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50826766"
-    },
-    {
-      "title": "Is your son an open source AI hacker?",
-      "description": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "score": 1152,
-      "comments": 200,
-      "owner": "lxe",
-      "published": "2026-12-11T05:00:21Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50848787"
     },
     {
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
@@ -140,7 +130,7 @@
       "title": "The EU is sneaking Chat Control through the backdoor",
       "description": "",
       "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "score": 1083,
+      "score": 1084,
       "comments": 480,
       "owner": "iamnothere",
       "published": "2026-12-08T16:59:41Z",
@@ -150,7 +140,7 @@
       "title": "Evangelion UI",
       "description": "",
       "url": "https://www.ff.bio/ui/evangelion",
-      "score": 1073,
+      "score": 1074,
       "comments": 196,
       "owner": "frownyface",
       "published": "2026-12-10T18:28:53Z",
@@ -167,6 +157,16 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50797973"
     },
     {
+      "title": "Stop the STOP CSAM Act",
+      "description": "",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "score": 1008,
+      "comments": 322,
+      "owner": "matthewdgreen",
+      "published": "2026-12-11T15:49:40Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50854703"
+    },
+    {
       "title": "New Danish social network Theta reaches 86k users in two days",
       "description": "",
       "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
@@ -177,20 +177,10 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50836606"
     },
     {
-      "title": "Stop the STOP CSAM Act",
-      "description": "",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "score": 998,
-      "comments": 314,
-      "owner": "matthewdgreen",
-      "published": "2026-12-11T15:49:40Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50854703"
-    },
-    {
       "title": "OpenFace – A permanent archive for open-source AI models",
       "description": "",
       "url": "https://openface.co/",
-      "score": 994,
+      "score": 995,
       "comments": 183,
       "owner": "RachelF",
       "published": "2026-12-11T08:57:01Z",
@@ -205,6 +195,16 @@
       "owner": "iamjs",
       "published": "2026-12-06T16:04:41Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50784883"
+    },
+    {
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "description": "",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "score": 977,
+      "comments": 502,
+      "owner": "toss1",
+      "published": "2026-12-11T02:39:54Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50847856"
     }
   ]
 }
