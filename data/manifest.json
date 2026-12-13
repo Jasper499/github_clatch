@@ -2096,6 +2096,12 @@
     ],
     "natureSkills": [
       {
+        "date": "2026-12-13T154420Z",
+        "day": "2026-12-13",
+        "savedAt": "2026-12-13T15:44:20Z",
+        "itemCount": 18
+      },
+      {
         "date": "2026-12-12T170135Z",
         "day": "2026-12-12",
         "savedAt": "2026-12-12T17:01:35Z",
@@ -2808,15 +2814,15 @@
         "day": "2026-11-08",
         "savedAt": "2026-11-08T18:43:15Z",
         "itemCount": 18
-      },
-      {
-        "date": "2026-11-08T091152Z",
-        "day": "2026-11-08",
-        "savedAt": "2026-11-08T09:11:52Z",
-        "itemCount": 18
       }
     ],
     "natureSkillsCommits": [
+      {
+        "date": "2026-12-13T154420Z",
+        "day": "2026-12-13",
+        "savedAt": "2026-12-13T15:44:20Z",
+        "itemCount": 15
+      },
       {
         "date": "2026-12-12T170135Z",
         "day": "2026-12-12",
@@ -3530,12 +3536,6 @@
         "day": "2026-11-08",
         "savedAt": "2026-11-08T18:43:15Z",
         "itemCount": 15
-      },
-      {
-        "date": "2026-11-08T091152Z",
-        "day": "2026-11-08",
-        "savedAt": "2026-11-08T09:11:52Z",
-        "itemCount": 0
       }
     ],
     "scientificSkills": [
@@ -7149,7 +7149,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-13T15:43:43Z",
+  "updatedAt": "2026-12-13T15:44:20Z",
   "search": {
     "github": [
       {
@@ -7338,20 +7338,20 @@
     "natureSkills": [
       {
         "month": "2026-12",
-        "items": 558,
-        "bytes": 280335
+        "items": 576,
+        "bytes": 289378
       },
       {
         "month": "2026-11",
-        "items": 1602,
-        "bytes": 804829
+        "items": 1584,
+        "bytes": 795786
       }
     ],
     "natureSkillsCommits": [
       {
         "month": "2026-12",
-        "items": 465,
-        "bytes": 211207
+        "items": 480,
+        "bytes": 218280
       },
       {
         "month": "2026-11",

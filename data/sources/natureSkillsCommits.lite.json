@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-12T17:01:35Z",
+  "savedAt": "2026-12-13T15:44:20Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "16c929d45e0f173009e6dc56c79e15058ce98060",
+  "latestSha": "0f3ef4c81e813a12114347567689365f09b8bd7a",
   "items": [
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/0f3ef4c81e813a12114347567689365f09b8bd7a",
+      "sha": "0f3ef4c",
+      "fullSha": "0f3ef4c81e813a12114347567689365f09b8bd7a",
+      "owner": "github-actions",
+      "published": "2026-12-13",
+      "label": "commit"
+    },
     {
       "title": "Merge pull request #306 from gabsferreira/feat/searchapi-google-scholar",
       "description": "Merge pull request #306 from gabsferreira/feat/searchapi-google-scholar\n\ndocs(nature-academic-search): optional Google Scholar results as JSON through SearchApi",
@@ -143,16 +153,6 @@
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/f46d7c7cb8c35faf734aa4114335fb86718658e4",
       "sha": "f46d7c7",
       "fullSha": "f46d7c7cb8c35faf734aa4114335fb86718658e4",
-      "owner": "YBB1212",
-      "published": "2026-11-30",
-      "label": "commit"
-    },
-    {
-      "title": "feat: add nature-rockmech overlay for rock-mechanics and mining-engin…",
-      "description": "feat: add nature-rockmech overlay for rock-mechanics and mining-engineering journals\n\nAdds skills/nature-rockmech, an overlay skill that adapts the shared writing\ndiscipline to English-language rock-mechanics and mining-engineering journals\n(IJRMMS, RMRE, TUST, IJMST, JRMGE).\n\nThe overlay follows the existing static/dynamic split: SKILL.md routes through\nits own manifest.yaml, reuses ../nature-shared/core/* by relative path, and\nleaves every upstream file untouched apart from the two README index entries.\n\nTwo axes:\n- paper_type: experimental / numerical / mixed / review / research\n- journal:    elsevier-rockmech (default) / ijrmms / rmre / ijmst\n\nSection and language fragments are intentionally NOT duplicated; they continue\nto load from nature-polishing, so upstream updates keep flowing.\n\nDomain content is reverse-engineered from 45 full-text papers (35\nengineering-journal papers plus 10 Nature-portfolio contrast samples). Every\ntechnical rule in the fragments carries an evidence ID (e.g. [E23]) that\nresolves in references/evidence-matrix.md; rules without a sample behind them\nare marked [推断]. references/nature-tier-contrast.md exists only to rebut\nNature-side advice when it is aimed at an engineering-journal manuscript.\n\nStatus is Beta with the remaining gaps recorded in manifest.yaml and README:\n3 of 35 samples report mesh independence (0 of 10 Nature samples), no sample\ngives Rayleigh damping, and the rules have not yet been validated on a live\nsubmission.",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/a5287502de03766b5e3acbd8b03b33c63ed0f3f9",
-      "sha": "a528750",
-      "fullSha": "a5287502de03766b5e3acbd8b03b33c63ed0f3f9",
       "owner": "YBB1212",
       "published": "2026-11-30",
       "label": "commit"
