@@ -6,52 +6,100 @@
   "description": "GitHub / HN / Weibo / Journals / Skills aggregator",
   "items": [
     {
-      "id": "hackernews:https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "title": "[Hacker News 热门] GitHub Sponsors took a $1k fee on a $1k donation",
-      "date_published": "2026-12-14T09:08:50Z"
+      "id": "github:https://github.com/tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "title": "[GitHub 热门新项目] tiann/iDroid",
+      "date_published": "2026-12-14T15:14:17Z"
     },
     {
-      "id": "hackernews:https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "title": "[Hacker News 热门] Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "date_published": "2026-12-14T09:08:50Z"
+      "id": "github:https://github.com/51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "title": "[GitHub 热门新项目] 51bodila/all-uncensored-ai",
+      "date_published": "2026-12-14T15:14:17Z"
     },
     {
-      "id": "hackernews:https://openai.com/index/introducing-gpt-6-3-astra/",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "title": "[Hacker News 热门] GPT-6.3 Astra",
-      "date_published": "2026-12-14T09:08:50Z"
+      "id": "github:https://github.com/RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "title": "[GitHub 热门新项目] RitOnchain/awesome-claude-trading",
+      "date_published": "2026-12-14T15:14:17Z"
     },
     {
-      "id": "hackernews:https://news.ycombinator.com/item?id=50805617",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "title": "[Hacker News 热门] Tell HN: Ten years ago I asked HN for help",
-      "date_published": "2026-12-14T09:08:50Z"
+      "id": "github:https://github.com/51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "title": "[GitHub 热门新项目] 51bodila/quant-trading-math",
+      "date_published": "2026-12-14T15:14:17Z"
     },
     {
-      "id": "hackernews:https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "title": "[Hacker News 热门] Nano Banana 3",
-      "date_published": "2026-12-14T09:08:50Z"
+      "id": "github:https://github.com/anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "title": "[GitHub 热门新项目] anshpay/simbox",
+      "date_published": "2026-12-14T15:14:17Z"
     },
     {
-      "id": "hackernews:https://soghoian.net/blog/internet-needs-new-locks/",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "title": "[Hacker News 热门] The internet needs new locks. Don't let NSA pick them",
-      "date_published": "2026-12-14T09:08:50Z"
+      "id": "github:https://github.com/Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "title": "[GitHub 热门新项目] Misakago/langcore-live2d-studio",
+      "date_published": "2026-12-14T15:14:17Z"
     },
     {
-      "id": "hackernews:https://news.ycombinator.com/item?id=50798828",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "title": "[Hacker News 热门] Thank You HN: Six Years of Mathematics",
-      "date_published": "2026-12-14T09:08:50Z"
+      "id": "github:https://github.com/QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "title": "[GitHub 热门新项目] QwenLM/Qwen-SVG",
+      "date_published": "2026-12-14T15:14:17Z"
     },
     {
-      "id": "hackernews:https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "title": "[Hacker News 热门] Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "date_published": "2026-12-14T09:08:50Z"
+      "id": "github:https://github.com/RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "title": "[GitHub 热门新项目] RitOnchain/awesome-free-ai-apis",
+      "date_published": "2026-12-14T15:14:17Z"
+    },
+    {
+      "id": "githubActive:https://github.com/public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "title": "[GitHub 活跃项目] public-apis/public-apis",
+      "date_published": "2026-12-14T15:14:17Z"
+    },
+    {
+      "id": "githubActive:https://github.com/morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "title": "[GitHub 活跃项目] morluto/rea",
+      "date_published": "2026-12-14T15:14:17Z"
+    },
+    {
+      "id": "githubActive:https://github.com/freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "title": "[GitHub 活跃项目] freeCodeCamp/freeCodeCamp",
+      "date_published": "2026-12-14T15:14:17Z"
+    },
+    {
+      "id": "githubActive:https://github.com/EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "title": "[GitHub 活跃项目] EbookFoundation/free-programming-books",
+      "date_published": "2026-12-14T15:14:17Z"
+    },
+    {
+      "id": "githubActive:https://github.com/openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "title": "[GitHub 活跃项目] openclaw/openclaw",
+      "date_published": "2026-12-14T15:14:17Z"
+    },
+    {
+      "id": "githubActive:https://github.com/nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "title": "[GitHub 活跃项目] nilbuild/developer-roadmap",
+      "date_published": "2026-12-14T15:14:17Z"
+    },
+    {
+      "id": "githubActive:https://github.com/mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "title": "[GitHub 活跃项目] mattpocock/skills",
+      "date_published": "2026-12-14T15:14:17Z"
+    },
+    {
+      "id": "githubActive:https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "title": "[GitHub 活跃项目] awesome-selfhosted/awesome-selfhosted",
+      "date_published": "2026-12-14T15:14:17Z"
     }
   ]
 }

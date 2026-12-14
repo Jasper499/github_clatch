@@ -156,15 +156,16 @@ Because a factory's agents, workflows, and skills live in version control, teams
 
 ## Where can I use the Open Factory Spec?
 
-- **[Warp Factories](https://www.warp.dev/factories)** implements this specification to run, visualize, score, and benchmark software factories in the cloud. Read the [Warp Factories documentation](https://docs.warp.dev/factories/) to get started.
+- **[Warp Factories](https://www.warp.dev/factories)** runs, visualizes, scores, and benchmarks software factories in the cloud. Its Factory files use a separate runtime schema version. Read the [Warp Factories documentation](https://docs.warp.dev/factories/) for the format it accepts.
 - **Custom runtimes and tools:** The Open Factory Spec separates what a factory does from the infrastructure that runs it. Teams and tool authors can build their own compatible runtimes, editor integrations, CI checks, and shared factory templates without locking into a single provider.
 
-*Project status: The Open Factory Spec (`v0.1`) was developed by Warp through its experience building and operating software factories at scale. It is initially maintained by Warp, with the intention of opening its development to broader ecosystem participation over time.*
+*Project status: The Open Factory Spec (`v0.2.0`) was developed by Warp through its experience building and operating software factories at scale. It is initially maintained by Warp, with the intention of opening its development to broader ecosystem participation over time.*
 
 ## Getting started
 
-- **[Normative Specification (`SPEC.md`)](./SPEC.md):** Complete `v0.1` rules for directory layout, file formats, inheritance, Blueprint execution, and cross-file invariants.
-- **[Example Factories](https://github.com/warpdotdev/warp-factory-examples/tree/main/examples):** Working factory definitions covering quickstarts, Blueprint workflows, integrations, automations, and multi-harness setups.
+- **[Normative Specification (`SPEC.md`)](./SPEC.md):** Complete `v0.2.0` rules for directory layout, file formats, inheritance, hook enforcement, Blueprint execution, and cross-file invariants.
+- **[Historical v0.1 snapshot](https://github.com/warpdotdev/open-factory-spec/tree/a2e08ab586c0c962b19a74cec89781c8bd6f88fa):** Use these schemas with definitions that declare `schemaVersion: "0.1"`.
+- **[Example Factories](https://github.com/warpdotdev/warp-factory-examples/tree/main/examples):** Examples for the Warp runtime, not validation fixtures for the public schemas.
 - **[Component Guides (`docs/`)](./docs/):** Short overviews and examples for each part of a factory definition.
 - **[JSON Schemas (`schemas/`)](./schemas/):** Schemas for editor autocomplete and validation.
 
