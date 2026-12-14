@@ -1,12 +1,23 @@
 {
   "sourceKey": "scientificSkillsCommits",
-  "savedAt": "2026-12-13T16:39:24Z",
+  "savedAt": "2026-12-14T17:58:53Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "K-Dense-AI/scientific-agent-skills",
-  "latestSha": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+  "latestSha": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
   "items": [
+    {
+      "title": "chore: update security scan report [skip ci]",
+      "description": "chore: update security scan report [skip ci]",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/157fc7be3a4b6784821be0b58fa19d69b26990e0",
+      "sha": "157fc7b",
+      "fullSha": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+      "owner": "github-actions",
+      "published": "2026-12-14",
+      "label": "commit",
+      "repo": "K-Dense-AI/scientific-agent-skills"
+    },
     {
       "title": "chore: update security scan report [skip ci]",
       "description": "chore: update security scan report [skip ci]",
@@ -156,17 +167,6 @@
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/ed4cea6cb24b0588f144264125e255ce8ce43f66",
       "sha": "ed4cea6",
       "fullSha": "ed4cea6cb24b0588f144264125e255ce8ce43f66",
-      "owner": "timothykassis",
-      "published": "2026-10-01",
-      "label": "commit",
-      "repo": "K-Dense-AI/scientific-agent-skills"
-    },
-    {
-      "title": "Bump version",
-      "description": "Bump version",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/200dd3e8728276cfd8ae29435e66a45fb4e2a14e",
-      "sha": "200dd3e",
-      "fullSha": "200dd3e8728276cfd8ae29435e66a45fb4e2a14e",
       "owner": "timothykassis",
       "published": "2026-10-01",
       "label": "commit",
