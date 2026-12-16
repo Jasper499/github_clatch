@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-16T055250Z",
+  "day": "2026-12-16",
+  "sourceKey": "hackernews",
+  "savedAt": "2026-12-16T05:52:50Z",
+  "label": "Hacker News 热门",
+  "description": "近 7 天 HN 高互动讨论（2026-12-16，共 20 条）",
+  "updateFrequency": "twice-daily",
+  "fetchedDate": "2026-12-16",
+  "items": [
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "description": "",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "score": 3114,
+      "comments": 897,
+      "owner": "hyperknot",
+      "published": "2026-12-10T12:11:35Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50837118"
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "description": "",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "score": 2333,
+      "comments": 999,
+      "owner": "dares2573",
+      "published": "2026-12-14T12:40:17Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50889013"
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "description": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856</a>",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "score": 2104,
+      "comments": 1023,
+      "owner": "theorchid",
+      "published": "2026-12-11T12:28:05Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50852005"
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "description": "",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 1982,
+      "comments": 1027,
+      "owner": "edent",
+      "published": "2026-12-15T16:03:32Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906571"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "description": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a>",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1777,
+      "comments": 1009,
+      "owner": "sfkgtbor",
+      "published": "2026-12-11T18:57:48Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50857431"
+    },
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "description": "",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "score": 1762,
+      "comments": 278,
+      "owner": "tadhglewis",
+      "published": "2026-12-14T11:52:31Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50888574"
+    },
+    {
+      "title": "Skydive",
+      "description": "",
+      "url": "https://openai.com/index/meet-skydive/",
+      "score": 1672,
+      "comments": 1443,
+      "owner": "amima",
+      "published": "2026-12-14T19:02:44Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50895017"
+    },
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "description": "",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "score": 1316,
+      "comments": 555,
+      "owner": "charlieok",
+      "published": "2026-12-09T18:16:47Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50826306"
+    },
+    {
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "description": "",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "score": 1215,
+      "comments": 733,
+      "owner": "janee",
+      "published": "2026-12-10T10:10:33Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50836021"
+    },
+    {
+      "title": "Is your son an open source AI hacker?",
+      "description": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 1165,
+      "comments": 203,
+      "owner": "lxe",
+      "published": "2026-12-11T05:00:21Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50848787"
+    },
+    {
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "description": "<a href=\"https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf</a>",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "score": 1159,
+      "comments": 690,
+      "owner": "bigwheels",
+      "published": "2026-12-09T18:43:50Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50826766"
+    },
+    {
+      "title": "Evangelion UI",
+      "description": "",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "score": 1085,
+      "comments": 198,
+      "owner": "frownyface",
+      "published": "2026-12-10T18:28:53Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50842081"
+    },
+    {
+      "title": "Stop the STOP CSAM Act",
+      "description": "",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "score": 1039,
+      "comments": 339,
+      "owner": "matthewdgreen",
+      "published": "2026-12-11T15:49:40Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50854703"
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "description": "",
+      "url": "https://openface.co/",
+      "score": 1010,
+      "comments": 185,
+      "owner": "RachelF",
+      "published": "2026-12-11T08:57:01Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50850418"
+    },
+    {
+      "title": "New Danish social network Theta reaches 86k users in two days",
+      "description": "",
+      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+      "score": 1005,
+      "comments": 459,
+      "owner": "qznc",
+      "published": "2026-12-10T11:14:54Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50836606"
+    },
+    {
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "description": "",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "score": 987,
+      "comments": 510,
+      "owner": "toss1",
+      "published": "2026-12-11T02:39:54Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50847856"
+    },
+    {
+      "title": "How Diplomats See the World",
+      "description": "",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "score": 959,
+      "comments": 215,
+      "owner": "jdjxicndkso",
+      "published": "2026-12-12T01:09:04Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50861500"
+    },
+    {
+      "title": "Permission received from Arm to keep running this site",
+      "description": "",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "score": 939,
+      "comments": 113,
+      "owner": "tech234a",
+      "published": "2026-12-14T18:28:49Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50894458"
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "description": "",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "score": 910,
+      "comments": 434,
+      "owner": "bigwheels",
+      "published": "2026-12-15T00:41:50Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50899404"
+    },
+    {
+      "title": "Why are we taking AI executives seriously?",
+      "description": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives?\nWhen in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually believe they want the government to regulate them? No, you knuckleheads: they want regulat<p>Edit: I just realized this cut off my copy and paste. Oops. This is what I get for posting from bed before coffee. My deepest apologies. Hopefully the conversation is good nonetheless! I promise not to do that again and will proofread before posting and falling back asleep.<p>The thought finished with regulatory capture.",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "score": 853,
+      "comments": 794,
+      "owner": "blackcatsec",
+      "published": "2026-12-09T14:23:33Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50822944"
+    }
+  ]
+}
