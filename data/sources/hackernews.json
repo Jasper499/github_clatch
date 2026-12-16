@@ -1,6 +1,6 @@
 {
   "sourceKey": "hackernews",
-  "savedAt": "2026-12-16T05:52:50Z",
+  "savedAt": "2026-12-16T13:17:54Z",
   "label": "Hacker News 热门",
   "description": "近 7 天 HN 高互动讨论（2026-12-16，共 20 条）",
   "updateFrequency": "twice-daily",
@@ -20,11 +20,21 @@
       "title": "DeepSeek-v4.1-Flash-1214",
       "description": "",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 2333,
-      "comments": 999,
+      "score": 2346,
+      "comments": 1000,
       "owner": "dares2573",
       "published": "2026-12-14T12:40:17Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50889013"
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "description": "",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 2310,
+      "comments": 1159,
+      "owner": "edent",
+      "published": "2026-12-15T16:03:32Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906571"
     },
     {
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
@@ -35,16 +45,6 @@
       "owner": "theorchid",
       "published": "2026-12-11T12:28:05Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50852005"
-    },
-    {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "description": "",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1982,
-      "comments": 1027,
-      "owner": "edent",
-      "published": "2026-12-15T16:03:32Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50906571"
     },
     {
       "title": "GPT-6.3 Astra",
@@ -60,8 +60,8 @@
       "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
       "description": "",
       "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "score": 1762,
-      "comments": 278,
+      "score": 1767,
+      "comments": 280,
       "owner": "tadhglewis",
       "published": "2026-12-14T11:52:31Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50888574"
@@ -70,8 +70,8 @@
       "title": "Skydive",
       "description": "",
       "url": "https://openai.com/index/meet-skydive/",
-      "score": 1672,
-      "comments": 1443,
+      "score": 1681,
+      "comments": 1463,
       "owner": "amima",
       "published": "2026-12-14T19:02:44Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50895017"
@@ -120,7 +120,7 @@
       "title": "Evangelion UI",
       "description": "",
       "url": "https://www.ff.bio/ui/evangelion",
-      "score": 1085,
+      "score": 1086,
       "comments": 198,
       "owner": "frownyface",
       "published": "2026-12-10T18:28:53Z",
@@ -140,7 +140,7 @@
       "title": "OpenFace – A permanent archive for open-source AI models",
       "description": "",
       "url": "https://openface.co/",
-      "score": 1010,
+      "score": 1011,
       "comments": 185,
       "owner": "RachelF",
       "published": "2026-12-11T08:57:01Z",
@@ -170,18 +170,28 @@
       "title": "How Diplomats See the World",
       "description": "",
       "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "score": 959,
-      "comments": 215,
+      "score": 962,
+      "comments": 217,
       "owner": "jdjxicndkso",
       "published": "2026-12-12T01:09:04Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50861500"
     },
     {
+      "title": "OpenPilot 1.0",
+      "description": "",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "score": 948,
+      "comments": 328,
+      "owner": "aghuang",
+      "published": "2026-12-15T19:14:36Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50909348"
+    },
+    {
       "title": "Permission received from Arm to keep running this site",
       "description": "",
       "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "score": 939,
-      "comments": 113,
+      "score": 945,
+      "comments": 114,
       "owner": "tech234a",
       "published": "2026-12-14T18:28:49Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50894458"
@@ -190,21 +200,11 @@
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "description": "",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "score": 910,
-      "comments": 434,
+      "score": 924,
+      "comments": 440,
       "owner": "bigwheels",
       "published": "2026-12-15T00:41:50Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50899404"
-    },
-    {
-      "title": "Why are we taking AI executives seriously?",
-      "description": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives?\nWhen in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually believe they want the government to regulate them? No, you knuckleheads: they want regulat<p>Edit: I just realized this cut off my copy and paste. Oops. This is what I get for posting from bed before coffee. My deepest apologies. Hopefully the conversation is good nonetheless! I promise not to do that again and will proofread before posting and falling back asleep.<p>The thought finished with regulatory capture.",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "score": 853,
-      "comments": 794,
-      "owner": "blackcatsec",
-      "published": "2026-12-09T14:23:33Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50822944"
     }
   ]
 }
