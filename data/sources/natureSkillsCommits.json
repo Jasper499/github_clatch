@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-15T21:51:54Z",
+  "savedAt": "2026-12-16T13:18:37Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "0f3ef4c81e813a12114347567689365f09b8bd7a",
+  "latestSha": "2d9b0f4665526241009ac582f420a83b4f136aa0",
   "items": [
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/2d9b0f4665526241009ac582f420a83b4f136aa0",
+      "sha": "2d9b0f4",
+      "fullSha": "2d9b0f4665526241009ac582f420a83b4f136aa0",
+      "owner": "github-actions",
+      "published": "2026-12-16",
+      "label": "commit"
+    },
     {
       "title": "chore: update star history",
       "description": "chore: update star history",
@@ -145,16 +155,6 @@
       "fullSha": "510c84db7651ee11501ba36b2eabb756571949e7",
       "owner": "github-actions",
       "published": "2026-12-01",
-      "label": "commit"
-    },
-    {
-      "title": "docs(nature-rockmech): state that the nature- prefix is the repo name…",
-      "description": "docs(nature-rockmech): state that the nature- prefix is the repo namespace, not the journal",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f46d7c7cb8c35faf734aa4114335fb86718658e4",
-      "sha": "f46d7c7",
-      "fullSha": "f46d7c7cb8c35faf734aa4114335fb86718658e4",
-      "owner": "YBB1212",
-      "published": "2026-11-30",
       "label": "commit"
     }
   ]
