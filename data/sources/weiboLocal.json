@@ -1,8 +1,8 @@
 {
   "sourceKey": "weiboLocal",
-  "savedAt": "2026-12-16T22:21:02Z",
+  "savedAt": "2026-12-16T23:57:25Z",
   "label": "同城",
-  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-16，共 14 条，约每 6 小时更新）",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-16，共 17 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
   "fetchedDate": "2026-12-16",
   "items": [
@@ -10,7 +10,7 @@
       "title": "民航局回应充电宝新规",
       "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84%23&t=31&band_rank=1&Refer=top",
-      "score": 352665,
+      "score": 740600,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
@@ -20,7 +20,7 @@
       "title": "两场峰会中国主张如一",
       "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80%23&t=31&band_rank=1&Refer=top",
-      "score": 202210,
+      "score": 588189,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
@@ -30,121 +30,151 @@
       "title": "甲亢哥弟弟沉迷中式零食吃不停",
       "description": "民生新闻,网红",
       "url": "https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E5%BC%9F%E5%BC%9F%E6%B2%89%E8%BF%B7%E4%B8%AD%E5%BC%8F%E9%9B%B6%E9%A3%9F%E5%90%83%E4%B8%8D%E5%81%9C%23&t=31&band_rank=1&Refer=top",
-      "score": 159171,
+      "score": 587645,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻,网红",
       "onboardTime": 1797443656
     },
     {
+      "title": "外卖员回应雪天别点外卖",
+      "description": "热 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%E9%9B%AA%E5%A4%A9%E5%88%AB%E7%82%B9%E5%A4%96%E5%8D%96%23&t=31&band_rank=1&Refer=top",
+      "score": 587317,
+      "owner": "微博同城",
+      "label": "热",
+      "category": "民生新闻",
+      "onboardTime": 1797435023
+    },
+    {
       "title": "女子带狗吃自助火锅门店永久关停",
       "description": "热 · 民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%90%83%E8%87%AA%E5%8A%A9%E7%81%AB%E9%94%85%E9%97%A8%E5%BA%97%E6%B0%B8%E4%B9%85%E5%85%B3%E5%81%9C%23&t=31&band_rank=1&Refer=top",
-      "score": 81577,
+      "score": 564911,
       "owner": "微博同城",
       "label": "热",
       "category": "民生新闻",
       "onboardTime": 1797428904
     },
     {
-      "title": "外卖员回应雪天别点外卖",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%E9%9B%AA%E5%A4%A9%E5%88%AB%E7%82%B9%E5%A4%96%E5%8D%96%23&t=31&band_rank=1&Refer=top",
-      "score": 55474,
+      "title": "5岁孩子疑因流感引发心肌炎去世",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=5%E5%B2%81%E5%AD%A9%E5%AD%90%E7%96%91%E5%9B%A0%E6%B5%81%E6%84%9F%E5%BC%95%E5%8F%91%E5%BF%83%E8%82%8C%E7%82%8E%E5%8E%BB%E4%B8%96&t=31&band_rank=1&Refer=top",
+      "score": 225419,
       "owner": "微博同城",
-      "label": "",
+      "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1797435023
+      "onboardTime": 1797464720
     },
     {
       "title": "博主晒百万捐款截图实际捐一毛",
       "description": "民生新闻,作品衍生",
       "url": "https://s.weibo.com/weibo?q=%23%E5%8D%9A%E4%B8%BB%E6%99%92%E7%99%BE%E4%B8%87%E6%8D%90%E6%AC%BE%E6%88%AA%E5%9B%BE%E5%AE%9E%E9%99%85%E6%8D%90%E4%B8%80%E6%AF%9B%23&t=31&band_rank=1&Refer=top",
-      "score": 52712,
+      "score": 142163,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻,作品衍生",
       "onboardTime": 1797428425
     },
     {
-      "title": "章莹颖父母仍在小红书直播带货",
-      "description": "热 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%88%B6%E6%AF%8D%E4%BB%8D%E5%9C%A8%E5%B0%8F%E7%BA%A2%E4%B9%A6%E7%9B%B4%E6%92%AD%E5%B8%A6%E8%B4%A7&t=31&band_rank=1&Refer=top",
-      "score": 47914,
-      "owner": "微博同城",
-      "label": "热",
-      "category": "民生新闻",
-      "onboardTime": 1797433763
-    },
-    {
       "title": "男子捉奸连捅情夫12刀获刑14年",
       "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E6%8D%89%E5%A5%B8%E8%BF%9E%E6%8D%85%E6%83%85%E5%A4%AB12%E5%88%80%E8%8E%B7%E5%88%9114%E5%B9%B4&t=31&band_rank=1&Refer=top",
-      "score": 47695,
+      "score": 140819,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
       "onboardTime": 1797436762
     },
     {
-      "title": "父母用孩子身份证买一等座自己坐",
+      "title": "章莹颖父母仍在小红书直播带货",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E7%88%B6%E6%AF%8D%E7%94%A8%E5%AD%A9%E5%AD%90%E8%BA%AB%E4%BB%BD%E8%AF%81%E4%B9%B0%E4%B8%80%E7%AD%89%E5%BA%A7%E8%87%AA%E5%B7%B1%E5%9D%90&t=31&band_rank=1&Refer=top",
-      "score": 36292,
+      "url": "https://s.weibo.com/weibo?q=%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%88%B6%E6%AF%8D%E4%BB%8D%E5%9C%A8%E5%B0%8F%E7%BA%A2%E4%B9%A6%E7%9B%B4%E6%92%AD%E5%B8%A6%E8%B4%A7&t=31&band_rank=1&Refer=top",
+      "score": 140287,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1797421281
+      "onboardTime": 1797433763
+    },
+    {
+      "title": "男子买冰柜多付10800元被拉黑",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E4%B9%B0%E5%86%B0%E6%9F%9C%E5%A4%9A%E4%BB%9810800%E5%85%83%E8%A2%AB%E6%8B%89%E9%BB%91%23&t=31&band_rank=1&Refer=top",
+      "score": 102815,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1797461056
     },
     {
       "title": "妻子出轨被捉奸第三者携子上门寻衅",
       "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E5%A6%BB%E5%AD%90%E5%87%BA%E8%BD%A8%E8%A2%AB%E6%8D%89%E5%A5%B8%E7%AC%AC%E4%B8%89%E8%80%85%E6%90%BA%E5%AD%90%E4%B8%8A%E9%97%A8%E5%AF%BB%E8%A1%85%23&t=31&band_rank=1&Refer=top",
-      "score": 36105,
+      "score": 101741,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
       "onboardTime": 1797426083
     },
     {
-      "title": "关注甘肃会宁地震救援",
-      "description": "突发/灾害",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%85%B3%E6%B3%A8%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E6%95%91%E6%8F%B4%23&t=31&band_rank=1&Refer=top",
-      "score": 35867,
+      "title": "父母用孩子身份证买一等座自己坐",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E7%88%B6%E6%AF%8D%E7%94%A8%E5%AD%A9%E5%AD%90%E8%BA%AB%E4%BB%BD%E8%AF%81%E4%B9%B0%E4%B8%80%E7%AD%89%E5%BA%A7%E8%87%AA%E5%B7%B1%E5%9D%90&t=31&band_rank=1&Refer=top",
+      "score": 93684,
       "owner": "微博同城",
       "label": "",
-      "category": "突发/灾害",
-      "onboardTime": 1797430405
+      "category": "民生新闻",
+      "onboardTime": 1797421281
     },
     {
       "title": "女子带狗吃自助火锅店长劝阻未果",
       "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%90%83%E8%87%AA%E5%8A%A9%E7%81%AB%E9%94%85%E5%BA%97%E9%95%BF%E5%8A%9D%E9%98%BB%E6%9C%AA%E6%9E%9C%23&t=31&band_rank=1&Refer=top",
-      "score": 34900,
+      "score": 77536,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
       "onboardTime": 1797450315
     },
     {
-      "title": "1米63女子花39万断骨增高后坐轮椅",
+      "title": "合肥高架桥积雪直播在线5000人",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%231%E7%B1%B363%E5%A5%B3%E5%AD%90%E8%8A%B139%E4%B8%87%E6%96%AD%E9%AA%A8%E5%A2%9E%E9%AB%98%E5%90%8E%E5%9D%90%E8%BD%AE%E6%A4%85%23&t=31&band_rank=1&Refer=top",
-      "score": 34799,
+      "url": "https://s.weibo.com/weibo?q=%E5%90%88%E8%82%A5%E9%AB%98%E6%9E%B6%E6%A1%A5%E7%A7%AF%E9%9B%AA%E7%9B%B4%E6%92%AD%E5%9C%A8%E7%BA%BF5000%E4%BA%BA&t=31&band_rank=1&Refer=top",
+      "score": 76803,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1797420861
+      "onboardTime": 1797459435
     },
     {
-      "title": "合肥高架桥积雪直播在线5000人",
+      "title": "双汇猪肉抗生素超标38倍",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E5%90%88%E8%82%A5%E9%AB%98%E6%9E%B6%E6%A1%A5%E7%A7%AF%E9%9B%AA%E7%9B%B4%E6%92%AD%E5%9C%A8%E7%BA%BF5000%E4%BA%BA&t=31&band_rank=1&Refer=top",
-      "score": 34707,
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%8C%E6%B1%87%E7%8C%AA%E8%82%89%E6%8A%97%E7%94%9F%E7%B4%A0%E8%B6%85%E6%A0%8738%E5%80%8D&t=31&band_rank=1&Refer=top",
+      "score": 76579,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1797459435
+      "onboardTime": 1797464720
+    },
+    {
+      "title": "关注甘肃会宁地震救援",
+      "description": "突发/灾害",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%85%B3%E6%B3%A8%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E6%95%91%E6%8F%B4%23&t=31&band_rank=1&Refer=top",
+      "score": 66192,
+      "owner": "微博同城",
+      "label": "",
+      "category": "突发/灾害",
+      "onboardTime": 1797430405
+    },
+    {
+      "title": "广东加入全国下雪群聊",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BF%E4%B8%9C%E5%8A%A0%E5%85%A5%E5%85%A8%E5%9B%BD%E4%B8%8B%E9%9B%AA%E7%BE%A4%E8%81%8A%23&t=31&band_rank=1&Refer=top",
+      "score": 65847,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1797434062
     }
   ]
 }
