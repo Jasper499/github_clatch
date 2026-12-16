@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:44:17Z",
+  "updatedAt": "2026-12-16T13:45:11Z",
   "periodDays": 7,
   "weekLabel": "2026-12-07 ~ 2026-12-14",
   "githubUpdatedAt": "2026-12-14T15:14:17Z",
@@ -201,13 +201,13 @@
     },
     "chinaDaily": {
       "label": "China Daily 热门",
-      "description": "China Daily Most Viewed / 首页热门（2026-12-15，共 20 条，每天更新）",
+      "description": "China Daily Most Viewed / 首页热门（2026-12-16，共 20 条，每天更新）",
       "updateFrequency": "daily",
-      "fetchedDate": "2026-12-15",
+      "fetchedDate": "2026-12-16",
       "itemCount": 20
     }
   },
-  "generatedAt": "2026-12-16T13:44:17Z",
+  "generatedAt": "2026-12-16T13:45:11Z",
   "journalsPeriod": "2026-10-31 ~ 2026-12-15",
-  "chinaDailyUpdatedAt": "2026-12-15T22:41:50Z"
+  "chinaDailyUpdatedAt": "2026-12-16T13:45:11Z"
 }
