@@ -1,6 +1,6 @@
 {
   "sourceKey": "hackernews",
-  "savedAt": "2026-12-16T17:03:04Z",
+  "savedAt": "2026-12-16T22:06:27Z",
   "label": "Hacker News 热门",
   "description": "近 7 天 HN 高互动讨论（2026-12-16，共 20 条）",
   "updateFrequency": "twice-daily",
@@ -20,8 +20,8 @@
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "description": "",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 2430,
-      "comments": 1214,
+      "score": 2472,
+      "comments": 1243,
       "owner": "edent",
       "published": "2026-12-15T16:03:32Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50906571"
@@ -30,8 +30,8 @@
       "title": "DeepSeek-v4.1-Flash-1214",
       "description": "",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 2352,
-      "comments": 1004,
+      "score": 2356,
+      "comments": 1008,
       "owner": "dares2573",
       "published": "2026-12-14T12:40:17Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50889013"
@@ -60,7 +60,7 @@
       "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
       "description": "",
       "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "score": 1771,
+      "score": 1775,
       "comments": 280,
       "owner": "tadhglewis",
       "published": "2026-12-14T11:52:31Z",
@@ -70,27 +70,27 @@
       "title": "Skydive",
       "description": "",
       "url": "https://openai.com/index/meet-skydive/",
-      "score": 1684,
-      "comments": 1464,
+      "score": 1688,
+      "comments": 1476,
       "owner": "amima",
       "published": "2026-12-14T19:02:44Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50895017"
     },
     {
-      "title": "The internet needs new locks. Don't let NSA pick them",
+      "title": "The end of Anna's Archive",
       "description": "",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "score": 1317,
-      "comments": 555,
-      "owner": "charlieok",
-      "published": "2026-12-09T18:16:47Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50826306"
+      "url": "https://annas-archive.gl/",
+      "score": 1512,
+      "comments": 346,
+      "owner": "jarboot",
+      "published": "2026-12-16T18:58:40Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50924202"
     },
     {
       "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
       "description": "",
       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "score": 1215,
+      "score": 1216,
       "comments": 735,
       "owner": "janee",
       "published": "2026-12-10T10:10:33Z",
@@ -107,24 +107,24 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50848787"
     },
     {
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "description": "<a href=\"https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf</a>",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "score": 1159,
-      "comments": 690,
-      "owner": "bigwheels",
-      "published": "2026-12-09T18:43:50Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50826766"
-    },
-    {
       "title": "We call upon Congress to protect open source and open-weight A.I.",
       "description": "<a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintelligence.foundation&#x2F;protect-open-models&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...</a>",
       "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 1090,
-      "comments": 354,
+      "score": 1148,
+      "comments": 390,
       "owner": "blueSky1989",
       "published": "2026-12-16T00:36:57Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50913048"
+    },
+    {
+      "title": "openpilot 1.0",
+      "description": "",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "score": 1089,
+      "comments": 420,
+      "owner": "aghuang",
+      "published": "2026-12-15T19:14:36Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50909348"
     },
     {
       "title": "Evangelion UI",
@@ -135,16 +135,6 @@
       "owner": "frownyface",
       "published": "2026-12-10T18:28:53Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50842081"
-    },
-    {
-      "title": "OpenPilot 1.0",
-      "description": "",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 1047,
-      "comments": 385,
-      "owner": "aghuang",
-      "published": "2026-12-15T19:14:36Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50909348"
     },
     {
       "title": "Stop the STOP CSAM Act",
@@ -187,10 +177,20 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50847856"
     },
     {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "score": 983,
+      "comments": 311,
+      "owner": "zdw",
+      "published": "2026-12-16T00:26:59Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50912948"
+    },
+    {
       "title": "How Diplomats See the World",
       "description": "",
       "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "score": 964,
+      "score": 968,
       "comments": 217,
       "owner": "jdjxicndkso",
       "published": "2026-12-12T01:09:04Z",
@@ -200,7 +200,7 @@
       "title": "Permission received from Arm to keep running this site",
       "description": "",
       "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "score": 946,
+      "score": 950,
       "comments": 114,
       "owner": "tech234a",
       "published": "2026-12-14T18:28:49Z",
