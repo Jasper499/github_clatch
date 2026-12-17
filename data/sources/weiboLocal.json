@@ -1,120 +1,100 @@
 {
   "sourceKey": "weiboLocal",
-  "savedAt": "2026-12-17T05:40:03Z",
+  "savedAt": "2026-12-17T09:20:00Z",
   "label": "同城",
-  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-17，共 11 条，约每 6 小时更新）",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-17，共 9 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
   "fetchedDate": "2026-12-17",
   "items": [
     {
-      "title": "全国统一大市场破壁垒畅循环",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E5%9B%BD%E7%BB%9F%E4%B8%80%E5%A4%A7%E5%B8%82%E5%9C%BA%E7%A0%B4%E5%A3%81%E5%9E%92%E7%95%85%E5%BE%AA%E7%8E%AF%23&t=31&band_rank=1&Refer=top",
-      "score": 772855,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1797474379
-    },
-    {
-      "title": "羊年春晚主题3个字含声旁羊",
+      "title": "新入职老师发布极端思想博文被开除",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%983%E4%B8%AA%E5%AD%97%E5%90%AB%E5%A3%B0%E6%97%81%E7%BE%8A%23&t=31&band_rank=1&Refer=top",
-      "score": 400975,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%85%A5%E8%81%8C%E8%80%81%E5%B8%88%E5%8F%91%E5%B8%83%E6%9E%81%E7%AB%AF%E6%80%9D%E6%83%B3%E5%8D%9A%E6%96%87%E8%A2%AB%E5%BC%80%E9%99%A4%23&t=31&band_rank=1&Refer=top",
+      "score": 274649,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1797482182
+      "onboardTime": 1797496821
+    },
+    {
+      "title": "暴雪天不点外卖是体谅还是道德绑架",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9A%B4%E9%9B%AA%E5%A4%A9%E4%B8%8D%E7%82%B9%E5%A4%96%E5%8D%96%E6%98%AF%E4%BD%93%E8%B0%85%E8%BF%98%E6%98%AF%E9%81%93%E5%BE%B7%E7%BB%91%E6%9E%B6%23&t=31&band_rank=1&Refer=top",
+      "score": 273021,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1797498020
+    },
+    {
+      "title": "错抱孩子4年夫妻俩出现抑郁症状",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%94%99%E6%8A%B1%E5%AD%A9%E5%AD%904%E5%B9%B4%E5%A4%AB%E5%A6%BB%E4%BF%A9%E5%87%BA%E7%8E%B0%E6%8A%91%E9%83%81%E7%97%87%E7%8A%B6%23&t=31&band_rank=1&Refer=top",
+      "score": 272772,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1797498020
+    },
+    {
+      "title": "月嫂谎称40多岁雇主发现实为29岁",
+      "description": "热 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9C%88%E5%AB%82%E8%B0%8E%E7%A7%B040%E5%A4%9A%E5%B2%81%E9%9B%87%E4%B8%BB%E5%8F%91%E7%8E%B0%E5%AE%9E%E4%B8%BA29%E5%B2%81%23&t=31&band_rank=1&Refer=top",
+      "score": 271454,
+      "owner": "微博同城",
+      "label": "热",
+      "category": "民生新闻",
+      "onboardTime": 1797493401
     },
     {
       "title": "性商教母被罚后改名继续授课",
-      "description": "新 · 民生新闻",
+      "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E6%80%A7%E5%95%86%E6%95%99%E6%AF%8D%E8%A2%AB%E7%BD%9A%E5%90%8E%E6%94%B9%E5%90%8D%E7%BB%A7%E7%BB%AD%E6%8E%88%E8%AF%BE%23&t=31&band_rank=1&Refer=top",
-      "score": 296542,
+      "score": 225944,
       "owner": "微博同城",
-      "label": "新",
+      "label": "",
       "category": "民生新闻",
       "onboardTime": 1797482061
     },
     {
-      "title": "青稚吃鸡专业对口了",
+      "title": "22人销售病死猪32头被判刑",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E5%90%83%E9%B8%A1%E4%B8%93%E4%B8%9A%E5%AF%B9%E5%8F%A3%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "score": 268354,
+      "url": "https://s.weibo.com/weibo?q=%2322%E4%BA%BA%E9%94%80%E5%94%AE%E7%97%85%E6%AD%BB%E7%8C%AA32%E5%A4%B4%E8%A2%AB%E5%88%A4%E5%88%91%23&t=31&band_rank=1&Refer=top",
+      "score": 220443,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1797481342
-    },
-    {
-      "title": "名创店员称站姿走姿不合规会被批评",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%8D%E5%88%9B%E5%BA%97%E5%91%98%E7%A7%B0%E7%AB%99%E5%A7%BF%E8%B5%B0%E5%A7%BF%E4%B8%8D%E5%90%88%E8%A7%84%E4%BC%9A%E8%A2%AB%E6%89%B9%E8%AF%84%23&t=31&band_rank=1&Refer=top",
-      "score": 263584,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1797484941
-    },
-    {
-      "title": "广东的湿冷是直钻骨子里的",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BF%E4%B8%9C%E7%9A%84%E6%B9%BF%E5%86%B7%E6%98%AF%E7%9B%B4%E9%92%BB%E9%AA%A8%E5%AD%90%E9%87%8C%E7%9A%84%23&t=31&band_rank=1&Refer=top",
-      "score": 255650,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1797481643
-    },
-    {
-      "title": "食品行内人爆料惊天内幕",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%A3%9F%E5%93%81%E8%A1%8C%E5%86%85%E4%BA%BA%E7%88%86%E6%96%99%E6%83%8A%E5%A4%A9%E5%86%85%E5%B9%95%23&t=31&band_rank=1&Refer=top",
-      "score": 236111,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1797484161
-    },
-    {
-      "title": "多方回应孩子血型跟父母不符疑似抱错",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E6%96%B9%E5%9B%9E%E5%BA%94%E5%AD%A9%E5%AD%90%E8%A1%80%E5%9E%8B%E8%B7%9F%E7%88%B6%E6%AF%8D%E4%B8%8D%E7%AC%A6%E7%96%91%E4%BC%BC%E6%8A%B1%E9%94%99%23&t=31&band_rank=1&Refer=top",
-      "score": 156310,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1797480321
-    },
-    {
-      "title": "刺死辱母者于欢十年后现状",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%88%BA%E6%AD%BB%E8%BE%B1%E6%AF%8D%E8%80%85%E4%BA%8E%E6%AC%A2%E5%8D%81%E5%B9%B4%E5%90%8E%E7%8E%B0%E7%8A%B6%23&t=31&band_rank=1&Refer=top",
-      "score": 155027,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1797485901
-    },
-    {
-      "title": "宫百万被带走主人回应",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E5%AE%AB%E7%99%BE%E4%B8%87%E8%A2%AB%E5%B8%A6%E8%B5%B0%E4%B8%BB%E4%BA%BA%E5%9B%9E%E5%BA%94&t=31&band_rank=1&Refer=top",
-      "score": 140047,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1797479001
+      "onboardTime": 1797496941
     },
     {
       "title": "新国标充电宝成本最高涨25%",
-      "description": "新 · 民生新闻",
+      "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%90%E6%9C%AC%E6%9C%80%E9%AB%98%E6%B6%A825%25%23&t=31&band_rank=1&Refer=top",
-      "score": 138213,
+      "score": 217344,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1797481461
+    },
+    {
+      "title": "卫健局回应男子称孩子被错抱4年",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%AB%E5%81%A5%E5%B1%80%E5%9B%9E%E5%BA%94%E7%94%B7%E5%AD%90%E7%A7%B0%E5%AD%A9%E5%AD%90%E8%A2%AB%E9%94%99%E6%8A%B14%E5%B9%B4%23&t=31&band_rank=1&Refer=top",
+      "score": 217249,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1797486801
+    },
+    {
+      "title": "Burberry百年风衣首秀",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23Burberry%E7%99%BE%E5%B9%B4%E9%A3%8E%E8%A1%A3%E9%A6%96%E7%A7%80%23&t=31&band_rank=1&Refer=top",
+      "score": 149567,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1797481461
+      "onboardTime": 1797494781
     }
   ]
 }
