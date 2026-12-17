@@ -1,6 +1,6 @@
 {
   "sourceKey": "weibo",
-  "savedAt": "2026-12-17T21:29:04Z",
+  "savedAt": "2026-12-17T21:58:04Z",
   "label": "热搜榜",
   "description": "微博热搜榜（2026-12-17，共 30 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
@@ -8,17 +8,17 @@
   "items": [
     {
       "title": "魔鬼加多宝质疑PEL赛训规则",
-      "description": "新",
+      "description": "",
       "url": "https://s.weibo.com/weibo?q=%E9%AD%94%E9%AC%BC%E5%8A%A0%E5%A4%9A%E5%AE%9D%E8%B4%A8%E7%96%91PEL%E8%B5%9B%E8%AE%AD%E8%A7%84%E5%88%99&t=31&band_rank=1&Refer=top",
-      "score": 170303,
+      "score": 259680,
       "owner": "微博热搜",
-      "label": "新"
+      "label": ""
     },
     {
       "title": "后会友期正片删光文王线",
       "description": "热",
       "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%AD%A3%E7%89%87%E5%88%A0%E5%85%89%E6%96%87%E7%8E%8B%E7%BA%BF%23&t=31&band_rank=1&Refer=top",
-      "score": 125723,
+      "score": 194432,
       "owner": "微博热搜",
       "label": "热"
     },
@@ -26,31 +26,15 @@
       "title": "中国高水平开放释放澎湃新动能",
       "description": "",
       "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E9%AB%98%E6%B0%B4%E5%B9%B3%E5%BC%80%E6%94%BE%E9%87%8A%E6%94%BE%E6%BE%8E%E6%B9%83%E6%96%B0%E5%8A%A8%E8%83%BD%23&t=31&band_rank=1&Refer=top",
-      "score": 91622,
+      "score": 146111,
       "owner": "微博热搜",
       "label": ""
     },
     {
       "title": "官方通报哈尔滨猪肉事件",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%23&t=31&band_rank=1&Refer=top",
-      "score": 90094,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "白小纯手雷险胜凌杀",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%89%8B%E9%9B%B7%E9%99%A9%E8%83%9C%E5%87%8C%E6%9D%80&t=31&band_rank=1&Refer=top",
-      "score": 71782,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "王大陆",
       "description": "热",
-      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%A4%A7%E9%99%86&t=31&band_rank=1&Refer=top",
-      "score": 68283,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%23&t=31&band_rank=1&Refer=top",
+      "score": 120910,
       "owner": "微博热搜",
       "label": "热"
     },
@@ -58,55 +42,23 @@
       "title": "一天三顿热饭把德国女友逼疯了",
       "description": "",
       "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF%E4%BA%86&t=31&band_rank=1&Refer=top",
-      "score": 59565,
+      "score": 64800,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "智驾免费将成历史",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E6%99%BA%E9%A9%BE%E5%85%8D%E8%B4%B9%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2&t=31&band_rank=1&Refer=top",
-      "score": 59552,
+      "title": "王大陆",
+      "description": "热",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%A4%A7%E9%99%86&t=31&band_rank=1&Refer=top",
+      "score": 63284,
       "owner": "微博热搜",
-      "label": ""
+      "label": "热"
     },
     {
-      "title": "王楚然17年艺考已经是一脸星相",
+      "title": "白小纯手雷险胜凌杀",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B617%E5%B9%B4%E8%89%BA%E8%80%83%E5%B7%B2%E7%BB%8F%E6%98%AF%E4%B8%80%E8%84%B8%E6%98%9F%E7%9B%B8%23&t=31&band_rank=1&Refer=top",
-      "score": 59361,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "宇树科技35亿买理财研发不足3亿",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%8035%E4%BA%BF%E4%B9%B0%E7%90%86%E8%B4%A2%E7%A0%94%E5%8F%91%E4%B8%8D%E8%B6%B33%E4%BA%BF&t=31&band_rank=1&Refer=top",
-      "score": 59301,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "怪不得老一辈觉得考公简单",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E6%80%AA%E4%B8%8D%E5%BE%97%E8%80%81%E4%B8%80%E8%BE%88%E8%A7%89%E5%BE%97%E8%80%83%E5%85%AC%E7%AE%80%E5%8D%95&t=31&band_rank=1&Refer=top",
-      "score": 59229,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "凌杀回应白小纯赢了",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%87%8C%E6%9D%80%E5%9B%9E%E5%BA%94%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%B5%A2%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "score": 59061,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "死亡数月留学生曾向校方发性内容邮件",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%AD%BB%E4%BA%A1%E6%95%B0%E6%9C%88%E7%95%99%E5%AD%A6%E7%94%9F%E6%9B%BE%E5%90%91%E6%A0%A1%E6%96%B9%E5%8F%91%E6%80%A7%E5%86%85%E5%AE%B9%E9%82%AE%E4%BB%B6%23&t=31&band_rank=1&Refer=top",
-      "score": 58965,
+      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%89%8B%E9%9B%B7%E9%99%A9%E8%83%9C%E5%87%8C%E6%9D%80&t=31&band_rank=1&Refer=top",
+      "score": 57770,
       "owner": "微博热搜",
       "label": ""
     },
@@ -114,47 +66,7 @@
       "title": "雪中悍刀行",
       "description": "",
       "url": "https://s.weibo.com/weibo?q=%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C&t=31&band_rank=1&Refer=top",
-      "score": 58839,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "JDG成转会期大赢家",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23JDG%E6%88%90%E8%BD%AC%E4%BC%9A%E6%9C%9F%E5%A4%A7%E8%B5%A2%E5%AE%B6%23&t=31&band_rank=1&Refer=top",
-      "score": 58822,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "苹果收紧Apple账户限制",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6%23&t=31&band_rank=1&Refer=top",
-      "score": 58703,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "曝霍启山婚礼信托出钱礼金自留",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A9%9A%E7%A4%BC%E4%BF%A1%E6%89%98%E5%87%BA%E9%92%B1%E7%A4%BC%E9%87%91%E8%87%AA%E7%95%99%23&t=31&band_rank=1&Refer=top",
-      "score": 58528,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "发明这个攒钱法的人是天才",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E6%98%8E%E8%BF%99%E4%B8%AA%E6%94%92%E9%92%B1%E6%B3%95%E7%9A%84%E4%BA%BA%E6%98%AF%E5%A4%A9%E6%89%8D&t=31&band_rank=1&Refer=top",
-      "score": 58446,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "凌杀输给白小纯的原因",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%87%8C%E6%9D%80%E8%BE%93%E7%BB%99%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9A%84%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=1&Refer=top",
-      "score": 58367,
+      "score": 57554,
       "owner": "微博热搜",
       "label": ""
     },
@@ -162,55 +74,79 @@
       "title": "霍震霆卸任港奥委会会长霍启刚接棒",
       "description": "",
       "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E9%9C%87%E9%9C%86%E5%8D%B8%E4%BB%BB%E6%B8%AF%E5%A5%A5%E5%A7%94%E4%BC%9A%E4%BC%9A%E9%95%BF%E9%9C%8D%E5%90%AF%E5%88%9A%E6%8E%A5%E6%A3%92%23&t=31&band_rank=1&Refer=top",
-      "score": 58279,
+      "score": 56286,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "薛记炒货被韩国人包围了",
+      "title": "王楚然17年艺考已经是一脸星相",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%96%9B%E8%AE%B0%E7%82%92%E8%B4%A7%E8%A2%AB%E9%9F%A9%E5%9B%BD%E4%BA%BA%E5%8C%85%E5%9B%B4%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "score": 58143,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B617%E5%B9%B4%E8%89%BA%E8%80%83%E5%B7%B2%E7%BB%8F%E6%98%AF%E4%B8%80%E8%84%B8%E6%98%9F%E7%9B%B8%23&t=31&band_rank=1&Refer=top",
+      "score": 55995,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "高迪回应与大美离婚",
+      "title": "怪不得老一辈觉得考公简单",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E8%BF%AA%E5%9B%9E%E5%BA%94%E4%B8%8E%E5%A4%A7%E7%BE%8E%E7%A6%BB%E5%A9%9A%23&t=31&band_rank=1&Refer=top",
-      "score": 58110,
+      "url": "https://s.weibo.com/weibo?q=%E6%80%AA%E4%B8%8D%E5%BE%97%E8%80%81%E4%B8%80%E8%BE%88%E8%A7%89%E5%BE%97%E8%80%83%E5%85%AC%E7%AE%80%E5%8D%95&t=31&band_rank=1&Refer=top",
+      "score": 54973,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "云初令大结局口碑",
-      "description": "新",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%91%E5%88%9D%E4%BB%A4%E5%A4%A7%E7%BB%93%E5%B1%80%E5%8F%A3%E7%A2%91%23&t=31&band_rank=1&Refer=top",
-      "score": 58109,
-      "owner": "微博热搜",
-      "label": "新"
-    },
-    {
-      "title": "大美",
+      "title": "智驾免费将成历史",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E7%BE%8E&t=31&band_rank=1&Refer=top",
-      "score": 58109,
+      "url": "https://s.weibo.com/weibo?q=%E6%99%BA%E9%A9%BE%E5%85%8D%E8%B4%B9%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2&t=31&band_rank=1&Refer=top",
+      "score": 54770,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "中国人更瘦却更易得糖尿病",
+      "title": "死亡数月留学生曾向校方发性内容邮件",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%9B%B4%E7%98%A6%E5%8D%B4%E6%9B%B4%E6%98%93%E5%BE%97%E7%B3%96%E5%B0%BF%E7%97%85&t=31&band_rank=1&Refer=top",
-      "score": 58108,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AD%BB%E4%BA%A1%E6%95%B0%E6%9C%88%E7%95%99%E5%AD%A6%E7%94%9F%E6%9B%BE%E5%90%91%E6%A0%A1%E6%96%B9%E5%8F%91%E6%80%A7%E5%86%85%E5%AE%B9%E9%82%AE%E4%BB%B6%23&t=31&band_rank=1&Refer=top",
+      "score": 54764,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "新聊斋素秋海报女配站C位",
+      "title": "凌杀回应白小纯赢了",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E8%81%8A%E6%96%8B%E7%B4%A0%E7%A7%8B%E6%B5%B7%E6%8A%A5%E5%A5%B3%E9%85%8D%E7%AB%99C%E4%BD%8D&t=31&band_rank=1&Refer=top",
-      "score": 58107,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%87%8C%E6%9D%80%E5%9B%9E%E5%BA%94%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%B5%A2%E4%BA%86%23&t=31&band_rank=1&Refer=top",
+      "score": 54759,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "发明这个攒钱法的人是天才",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E6%98%8E%E8%BF%99%E4%B8%AA%E6%94%92%E9%92%B1%E6%B3%95%E7%9A%84%E4%BA%BA%E6%98%AF%E5%A4%A9%E6%89%8D&t=31&band_rank=1&Refer=top",
+      "score": 54750,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "苹果收紧Apple账户限制",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6%23&t=31&band_rank=1&Refer=top",
+      "score": 54748,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "宇树科技35亿买理财研发不足3亿",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%8035%E4%BA%BF%E4%B9%B0%E7%90%86%E8%B4%A2%E7%A0%94%E5%8F%91%E4%B8%8D%E8%B6%B33%E4%BA%BF&t=31&band_rank=1&Refer=top",
+      "score": 54739,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "曝霍启山婚礼信托出钱礼金自留",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A9%9A%E7%A4%BC%E4%BF%A1%E6%89%98%E5%87%BA%E9%92%B1%E7%A4%BC%E9%87%91%E8%87%AA%E7%95%99%23&t=31&band_rank=1&Refer=top",
+      "score": 54729,
       "owner": "微博热搜",
       "label": ""
     },
@@ -218,23 +154,55 @@
       "title": "英伟达美股盘前大涨",
       "description": "",
       "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%BE%8E%E8%82%A1%E7%9B%98%E5%89%8D%E5%A4%A7%E6%B6%A8&t=31&band_rank=1&Refer=top",
-      "score": 58105,
+      "score": 54727,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "Viper EDG",
+      "title": "JDG成转会期大赢家",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=Viper%20EDG&t=31&band_rank=1&Refer=top",
-      "score": 58104,
+      "url": "https://s.weibo.com/weibo?q=%23JDG%E6%88%90%E8%BD%AC%E4%BC%9A%E6%9C%9F%E5%A4%A7%E8%B5%A2%E5%AE%B6%23&t=31&band_rank=1&Refer=top",
+      "score": 54715,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "霍启刚回应接棒父亲压力",
+      "title": "薛记炒货被韩国人包围了",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%88%9A%E5%9B%9E%E5%BA%94%E6%8E%A5%E6%A3%92%E7%88%B6%E4%BA%B2%E5%8E%8B%E5%8A%9B%23&t=31&band_rank=1&Refer=top",
-      "score": 58103,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%96%9B%E8%AE%B0%E7%82%92%E8%B4%A7%E8%A2%AB%E9%9F%A9%E5%9B%BD%E4%BA%BA%E5%8C%85%E5%9B%B4%E4%BA%86%23&t=31&band_rank=1&Refer=top",
+      "score": 54708,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "高迪回应与大美离婚",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E8%BF%AA%E5%9B%9E%E5%BA%94%E4%B8%8E%E5%A4%A7%E7%BE%8E%E7%A6%BB%E5%A9%9A%23&t=31&band_rank=1&Refer=top",
+      "score": 54703,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "大美",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E7%BE%8E&t=31&band_rank=1&Refer=top",
+      "score": 54699,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "中国人更瘦却更易得糖尿病",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%9B%B4%E7%98%A6%E5%8D%B4%E6%9B%B4%E6%98%93%E5%BE%97%E7%B3%96%E5%B0%BF%E7%97%85&t=31&band_rank=1&Refer=top",
+      "score": 54690,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "凌杀输给白小纯的原因",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%87%8C%E6%9D%80%E8%BE%93%E7%BB%99%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9A%84%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=1&Refer=top",
+      "score": 54683,
       "owner": "微博热搜",
       "label": ""
     },
@@ -242,7 +210,39 @@
       "title": "狗子去医院看病遇见狮子出尽洋相",
       "description": "",
       "url": "https://s.weibo.com/weibo?q=%23%E7%8B%97%E5%AD%90%E5%8E%BB%E5%8C%BB%E9%99%A2%E7%9C%8B%E7%97%85%E9%81%87%E8%A7%81%E7%8B%AE%E5%AD%90%E5%87%BA%E5%B0%BD%E6%B4%8B%E7%9B%B8%23&t=31&band_rank=1&Refer=top",
-      "score": 58103,
+      "score": 54674,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "云初令大结局口碑",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%91%E5%88%9D%E4%BB%A4%E5%A4%A7%E7%BB%93%E5%B1%80%E5%8F%A3%E7%A2%91%23&t=31&band_rank=1&Refer=top",
+      "score": 54670,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "一个爱吃焖子的人轻轻地碎了",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E4%B8%AA%E7%88%B1%E5%90%83%E7%84%96%E5%AD%90%E7%9A%84%E4%BA%BA%E8%BD%BB%E8%BD%BB%E5%9C%B0%E7%A2%8E%E4%BA%86%23&t=31&band_rank=1&Refer=top",
+      "score": 54667,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "新聊斋素秋海报女配站C位",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E8%81%8A%E6%96%8B%E7%B4%A0%E7%A7%8B%E6%B5%B7%E6%8A%A5%E5%A5%B3%E9%85%8D%E7%AB%99C%E4%BD%8D&t=31&band_rank=1&Refer=top",
+      "score": 54657,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "Viper EDG",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=Viper%20EDG&t=31&band_rank=1&Refer=top",
+      "score": 54651,
       "owner": "微博热搜",
       "label": ""
     }
