@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-16T22:14:43Z",
+  "savedAt": "2026-12-17T08:13:05Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "2d9b0f4665526241009ac582f420a83b4f136aa0",
+  "latestSha": "53cecc0d65c9a0113bd34e00e1e0567c8c38f60e",
   "items": [
+    {
+      "title": "Merge pull request #307 from KeithZhai/feat/tinyfish-reader-search",
+      "description": "Merge pull request #307 from KeithZhai/feat/tinyfish-reader-search\n\ndocs(nature-academic-search, nature-citation): optional TinyFish Fetch reader and TinyFish Search for papers and works the indexes miss",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/53cecc0d65c9a0113bd34e00e1e0567c8c38f60e",
+      "sha": "53cecc0",
+      "fullSha": "53cecc0d65c9a0113bd34e00e1e0567c8c38f60e",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-17",
+      "label": "commit"
+    },
     {
       "title": "chore: update star history",
       "description": "chore: update star history",
@@ -25,6 +35,16 @@
       "fullSha": "0f3ef4c81e813a12114347567689365f09b8bd7a",
       "owner": "github-actions",
       "published": "2026-12-13",
+      "label": "commit"
+    },
+    {
+      "title": "docs(nature-academic-search, nature-citation): optional TinyFish Fetc…",
+      "description": "docs(nature-academic-search, nature-citation): optional TinyFish Fetch reader and TinyFish Search for papers and works the indexes miss",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/1b050679f768e5d019e3525b5db402e9ca1c99d4",
+      "sha": "1b05067",
+      "fullSha": "1b050679f768e5d019e3525b5db402e9ca1c99d4",
+      "owner": "KeithZhai",
+      "published": "2026-12-11",
       "label": "commit"
     },
     {
@@ -135,26 +155,6 @@
       "fullSha": "3f036d8db022eadd1efb3058a432d69a3f3debad",
       "owner": "Yuan1z0825",
       "published": "2026-12-02",
-      "label": "commit"
-    },
-    {
-      "title": "Merge pull request #300 from Specstreamai/feat/specstream-extract-fal…",
-      "description": "Merge pull request #300 from Specstreamai/feat/specstream-extract-fallback\n\ndocs(nature-academic-search, nature-citation): optional SpecStream Extract reader for publisher pages, PDFs and supplementary files",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c754f750d139a732a975ef0c5cb14766d370af7f",
-      "sha": "c754f75",
-      "fullSha": "c754f750d139a732a975ef0c5cb14766d370af7f",
-      "owner": "Yuan1z0825",
-      "published": "2026-12-02",
-      "label": "commit"
-    },
-    {
-      "title": "chore: update star history",
-      "description": "chore: update star history",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/510c84db7651ee11501ba36b2eabb756571949e7",
-      "sha": "510c84d",
-      "fullSha": "510c84db7651ee11501ba36b2eabb756571949e7",
-      "owner": "github-actions",
-      "published": "2026-12-01",
       "label": "commit"
     }
   ]
