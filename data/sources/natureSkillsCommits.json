@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-18T19:02:53Z",
+  "savedAt": "2026-12-19T07:37:35Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "53cecc0d65c9a0113bd34e00e1e0567c8c38f60e",
+  "latestSha": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
   "items": [
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+      "sha": "4924448",
+      "fullSha": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+      "owner": "github-actions",
+      "published": "2026-12-19",
+      "label": "commit"
+    },
     {
       "title": "Merge pull request #307 from KeithZhai/feat/tinyfish-reader-search",
       "description": "Merge pull request #307 from KeithZhai/feat/tinyfish-reader-search\n\ndocs(nature-academic-search, nature-citation): optional TinyFish Fetch reader and TinyFish Search for papers and works the indexes miss",
@@ -145,16 +155,6 @@
       "fullSha": "6a259d65ec230815560d67dec4f56154a4cfbd49",
       "owner": "github-actions",
       "published": "2026-12-04",
-      "label": "commit"
-    },
-    {
-      "title": "Merge pull request #302 from YBB1212/feat/nature-rockmech",
-      "description": "Merge pull request #302 from YBB1212/feat/nature-rockmech\n\nfeat: add nature-rockmech overlay for rock-mechanics and mining-engineering journals",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/3f036d8db022eadd1efb3058a432d69a3f3debad",
-      "sha": "3f036d8",
-      "fullSha": "3f036d8db022eadd1efb3058a432d69a3f3debad",
-      "owner": "Yuan1z0825",
-      "published": "2026-12-02",
       "label": "commit"
     }
   ]

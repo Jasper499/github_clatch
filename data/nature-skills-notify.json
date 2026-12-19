@@ -1,20 +1,25 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-18T19:02:53Z",
+  "changed": true,
+  "fetchedAt": "2026-12-19T07:37:34Z",
   "previousSha": "53cecc0d65c9a0113bd34e00e1e0567c8c38f60e",
-  "latestSha": "53cecc0d65c9a0113bd34e00e1e0567c8c38f60e",
+  "latestSha": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "Merge pull request #307 from KeithZhai/feat/tinyfish-reader-search",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/53cecc0d65c9a0113bd34e00e1e0567c8c38f60e",
-    "sha": "53cecc0",
-    "published": "2026-12-17"
+    "title": "chore: update star history",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+    "sha": "4924448",
+    "published": "2026-12-19"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
+    {
+      "title": "chore: update star history",
+      "sha": "4924448",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/4924448ea5bead6c0727f2bd28adf98a16cc32b1"
+    },
     {
       "title": "Merge pull request #307 from KeithZhai/feat/tinyfish-reader-search",
       "sha": "53cecc0",
@@ -34,11 +39,6 @@
       "title": "docs(nature-academic-search, nature-citation): optional TinyFish Fetc…",
       "sha": "1b05067",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/1b050679f768e5d019e3525b5db402e9ca1c99d4"
-    },
-    {
-      "title": "Merge pull request #306 from gabsferreira/feat/searchapi-google-scholar",
-      "sha": "16c929d",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/16c929d45e0f173009e6dc56c79e15058ce98060"
     }
   ]
 }
