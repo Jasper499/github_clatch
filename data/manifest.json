@@ -3582,6 +3582,12 @@
     ],
     "scientificSkills": [
       {
+        "date": "2026-12-19T083259Z",
+        "day": "2026-12-19",
+        "savedAt": "2026-12-19T08:33:00Z",
+        "itemCount": 178
+      },
+      {
         "date": "2026-12-19T080938Z",
         "day": "2026-12-19",
         "savedAt": "2026-12-19T08:09:38Z",
@@ -4294,15 +4300,15 @@
         "day": "2026-11-12",
         "savedAt": "2026-11-12T21:30:34Z",
         "itemCount": 178
-      },
-      {
-        "date": "2026-11-12T101602Z",
-        "day": "2026-11-12",
-        "savedAt": "2026-11-12T10:16:02Z",
-        "itemCount": 178
       }
     ],
     "scientificSkillsCommits": [
+      {
+        "date": "2026-12-19T083300Z",
+        "day": "2026-12-19",
+        "savedAt": "2026-12-19T08:33:00Z",
+        "itemCount": 15
+      },
       {
         "date": "2026-12-19T080938Z",
         "day": "2026-12-19",
@@ -5015,12 +5021,6 @@
         "date": "2026-11-12T213035Z",
         "day": "2026-11-12",
         "savedAt": "2026-11-12T21:30:35Z",
-        "itemCount": 15
-      },
-      {
-        "date": "2026-11-12T101602Z",
-        "day": "2026-11-12",
-        "savedAt": "2026-11-12T10:16:02Z",
         "itemCount": 15
       }
     ],
@@ -7191,7 +7191,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-19T08:09:38Z",
+  "updatedAt": "2026-12-19T08:33:00Z",
   "search": {
     "github": [
       {
@@ -7404,25 +7404,25 @@
     "scientificSkills": [
       {
         "month": "2026-12",
-        "items": 8366,
-        "bytes": 4674716
+        "items": 8544,
+        "bytes": 4774178
       },
       {
         "month": "2026-11",
-        "items": 12994,
-        "bytes": 7260728
+        "items": 12816,
+        "bytes": 7161266
       }
     ],
     "scientificSkillsCommits": [
       {
         "month": "2026-12",
-        "items": 705,
-        "bytes": 322941
+        "items": 720,
+        "bytes": 329842
       },
       {
         "month": "2026-11",
-        "items": 1095,
-        "bytes": 505780
+        "items": 1080,
+        "bytes": 498728
       }
     ],
     "weiboRealtime": [
