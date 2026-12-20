@@ -1,6 +1,6 @@
 {
   "sourceKey": "weibo",
-  "savedAt": "2026-12-20T17:12:33Z",
+  "savedAt": "2026-12-20T21:28:31Z",
   "label": "热搜榜",
   "description": "微博热搜榜（2026-12-20，共 30 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
@@ -8,17 +8,17 @@
   "items": [
     {
       "title": "PEL 领域",
-      "description": "新",
+      "description": "沸",
       "url": "https://s.weibo.com/weibo?q=PEL%20%E9%A2%86%E5%9F%9F&t=31&band_rank=1&Refer=top",
-      "score": 1351906,
+      "score": 154952,
       "owner": "微博热搜",
-      "label": "新"
+      "label": "沸"
     },
     {
       "title": "佘诗曼母亲去世",
       "description": "热",
       "url": "https://s.weibo.com/weibo?q=%23%E4%BD%98%E8%AF%97%E6%9B%BC%E6%AF%8D%E4%BA%B2%E5%8E%BB%E4%B8%96%23&t=31&band_rank=1&Refer=top",
-      "score": 931389,
+      "score": 139943,
       "owner": "微博热搜",
       "label": "热"
     },
@@ -26,111 +26,103 @@
       "title": "持续筑牢农业农村发展基础",
       "description": "",
       "url": "https://s.weibo.com/weibo?q=%23%E6%8C%81%E7%BB%AD%E7%AD%91%E7%89%A2%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E5%8F%91%E5%B1%95%E5%9F%BA%E7%A1%80%23&t=31&band_rank=1&Refer=top",
-      "score": 876061,
+      "score": 90573,
       "owner": "微博热搜",
       "label": ""
     },
     {
       "title": "沈腾黄景瑜知道自己闯祸了吗",
-      "description": "新",
+      "description": "热",
       "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E9%BB%84%E6%99%AF%E7%91%9C%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E9%97%AF%E7%A5%B8%E4%BA%86%E5%90%97&t=31&band_rank=1&Refer=top",
-      "score": 820232,
+      "score": 81567,
       "owner": "微博热搜",
-      "label": "新"
+      "label": "热"
     },
     {
-      "title": "田曦薇 星光演员",
+      "title": "花3万多装的楼梯像满地掉头发",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%20%E6%98%9F%E5%85%89%E6%BC%94%E5%91%98&t=31&band_rank=1&Refer=top",
-      "score": 752424,
+      "url": "https://s.weibo.com/weibo?q=%E8%8A%B13%E4%B8%87%E5%A4%9A%E8%A3%85%E7%9A%84%E6%A5%BC%E6%A2%AF%E5%83%8F%E6%BB%A1%E5%9C%B0%E6%8E%89%E5%A4%B4%E5%8F%91&t=31&band_rank=1&Refer=top",
+      "score": 68168,
       "owner": "微博热搜",
       "label": ""
-    },
-    {
-      "title": "十日终焉",
-      "description": "新",
-      "url": "https://s.weibo.com/weibo?q=%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89&t=31&band_rank=1&Refer=top",
-      "score": 671313,
-      "owner": "微博热搜",
-      "label": "新"
-    },
-    {
-      "title": "87版红楼梦晴雯扮演者去世",
-      "description": "新",
-      "url": "https://s.weibo.com/weibo?q=%2387%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%8E%BB%E4%B8%96%23&t=31&band_rank=1&Refer=top",
-      "score": 639052,
-      "owner": "微博热搜",
-      "label": "新"
-    },
-    {
-      "title": "特朗普夫人发G20合影高市只露头发",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E4%BA%BA%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91%23&t=31&band_rank=1&Refer=top",
-      "score": 613908,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "青稚伞兵单挑",
-      "description": "新",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%BC%9E%E5%85%B5%E5%8D%95%E6%8C%91%23&t=31&band_rank=1&Refer=top",
-      "score": 571777,
-      "owner": "微博热搜",
-      "label": "新"
-    },
-    {
-      "title": "吴小姐韩代发文",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%B0%8F%E5%A7%90%E9%9F%A9%E4%BB%A3%E5%8F%91%E6%96%87%23&t=31&band_rank=1&Refer=top",
-      "score": 500371,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "星光大赏",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F&t=31&band_rank=1&Refer=top",
-      "score": 471947,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "2026星光大赏VIP之星",
-      "description": "新",
-      "url": "https://s.weibo.com/weibo?q=2026%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8FVIP%E4%B9%8B%E6%98%9F&t=31&band_rank=1&Refer=top",
-      "score": 417398,
-      "owner": "微博热搜",
-      "label": "新"
     },
     {
       "title": "林允摔倒台下艺人的反应",
       "description": "热",
       "url": "https://s.weibo.com/weibo?q=%23%E6%9E%97%E5%85%81%E6%91%94%E5%80%92%E5%8F%B0%E4%B8%8B%E8%89%BA%E4%BA%BA%E7%9A%84%E5%8F%8D%E5%BA%94%23&t=31&band_rank=1&Refer=top",
-      "score": 409092,
+      "score": 67891,
       "owner": "微博热搜",
       "label": "热"
     },
     {
-      "title": "把试管婴儿当缺陷非蠢即坏",
+      "title": "87版红楼梦晴雯扮演者去世",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%8A%8A%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E5%BD%93%E7%BC%BA%E9%99%B7%E9%9D%9E%E8%A0%A2%E5%8D%B3%E5%9D%8F%23&t=31&band_rank=1&Refer=top",
-      "score": 386802,
+      "url": "https://s.weibo.com/weibo?q=%2387%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%8E%BB%E4%B8%96%23&t=31&band_rank=1&Refer=top",
+      "score": 67827,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "过得好本身就得罪人",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%E8%BF%87%E5%BE%97%E5%A5%BD%E6%9C%AC%E8%BA%AB%E5%B0%B1%E5%BE%97%E7%BD%AA%E4%BA%BA&t=31&band_rank=1&Refer=top",
+      "score": 67566,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "2026星光大赏VIP之星",
+      "description": "沸",
+      "url": "https://s.weibo.com/weibo?q=2026%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8FVIP%E4%B9%8B%E6%98%9F&t=31&band_rank=1&Refer=top",
+      "score": 54708,
+      "owner": "微博热搜",
+      "label": "沸"
+    },
+    {
+      "title": "阿森纳球迷担心曼联触底反弹",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%E9%98%BF%E6%A3%AE%E7%BA%B3%E7%90%83%E8%BF%B7%E6%8B%85%E5%BF%83%E6%9B%BC%E8%81%94%E8%A7%A6%E5%BA%95%E5%8F%8D%E5%BC%B9&t=31&band_rank=1&Refer=top",
+      "score": 54070,
       "owner": "微博热搜",
       "label": ""
     },
     {
       "title": "孙千走得太好看了",
-      "description": "新",
+      "description": "热",
       "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%8D%83%E8%B5%B0%E5%BE%97%E5%A4%AA%E5%A5%BD%E7%9C%8B%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "score": 386547,
+      "score": 53236,
       "owner": "微博热搜",
-      "label": "新"
+      "label": "热"
     },
     {
-      "title": "花稚",
+      "title": "PEL按闹分配处罚太傲慢",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E8%8A%B1%E7%A8%9A&t=31&band_rank=1&Refer=top",
-      "score": 384602,
+      "url": "https://s.weibo.com/weibo?q=PEL%E6%8C%89%E9%97%B9%E5%88%86%E9%85%8D%E5%A4%84%E7%BD%9A%E5%A4%AA%E5%82%B2%E6%85%A2&t=31&band_rank=1&Refer=top",
+      "score": 52518,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "胡先煦截爆星光小赏",
+      "description": "热",
+      "url": "https://s.weibo.com/weibo?q=%E8%83%A1%E5%85%88%E7%85%A6%E6%88%AA%E7%88%86%E6%98%9F%E5%85%89%E5%B0%8F%E8%B5%8F&t=31&band_rank=1&Refer=top",
+      "score": 51844,
+      "owner": "微博热搜",
+      "label": "热"
+    },
+    {
+      "title": "张凌赫绷不住了",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%BB%B7%E4%B8%8D%E4%BD%8F%E4%BA%86%23&t=31&band_rank=1&Refer=top",
+      "score": 51458,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "十日终焉",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89&t=31&band_rank=1&Refer=top",
+      "score": 51438,
       "owner": "微博热搜",
       "label": ""
     },
@@ -138,7 +130,23 @@
       "title": "曼联",
       "description": "",
       "url": "https://s.weibo.com/weibo?q=%E6%9B%BC%E8%81%94&t=31&band_rank=1&Refer=top",
-      "score": 343879,
+      "score": 49659,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "AG领域强硬回应念ID",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=AG%E9%A2%86%E5%9F%9F%E5%BC%BA%E7%A1%AC%E5%9B%9E%E5%BA%94%E5%BF%B5ID&t=31&band_rank=1&Refer=top",
+      "score": 45699,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "荣誉都是选手自己打出来的",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8D%A3%E8%AA%89%E9%83%BD%E6%98%AF%E9%80%89%E6%89%8B%E8%87%AA%E5%B7%B1%E6%89%93%E5%87%BA%E6%9D%A5%E7%9A%84%23&t=31&band_rank=1&Refer=top",
+      "score": 43445,
       "owner": "微博热搜",
       "label": ""
     },
@@ -146,103 +154,95 @@
       "title": "考研",
       "description": "",
       "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94&t=31&band_rank=1&Refer=top",
-      "score": 340630,
+      "score": 43323,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "Anthropic引众怒",
+      "title": "婴儿心脏手术被做肺组织剥离后病逝",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23Anthropic%E5%BC%95%E4%BC%97%E6%80%92%23&t=31&band_rank=1&Refer=top",
-      "score": 338416,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A9%B4%E5%84%BF%E5%BF%83%E8%84%8F%E6%89%8B%E6%9C%AF%E8%A2%AB%E5%81%9A%E8%82%BA%E7%BB%84%E7%BB%87%E5%89%A5%E7%A6%BB%E5%90%8E%E7%97%85%E9%80%9D%23&t=31&band_rank=1&Refer=top",
+      "score": 43272,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "胡先煦截爆星光小赏",
-      "description": "新",
-      "url": "https://s.weibo.com/weibo?q=%E8%83%A1%E5%85%88%E7%85%A6%E6%88%AA%E7%88%86%E6%98%9F%E5%85%89%E5%B0%8F%E8%B5%8F&t=31&band_rank=1&Refer=top",
-      "score": 332327,
+      "title": "邻居开地暖我家跟着暖",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%E9%82%BB%E5%B1%85%E5%BC%80%E5%9C%B0%E6%9A%96%E6%88%91%E5%AE%B6%E8%B7%9F%E7%9D%80%E6%9A%96&t=31&band_rank=1&Refer=top",
+      "score": 43052,
       "owner": "微博热搜",
-      "label": "新"
+      "label": ""
+    },
+    {
+      "title": "明星们看王楚然黄景瑜的表情",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%98%9F%E4%BB%AC%E7%9C%8B%E7%8E%8B%E6%A5%9A%E7%84%B6%E9%BB%84%E6%99%AF%E7%91%9C%E7%9A%84%E8%A1%A8%E6%83%85%23&t=31&band_rank=1&Refer=top",
+      "score": 42983,
+      "owner": "微博热搜",
+      "label": ""
     },
     {
       "title": "AG领域道歉",
       "description": "",
       "url": "https://s.weibo.com/weibo?q=%23AG%E9%A2%86%E5%9F%9F%E9%81%93%E6%AD%89%23&t=31&band_rank=1&Refer=top",
-      "score": 323892,
+      "score": 42916,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "花3万多装的楼梯像满地掉头发",
+      "title": "知识到不了的地方病毒也到不了",
       "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E8%8A%B13%E4%B8%87%E5%A4%9A%E8%A3%85%E7%9A%84%E6%A5%BC%E6%A2%AF%E5%83%8F%E6%BB%A1%E5%9C%B0%E6%8E%89%E5%A4%B4%E5%8F%91&t=31&band_rank=1&Refer=top",
-      "score": 323077,
+      "url": "https://s.weibo.com/weibo?q=%E7%9F%A5%E8%AF%86%E5%88%B0%E4%B8%8D%E4%BA%86%E7%9A%84%E5%9C%B0%E6%96%B9%E7%97%85%E6%AF%92%E4%B9%9F%E5%88%B0%E4%B8%8D%E4%BA%86&t=31&band_rank=1&Refer=top",
+      "score": 42199,
       "owner": "微博热搜",
       "label": ""
     },
     {
-      "title": "张凌赫绷不住了",
+      "title": "穿袜子和不穿袜子哪种睡觉更香",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%A9%BF%E8%A2%9C%E5%AD%90%E5%92%8C%E4%B8%8D%E7%A9%BF%E8%A2%9C%E5%AD%90%E5%93%AA%E7%A7%8D%E7%9D%A1%E8%A7%89%E6%9B%B4%E9%A6%99%23&t=31&band_rank=1&Refer=top",
+      "score": 41688,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "许飞不是第一次因为不结尾款被告",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E4%B8%8D%E6%98%AF%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%A0%E4%B8%BA%E4%B8%8D%E7%BB%93%E5%B0%BE%E6%AC%BE%E8%A2%AB%E5%91%8A%23&t=31&band_rank=1&Refer=top",
+      "score": 37748,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "花稚",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%E8%8A%B1%E7%A8%9A&t=31&band_rank=1&Refer=top",
+      "score": 37747,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "领域三冠王",
+      "description": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A2%86%E5%9F%9F%E4%B8%89%E5%86%A0%E7%8E%8B%23&t=31&band_rank=1&Refer=top",
+      "score": 37745,
+      "owner": "微博热搜",
+      "label": ""
+    },
+    {
+      "title": "曼联赢阿森纳能脱离降级区吗",
       "description": "新",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%BB%B7%E4%B8%8D%E4%BD%8F%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "score": 285381,
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%BC%E8%81%94%E8%B5%A2%E9%98%BF%E6%A3%AE%E7%BA%B3%E8%83%BD%E8%84%B1%E7%A6%BB%E9%99%8D%E7%BA%A7%E5%8C%BA%E5%90%97&t=31&band_rank=1&Refer=top",
+      "score": 37743,
       "owner": "微博热搜",
       "label": "新"
     },
     {
-      "title": "AG领域被禁赛",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23AG%E9%A2%86%E5%9F%9F%E8%A2%AB%E7%A6%81%E8%B5%9B%23&t=31&band_rank=1&Refer=top",
-      "score": 231944,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "伞稚",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E4%BC%9E%E7%A8%9A&t=31&band_rank=1&Refer=top",
-      "score": 211526,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "宫百万",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%AE%AB%E7%99%BE%E4%B8%87&t=31&band_rank=1&Refer=top",
-      "score": 204369,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "关晓彤星光大赏坐第二排",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%85%B3%E6%99%93%E5%BD%A4%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%9D%90%E7%AC%AC%E4%BA%8C%E6%8E%92&t=31&band_rank=1&Refer=top",
-      "score": 201070,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "秦牛正威回应冠夫姓",
+      "title": "阿森纳主场不败对曼联客场未胜",
       "description": "新",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%A7%A6%E7%89%9B%E6%AD%A3%E5%A8%81%E5%9B%9E%E5%BA%94%E5%86%A0%E5%A4%AB%E5%A7%93%23&t=31&band_rank=1&Refer=top",
-      "score": 200991,
-      "owner": "微博热搜",
-      "label": "新"
-    },
-    {
-      "title": "肝硬化男子吃整颗鸡蛋诱发脑病离世",
-      "description": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%82%9D%E7%A1%AC%E5%8C%96%E7%94%B7%E5%AD%90%E5%90%83%E6%95%B4%E9%A2%97%E9%B8%A1%E8%9B%8B%E8%AF%B1%E5%8F%91%E8%84%91%E7%97%85%E7%A6%BB%E4%B8%96%23&t=31&band_rank=1&Refer=top",
-      "score": 199784,
-      "owner": "微博热搜",
-      "label": ""
-    },
-    {
-      "title": "2026年终盘点",
-      "description": "新",
-      "url": "https://s.weibo.com/weibo?q=%232026%E5%B9%B4%E7%BB%88%E7%9B%98%E7%82%B9%23&t=31&band_rank=1&Refer=top",
-      "score": 199726,
+      "url": "https://s.weibo.com/weibo?q=%E9%98%BF%E6%A3%AE%E7%BA%B3%E4%B8%BB%E5%9C%BA%E4%B8%8D%E8%B4%A5%E5%AF%B9%E6%9B%BC%E8%81%94%E5%AE%A2%E5%9C%BA%E6%9C%AA%E8%83%9C&t=31&band_rank=1&Refer=top",
+      "score": 37739,
       "owner": "微博热搜",
       "label": "新"
     }
