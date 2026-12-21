@@ -2162,6 +2162,12 @@
     ],
     "natureSkills": [
       {
+        "date": "2026-12-21T083630Z",
+        "day": "2026-12-21",
+        "savedAt": "2026-12-21T08:36:30Z",
+        "itemCount": 18
+      },
+      {
         "date": "2026-12-20T183812Z",
         "day": "2026-12-20",
         "savedAt": "2026-12-20T18:38:12Z",
@@ -2874,15 +2880,15 @@
         "day": "2026-11-15",
         "savedAt": "2026-11-15T08:32:54Z",
         "itemCount": 18
-      },
-      {
-        "date": "2026-11-14T191621Z",
-        "day": "2026-11-14",
-        "savedAt": "2026-11-14T19:16:22Z",
-        "itemCount": 18
       }
     ],
     "natureSkillsCommits": [
+      {
+        "date": "2026-12-21T083630Z",
+        "day": "2026-12-21",
+        "savedAt": "2026-12-21T08:36:30Z",
+        "itemCount": 15
+      },
       {
         "date": "2026-12-20T183813Z",
         "day": "2026-12-20",
@@ -3595,12 +3601,6 @@
         "date": "2026-11-15T083254Z",
         "day": "2026-11-15",
         "savedAt": "2026-11-15T08:32:54Z",
-        "itemCount": 15
-      },
-      {
-        "date": "2026-11-14T191622Z",
-        "day": "2026-11-14",
-        "savedAt": "2026-11-14T19:16:22Z",
         "itemCount": 15
       }
     ],
@@ -7215,7 +7215,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-21T08:35:44Z",
+  "updatedAt": "2026-12-21T08:36:30Z",
   "search": {
     "github": [
       {
@@ -7404,25 +7404,25 @@
     "natureSkills": [
       {
         "month": "2026-12",
-        "items": 1026,
-        "bytes": 515453
+        "items": 1044,
+        "bytes": 524496
       },
       {
         "month": "2026-11",
-        "items": 1134,
-        "bytes": 569711
+        "items": 1116,
+        "bytes": 560668
       }
     ],
     "natureSkillsCommits": [
       {
         "month": "2026-12",
-        "items": 855,
-        "bytes": 394005
+        "items": 870,
+        "bytes": 400962
       },
       {
         "month": "2026-11",
-        "items": 945,
-        "bytes": 376194
+        "items": 930,
+        "bytes": 370198
       }
     ],
     "scientificSkills": [
