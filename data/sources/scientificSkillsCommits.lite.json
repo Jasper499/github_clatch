@@ -1,12 +1,23 @@
 {
   "sourceKey": "scientificSkillsCommits",
-  "savedAt": "2026-12-21T09:13:39Z",
+  "savedAt": "2026-12-21T09:38:37Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "K-Dense-AI/scientific-agent-skills",
-  "latestSha": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+  "latestSha": "e4e38c16181e688f379e7fbe287a9fae882b447d",
   "items": [
+    {
+      "title": "chore: update security scan report [skip ci]",
+      "description": "chore: update security scan report [skip ci]",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "sha": "e4e38c1",
+      "fullSha": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "owner": "github-actions",
+      "published": "2026-12-21",
+      "label": "commit",
+      "repo": "K-Dense-AI/scientific-agent-skills"
+    },
     {
       "title": "chore: update security scan report [skip ci]",
       "description": "chore: update security scan report [skip ci]",
@@ -156,17 +167,6 @@
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/f7a50ed2956fb45e32bd44cc5c713d4f0ac99f93",
       "sha": "f7a50ed",
       "fullSha": "f7a50ed2956fb45e32bd44cc5c713d4f0ac99f93",
-      "owner": "timothykassis",
-      "published": "2026-10-01",
-      "label": "commit",
-      "repo": "K-Dense-AI/scientific-agent-skills"
-    },
-    {
-      "title": "docs: add illustrated guides for all scientific skills",
-      "description": "docs: add illustrated guides for all scientific skills",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/ed4cea6cb24b0588f144264125e255ce8ce43f66",
-      "sha": "ed4cea6",
-      "fullSha": "ed4cea6cb24b0588f144264125e255ce8ce43f66",
       "owner": "timothykassis",
       "published": "2026-10-01",
       "label": "commit",
