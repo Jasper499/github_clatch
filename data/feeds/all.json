@@ -6,100 +6,52 @@
   "description": "GitHub / HN / Weibo / Journals / Skills aggregator",
   "items": [
     {
-      "id": "github:https://github.com/walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "title": "[GitHub 热门新项目] walidboulanouar/freefall",
-      "date_published": "2026-12-21T06:50:37Z"
+      "id": "hackernews:https://annas-archive.gl/",
+      "url": "https://annas-archive.gl/",
+      "title": "[Hacker News 热门] The end of Anna's Archive",
+      "date_published": "2026-12-21T06:51:20Z"
     },
     {
-      "id": "github:https://github.com/anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
-      "title": "[GitHub 热门新项目] anthropics/rattle",
-      "date_published": "2026-12-21T06:50:37Z"
+      "id": "hackernews:https://xkcd.com/3338/",
+      "url": "https://xkcd.com/3338/",
+      "title": "[Hacker News 热门] Internet Friends",
+      "date_published": "2026-12-21T06:51:20Z"
     },
     {
-      "id": "github:https://github.com/the-shop/mitnc",
+      "id": "hackernews:https://twitter.com/mark_k/status/2134189805395120497",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "[Hacker News 热门] Anthropic is becoming one of the greatest threats to scientific freedom",
+      "date_published": "2026-12-21T06:51:20Z"
+    },
+    {
+      "id": "hackernews:https://github.com/lostfnm/hotd0g",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "title": "[Hacker News 热门] Researcher releases iOS zero-day after no response from Apple",
+      "date_published": "2026-12-21T06:51:20Z"
+    },
+    {
+      "id": "hackernews:https://news.ycombinator.com/item?id=50927980",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "title": "[Hacker News 热门] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "date_published": "2026-12-21T06:51:20Z"
+    },
+    {
+      "id": "hackernews:https://api-docs.deepseek.com/zh-cn/updates/",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "title": "[Hacker News 热门] DeepSeek-v4.1-Flash-1214",
+      "date_published": "2026-12-21T06:51:20Z"
+    },
+    {
+      "id": "hackernews:https://github.com/the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "title": "[GitHub 热门新项目] the-shop/mitnc",
-      "date_published": "2026-12-21T06:50:37Z"
+      "title": "[Hacker News 热门] MIT + NO CLAUDE License (MITNC-1.0)",
+      "date_published": "2026-12-21T06:51:20Z"
     },
     {
-      "id": "github:https://github.com/jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "title": "[GitHub 热门新项目] jonathanmuller/NoModem",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "github:https://github.com/azakhary/humanoit",
-      "url": "https://github.com/azakhary/humanoit",
-      "title": "[GitHub 热门新项目] azakhary/humanoit",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "github:https://github.com/lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "title": "[GitHub 热门新项目] lymvista/DeskDive",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "github:https://github.com/Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "title": "[GitHub 热门新项目] Bndrwe/bob",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "github:https://github.com/SirilLM/siri-llm",
-      "url": "https://github.com/SirilLM/siri-llm",
-      "title": "[GitHub 热门新项目] SirilLM/siri-llm",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "githubActive:https://github.com/morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "title": "[GitHub 活跃项目] morluto/rea",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "githubActive:https://github.com/public-apis/public-apis",
-      "url": "https://github.com/public-apis/public-apis",
-      "title": "[GitHub 活跃项目] public-apis/public-apis",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "githubActive:https://github.com/freeCodeCamp/freeCodeCamp",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "title": "[GitHub 活跃项目] freeCodeCamp/freeCodeCamp",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "githubActive:https://github.com/EbookFoundation/free-programming-books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "title": "[GitHub 活跃项目] EbookFoundation/free-programming-books",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "githubActive:https://github.com/openclaw/openclaw",
-      "url": "https://github.com/openclaw/openclaw",
-      "title": "[GitHub 活跃项目] openclaw/openclaw",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "githubActive:https://github.com/nilbuild/developer-roadmap",
-      "url": "https://github.com/nilbuild/developer-roadmap",
-      "title": "[GitHub 活跃项目] nilbuild/developer-roadmap",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "githubActive:https://github.com/mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "title": "[GitHub 活跃项目] mattpocock/skills",
-      "date_published": "2026-12-21T06:50:37Z"
-    },
-    {
-      "id": "githubActive:https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "title": "[GitHub 活跃项目] awesome-selfhosted/awesome-selfhosted",
-      "date_published": "2026-12-21T06:50:37Z"
+      "id": "hackernews:https://www.ownyourphone.org/",
+      "url": "https://www.ownyourphone.org/",
+      "title": "[Hacker News 热门] Own Your Phone",
+      "date_published": "2026-12-21T06:51:20Z"
     }
   ]
 }
