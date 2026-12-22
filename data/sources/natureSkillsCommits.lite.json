@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-21T22:08:15Z",
+  "savedAt": "2026-12-22T08:38:40Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+  "latestSha": "bbfb140bf5ce6172eac39a92f705cd187d0402bf",
   "items": [
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/bbfb140bf5ce6172eac39a92f705cd187d0402bf",
+      "sha": "bbfb140",
+      "fullSha": "bbfb140bf5ce6172eac39a92f705cd187d0402bf",
+      "owner": "github-actions",
+      "published": "2026-12-22",
+      "label": "commit"
+    },
     {
       "title": "chore: update star history",
       "description": "chore: update star history",
@@ -145,16 +155,6 @@
       "fullSha": "91f6da071e3b45b633cc75aaac52e19d3660d468",
       "owner": "Flyme886",
       "published": "2026-12-06",
-      "label": "commit"
-    },
-    {
-      "title": "chore: update star history",
-      "description": "chore: update star history",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/6a259d65ec230815560d67dec4f56154a4cfbd49",
-      "sha": "6a259d6",
-      "fullSha": "6a259d65ec230815560d67dec4f56154a4cfbd49",
-      "owner": "github-actions",
-      "published": "2026-12-04",
       "label": "commit"
     }
   ]
