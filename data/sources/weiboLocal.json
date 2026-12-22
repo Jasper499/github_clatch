@@ -1,120 +1,140 @@
 {
   "sourceKey": "weiboLocal",
-  "savedAt": "2026-12-21T22:14:23Z",
+  "savedAt": "2026-12-22T00:24:34Z",
   "label": "同城",
-  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-21，共 11 条，约每 6 小时更新）",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-22，共 13 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
-  "fetchedDate": "2026-12-21",
+  "fetchedDate": "2026-12-22",
   "items": [
+    {
+      "title": "冬至",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3&t=31&band_rank=1&Refer=top",
+      "score": 1129529,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1797894437
+    },
     {
       "title": "女童误饮液体身亡父亲承认过错",
       "description": "热 · 民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E8%AF%AF%E9%A5%AE%E6%B6%B2%E4%BD%93%E8%BA%AB%E4%BA%A1%E7%88%B6%E4%BA%B2%E6%89%BF%E8%AE%A4%E8%BF%87%E9%94%99%23&t=31&band_rank=1&Refer=top",
-      "score": 251687,
+      "score": 451273,
       "owner": "微博同城",
       "label": "热",
       "category": "民生新闻",
       "onboardTime": 1797871518
     },
     {
-      "title": "上海网约车司机生存现状",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%94%9F%E5%AD%98%E7%8E%B0%E7%8A%B6%23&t=31&band_rank=1&Refer=top",
-      "score": 71181,
+      "title": "宫百万主人被曝放弃认领连夜回国",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E5%AE%AB%E7%99%BE%E4%B8%87%E4%B8%BB%E4%BA%BA%E8%A2%AB%E6%9B%9D%E6%94%BE%E5%BC%83%E8%AE%A4%E9%A2%86%E8%BF%9E%E5%A4%9C%E5%9B%9E%E5%9B%BD&t=31&band_rank=1&Refer=top",
+      "score": 350845,
       "owner": "微博同城",
-      "label": "",
+      "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1797868340
+      "onboardTime": 1797897559
     },
     {
-      "title": "宫百万事件 反转",
-      "description": "民生新闻,网红",
-      "url": "https://s.weibo.com/weibo?q=%E5%AE%AB%E7%99%BE%E4%B8%87%E4%BA%8B%E4%BB%B6%20%E5%8F%8D%E8%BD%AC&t=31&band_rank=1&Refer=top",
-      "score": 41918,
+      "title": "大胃王吃播网红集体塌房",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E8%83%83%E7%8E%8B%E5%90%83%E6%92%AD%E7%BD%91%E7%BA%A2%E9%9B%86%E4%BD%93%E5%A1%8C%E6%88%BF%23&t=31&band_rank=1&Refer=top",
+      "score": 326906,
       "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻,网红",
-      "onboardTime": 1797851241
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1797894617
     },
     {
-      "title": "影院飘出脚臭全场暂停找源头",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BD%B1%E9%99%A2%E9%A3%98%E5%87%BA%E8%84%9A%E8%87%AD%E5%85%A8%E5%9C%BA%E6%9A%82%E5%81%9C%E6%89%BE%E6%BA%90%E5%A4%B4%23&t=31&band_rank=1&Refer=top",
-      "score": 40531,
+      "title": "张雪峰妈妈含泪送别儿子",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%A6%88%E5%A6%88%E5%90%AB%E6%B3%AA%E9%80%81%E5%88%AB%E5%84%BF%E5%AD%90&t=31&band_rank=1&Refer=top",
+      "score": 289862,
       "owner": "微博同城",
-      "label": "",
+      "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1797853641
+      "onboardTime": 1797898880
     },
     {
-      "title": "胚胎案男方称妻子活不久要找接班人",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%83%9A%E8%83%8E%E6%A1%88%E7%94%B7%E6%96%B9%E7%A7%B0%E5%A6%BB%E5%AD%90%E6%B4%BB%E4%B8%8D%E4%B9%85%E8%A6%81%E6%89%BE%E6%8E%A5%E7%8F%AD%E4%BA%BA%23&t=31&band_rank=1&Refer=top",
-      "score": 38141,
+      "title": "黄仁勋内部发文致歉",
+      "description": "新 · 民生新闻,互联网",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E4%BB%81%E5%8B%8B%E5%86%85%E9%83%A8%E5%8F%91%E6%96%87%E8%87%B4%E6%AD%89%23&t=31&band_rank=1&Refer=top",
+      "score": 251126,
       "owner": "微博同城",
-      "label": "",
+      "label": "新",
+      "category": "民生新闻,互联网",
+      "onboardTime": 1797896298
+    },
+    {
+      "title": "女儿送别张雪峰称永远珍藏父女缘分",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%84%BF%E9%80%81%E5%88%AB%E5%BC%A0%E9%9B%AA%E5%B3%B0%E7%A7%B0%E6%B0%B8%E8%BF%9C%E7%8F%8D%E8%97%8F%E7%88%B6%E5%A5%B3%E7%BC%98%E5%88%86%23&t=31&band_rank=1&Refer=top",
+      "score": 204578,
+      "owner": "微博同城",
+      "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1797871398
+      "onboardTime": 1797896058
     },
     {
       "title": "这玩意儿老贵了500g一斤",
       "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E8%BF%99%E7%8E%A9%E6%84%8F%E5%84%BF%E8%80%81%E8%B4%B5%E4%BA%86500g%E4%B8%80%E6%96%A4%23&t=31&band_rank=1&Refer=top",
-      "score": 37675,
+      "score": 193867,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
       "onboardTime": 1797874037
     },
     {
-      "title": "女童误饮液体身亡厂家称硫酸后改口",
+      "title": "冬至文案",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3%E6%96%87%E6%A1%88&t=31&band_rank=1&Refer=top",
+      "score": 139995,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1797896358
+    },
+    {
+      "title": "影院飘出脚臭全场暂停找源头",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E8%AF%AF%E9%A5%AE%E6%B6%B2%E4%BD%93%E8%BA%AB%E4%BA%A1%E5%8E%82%E5%AE%B6%E7%A7%B0%E7%A1%AB%E9%85%B8%E5%90%8E%E6%94%B9%E5%8F%A3%23&t=31&band_rank=1&Refer=top",
-      "score": 34382,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BD%B1%E9%99%A2%E9%A3%98%E5%87%BA%E8%84%9A%E8%87%AD%E5%85%A8%E5%9C%BA%E6%9A%82%E5%81%9C%E6%89%BE%E6%BA%90%E5%A4%B4%23&t=31&band_rank=1&Refer=top",
+      "score": 138810,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1797857841
+      "onboardTime": 1797853641
+    },
+    {
+      "title": "宫百万事件 反转",
+      "description": "民生新闻,网红",
+      "url": "https://s.weibo.com/weibo?q=%E5%AE%AB%E7%99%BE%E4%B8%87%E4%BA%8B%E4%BB%B6%20%E5%8F%8D%E8%BD%AC&t=31&band_rank=1&Refer=top",
+      "score": 137743,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻,网红",
+      "onboardTime": 1797851241
     },
     {
       "title": "上海打车4.76公里61.95元",
       "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A64.76%E5%85%AC%E9%87%8C61.95%E5%85%83&t=31&band_rank=1&Refer=top",
-      "score": 33880,
+      "score": 121322,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
       "onboardTime": 1797855742
     },
     {
-      "title": "女童误饮饮料瓶液体死亡父亲发声",
+      "title": "胚胎案男方称妻子活不久要找接班人",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E8%AF%AF%E9%A5%AE%E9%A5%AE%E6%96%99%E7%93%B6%E6%B6%B2%E4%BD%93%E6%AD%BB%E4%BA%A1%E7%88%B6%E4%BA%B2%E5%8F%91%E5%A3%B0%23&t=31&band_rank=1&Refer=top",
-      "score": 31517,
+      "url": "https://s.weibo.com/weibo?q=%23%E8%83%9A%E8%83%8E%E6%A1%88%E7%94%B7%E6%96%B9%E7%A7%B0%E5%A6%BB%E5%AD%90%E6%B4%BB%E4%B8%8D%E4%B9%85%E8%A6%81%E6%89%BE%E6%8E%A5%E7%8F%AD%E4%BA%BA%23&t=31&band_rank=1&Refer=top",
+      "score": 114655,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1797864623
-    },
-    {
-      "title": "张雪峰墓地纪念雕像",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%A2%93%E5%9C%B0%E7%BA%AA%E5%BF%B5%E9%9B%95%E5%83%8F%23&t=31&band_rank=1&Refer=top",
-      "score": 29050,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1797882133
-    },
-    {
-      "title": "上海近期暂无开放网约车车证计划",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E8%BF%91%E6%9C%9F%E6%9A%82%E6%97%A0%E5%BC%80%E6%94%BE%E7%BD%91%E7%BA%A6%E8%BD%A6%E8%BD%A6%E8%AF%81%E8%AE%A1%E5%88%92%23&t=31&band_rank=1&Refer=top",
-      "score": 28868,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1797882074
+      "onboardTime": 1797871398
     }
   ]
 }
