@@ -1,12 +1,62 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-22T20:27:56Z",
+  "savedAt": "2026-12-23T08:32:10Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "bbfb140bf5ce6172eac39a92f705cd187d0402bf",
+  "latestSha": "cf5e7ec8c26565bda71cdc1574b93e9022afc990",
   "items": [
+    {
+      "title": "Delete .codex-plugin directory",
+      "description": "Delete .codex-plugin directory",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/cf5e7ec8c26565bda71cdc1574b93e9022afc990",
+      "sha": "cf5e7ec",
+      "fullSha": "cf5e7ec8c26565bda71cdc1574b93e9022afc990",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "Delete .agents/plugins directory",
+      "description": "Delete .agents/plugins directory",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/8548777076dd2a540bbe1644bc9f0e6ac7ca2c6d",
+      "sha": "8548777",
+      "fullSha": "8548777076dd2a540bbe1644bc9f0e6ac7ca2c6d",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "Update index.html",
+      "description": "Update index.html",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f942db8a9035de88f9ee11528757be7a89d5826e",
+      "sha": "f942db8",
+      "fullSha": "f942db8a9035de88f9ee11528757be7a89d5826e",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "Update README_EN.md",
+      "description": "Update README_EN.md",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ebefe6493f81ae13415a80114fbed02b61bf9dd8",
+      "sha": "ebefe64",
+      "fullSha": "ebefe6493f81ae13415a80114fbed02b61bf9dd8",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "更新readme文件布局",
+      "description": "更新readme文件布局",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ed72cca2e2d155872631ec55e88ba15043f3cd26",
+      "sha": "ed72cca",
+      "fullSha": "ed72cca2e2d155872631ec55e88ba15043f3cd26",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
     {
       "title": "chore: update star history",
       "description": "chore: update star history",
@@ -105,56 +155,6 @@
       "fullSha": "2b72399b117c475ea1d1854695a00369e18288d2",
       "owner": "Yuan1z0825",
       "published": "2026-12-09",
-      "label": "commit"
-    },
-    {
-      "title": "docs(nature-academic-search): optional keyless WebRouter web search f…",
-      "description": "docs(nature-academic-search): optional keyless WebRouter web search for works the indexes miss",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c3e8440ffd308127d7e5dab67f7c5ccdacc7f3d5",
-      "sha": "c3e8440",
-      "fullSha": "c3e8440ffd308127d7e5dab67f7c5ccdacc7f3d5",
-      "owner": "yogev-nimble",
-      "published": "2026-12-08",
-      "label": "commit"
-    },
-    {
-      "title": "Merge pull request #303 from yogev-nimble/docs/academic-search-keyles…",
-      "description": "Merge pull request #303 from yogev-nimble/docs/academic-search-keyless-reader\n\ndocs(nature-academic-search): optional keyless WebRouter reader for publisher pages and PDF text",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/99c942dcdc5df35b9ab68d335e5b8214483d0748",
-      "sha": "99c942d",
-      "fullSha": "99c942dcdc5df35b9ab68d335e5b8214483d0748",
-      "owner": "Yuan1z0825",
-      "published": "2026-12-08",
-      "label": "commit"
-    },
-    {
-      "title": "chore: update star history",
-      "description": "chore: update star history",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/497aced63d4e31d4f433c63ba28fd5d217e3378e",
-      "sha": "497aced",
-      "fullSha": "497aced63d4e31d4f433c63ba28fd5d217e3378e",
-      "owner": "github-actions",
-      "published": "2026-12-07",
-      "label": "commit"
-    },
-    {
-      "title": "docs(nature-academic-search): optional keyless WebRouter reader for p…",
-      "description": "docs(nature-academic-search): optional keyless WebRouter reader for publisher pages and PDF text",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/bef1dbf6ea05452789e458b3a089530fd164f440",
-      "sha": "bef1dbf",
-      "fullSha": "bef1dbf6ea05452789e458b3a089530fd164f440",
-      "owner": "yogev-nimble",
-      "published": "2026-12-06",
-      "label": "commit"
-    },
-    {
-      "title": "Update README customer support QR image",
-      "description": "Update README customer support QR image",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/91f6da071e3b45b633cc75aaac52e19d3660d468",
-      "sha": "91f6da0",
-      "fullSha": "91f6da071e3b45b633cc75aaac52e19d3660d468",
-      "owner": "Flyme886",
-      "published": "2026-12-06",
       "label": "commit"
     }
   ]

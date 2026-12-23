@@ -1,44 +1,44 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-22T20:27:56Z",
+  "changed": true,
+  "fetchedAt": "2026-12-23T08:32:10Z",
   "previousSha": "bbfb140bf5ce6172eac39a92f705cd187d0402bf",
-  "latestSha": "bbfb140bf5ce6172eac39a92f705cd187d0402bf",
+  "latestSha": "cf5e7ec8c26565bda71cdc1574b93e9022afc990",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "chore: update star history",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/bbfb140bf5ce6172eac39a92f705cd187d0402bf",
-    "sha": "bbfb140",
-    "published": "2026-12-22"
+    "title": "Delete .codex-plugin directory",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/cf5e7ec8c26565bda71cdc1574b93e9022afc990",
+    "sha": "cf5e7ec",
+    "published": "2026-12-23"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
     {
-      "title": "chore: update star history",
-      "sha": "bbfb140",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/bbfb140bf5ce6172eac39a92f705cd187d0402bf"
+      "title": "Delete .codex-plugin directory",
+      "sha": "cf5e7ec",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/cf5e7ec8c26565bda71cdc1574b93e9022afc990"
     },
     {
-      "title": "chore: update star history",
-      "sha": "4924448",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/4924448ea5bead6c0727f2bd28adf98a16cc32b1"
+      "title": "Delete .agents/plugins directory",
+      "sha": "8548777",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/8548777076dd2a540bbe1644bc9f0e6ac7ca2c6d"
     },
     {
-      "title": "Merge pull request #307 from KeithZhai/feat/tinyfish-reader-search",
-      "sha": "53cecc0",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/53cecc0d65c9a0113bd34e00e1e0567c8c38f60e"
+      "title": "Update index.html",
+      "sha": "f942db8",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f942db8a9035de88f9ee11528757be7a89d5826e"
     },
     {
-      "title": "chore: update star history",
-      "sha": "2d9b0f4",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/2d9b0f4665526241009ac582f420a83b4f136aa0"
+      "title": "Update README_EN.md",
+      "sha": "ebefe64",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ebefe6493f81ae13415a80114fbed02b61bf9dd8"
     },
     {
-      "title": "chore: update star history",
-      "sha": "0f3ef4c",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/0f3ef4c81e813a12114347567689365f09b8bd7a"
+      "title": "更新readme文件布局",
+      "sha": "ed72cca",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ed72cca2e2d155872631ec55e88ba15043f3cd26"
     }
   ]
 }
