@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T20:10:50Z",
+  "updatedAt": "2026-12-23T20:11:50Z",
   "periodDays": 7,
   "weekLabel": "2026-12-14 ~ 2026-12-21",
   "githubUpdatedAt": "2026-12-21T06:50:37Z",
   "hackernewsUpdatedAt": "2026-12-23T19:50:34Z",
-  "weiboUpdatedAt": "2026-12-23T13:35:20Z",
+  "weiboUpdatedAt": "2026-12-23T20:11:50Z",
   "journalsUpdatedAt": "2026-12-15T21:02:33Z",
   "natureSkillsUpdatedAt": "2026-12-23T20:00:26Z",
   "scientificSkillsUpdatedAt": "2026-12-23T20:10:50Z",
@@ -194,10 +194,10 @@
     },
     "weiboLocal": {
       "label": "同城",
-      "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-23，共 5 条，约每 6 小时更新）",
+      "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-23，共 7 条，约每 6 小时更新）",
       "updateFrequency": "every-6h",
       "fetchedDate": "2026-12-23",
-      "itemCount": 5
+      "itemCount": 7
     },
     "chinaDaily": {
       "label": "China Daily 热门",
@@ -207,7 +207,7 @@
       "itemCount": 20
     }
   },
-  "generatedAt": "2026-12-23T20:10:50Z",
+  "generatedAt": "2026-12-23T20:11:50Z",
   "journalsPeriod": "2026-10-31 ~ 2026-12-15",
   "chinaDailyUpdatedAt": "2026-12-23T09:37:17Z"
 }
