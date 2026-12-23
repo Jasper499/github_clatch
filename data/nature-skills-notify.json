@@ -1,44 +1,44 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-23T08:54:34Z",
+  "changed": true,
+  "fetchedAt": "2026-12-23T19:51:24Z",
   "previousSha": "cf5e7ec8c26565bda71cdc1574b93e9022afc990",
-  "latestSha": "cf5e7ec8c26565bda71cdc1574b93e9022afc990",
+  "latestSha": "14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "Delete .codex-plugin directory",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/cf5e7ec8c26565bda71cdc1574b93e9022afc990",
-    "sha": "cf5e7ec",
+    "title": "Merge pull request #309 from FBBer/fix/paper2ppt-connector-bounds",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+    "sha": "14e087a",
     "published": "2026-12-23"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
     {
+      "title": "Merge pull request #309 from FBBer/fix/paper2ppt-connector-bounds",
+      "sha": "14e087a",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/14e087af4d798b2b096c7bd1f4d6d31e3ac928f5"
+    },
+    {
+      "title": "Merge pull request #310 from FBBer/fix/paired-heatmap-and-results",
+      "sha": "7f8674f",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/7f8674fd87c5139dd703ee1d77897add3e6fd3ae"
+    },
+    {
+      "title": "fix(nature-figure, nature-writing): align paired heatmaps with Results",
+      "sha": "b823e93",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/b823e93aaff6eef6382bbad3c273eefd8d7c0c58"
+    },
+    {
+      "title": "fix(nature-paper2ppt): check native connectors for slide overflow",
+      "sha": "461eebe",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/461eebe52bc77fab6137e0cecd65d3a9416aca80"
+    },
+    {
       "title": "Delete .codex-plugin directory",
       "sha": "cf5e7ec",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/cf5e7ec8c26565bda71cdc1574b93e9022afc990"
-    },
-    {
-      "title": "Delete .agents/plugins directory",
-      "sha": "8548777",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/8548777076dd2a540bbe1644bc9f0e6ac7ca2c6d"
-    },
-    {
-      "title": "Update index.html",
-      "sha": "f942db8",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f942db8a9035de88f9ee11528757be7a89d5826e"
-    },
-    {
-      "title": "Update README_EN.md",
-      "sha": "ebefe64",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ebefe6493f81ae13415a80114fbed02b61bf9dd8"
-    },
-    {
-      "title": "更新readme文件布局",
-      "sha": "ed72cca",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ed72cca2e2d155872631ec55e88ba15043f3cd26"
     }
   ]
 }
