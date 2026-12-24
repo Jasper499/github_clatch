@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-24T191316Z",
+  "day": "2026-12-24",
+  "sourceKey": "hackernews",
+  "savedAt": "2026-12-24T19:13:16Z",
+  "label": "Hacker News 热门",
+  "description": "近 7 天 HN 高互动讨论（2026-12-24，共 20 条）",
+  "updateFrequency": "twice-daily",
+  "fetchedDate": "2026-12-24",
+  "items": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "description": "See also <a href=\"https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256</a>",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "score": 2946,
+      "comments": 969,
+      "owner": "fauigerzigerk",
+      "published": "2026-12-19T14:06:24Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50965083"
+    },
+    {
+      "title": "“I can't give you that tokenizer”",
+      "description": "",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "score": 2902,
+      "comments": 807,
+      "owner": "ubutler",
+      "published": "2026-12-21T23:34:20Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50999227"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "description": "",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 2163,
+      "comments": 542,
+      "owner": "grej",
+      "published": "2026-12-19T16:14:51Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50966598"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "description": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It&#x27;s a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>&gt; Details: [bio]<p>There&#x27;s no reason to flag the work from the biosafety perspective, of course. I&#x27;m simply analyzing steady-state data from healthy donors. I&#x27;ve also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What&#x27;s surprising is that Fable 5.2 continues to work (for now).<p>There&#x27;s no moral of the story, I&#x27;ve got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my &quot;machine learning for biology&quot; code.",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "score": 1891,
+      "comments": 564,
+      "owner": "f6v",
+      "published": "2026-12-19T18:29:30Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "description": "",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "score": 1793,
+      "comments": 923,
+      "owner": "v_e_r_n_e",
+      "published": "2026-12-20T23:50:36Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983207"
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "description": "",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "score": 1757,
+      "comments": 523,
+      "owner": "hoodied",
+      "published": "2026-12-22T06:05:14Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002442"
+    },
+    {
+      "title": "Starship Caught",
+      "description": "<a href=\"https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt</a><p><a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-starship-flight-16-double-catch-attempt\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-star...</a><p><i>Starship Flight 16</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50997451\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50997451</a> (135 comments)",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 1691,
+      "comments": 1053,
+      "owner": "iamronaldo",
+      "published": "2026-12-22T19:46:26Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51012156"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "description": "",
+      "url": "https://github.com/LEXUGE/robotic",
+      "score": 1660,
+      "comments": 656,
+      "owner": "ashbreaker",
+      "published": "2026-12-20T12:37:23Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50976255"
+    },
+    {
+      "title": "Tell HN: Claude is stopping my everything",
+      "description": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier.<p>I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.<p>There&#x27;s no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release.",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "score": 1626,
+      "comments": 732,
+      "owner": "cik",
+      "published": "2026-12-23T08:07:08Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51019938"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "description": "",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 1582,
+      "comments": 333,
+      "owner": "notfried",
+      "published": "2026-12-22T15:58:09Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51008586"
+    },
+    {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "description": "",
+      "url": "https://project-elyx.github.io/ATor/",
+      "score": 1499,
+      "comments": 397,
+      "owner": "rendx",
+      "published": "2026-12-18T18:06:01Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50955002"
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "description": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks!",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "score": 1385,
+      "comments": 555,
+      "owner": "fnoef",
+      "published": "2026-12-22T07:21:28Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002896"
+    },
+    {
+      "title": "Not a great way for paying back what you learned from others",
+      "description": "",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "score": 1372,
+      "comments": 583,
+      "owner": "matthieu_bl",
+      "published": "2026-12-21T09:32:34Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50988103"
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "description": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "score": 1324,
+      "comments": 585,
+      "owner": "pif",
+      "published": "2026-12-22T09:36:14Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51004044"
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "description": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "score": 1308,
+      "comments": 359,
+      "owner": "Can_K",
+      "published": "2026-12-22T07:34:38Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002983"
+    },
+    {
+      "title": "Long Live Anna's Archive",
+      "description": "",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "score": 1297,
+      "comments": 346,
+      "owner": "illo",
+      "published": "2026-12-18T13:33:32Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50951237"
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "description": "System card: <a href=\"https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...</a>",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "score": 1292,
+      "comments": 1395,
+      "owner": "_hmj",
+      "published": "2026-12-21T19:36:02Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50995718"
+    },
+    {
+      "title": "Shellvetica",
+      "description": "",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 1280,
+      "comments": 163,
+      "owner": "samwho",
+      "published": "2026-12-23T17:13:48Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51025885"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "description": "",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "score": 1231,
+      "comments": 657,
+      "owner": "0xbadcafebee",
+      "published": "2026-12-22T02:18:16Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51000839"
+    },
+    {
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "description": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.<p>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._<p>Has anyone resolved a similar registrar lockout issue?",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "score": 1192,
+      "comments": 403,
+      "owner": "0-day",
+      "published": "2026-12-19T08:04:59Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50962809"
+    }
+  ]
+}
