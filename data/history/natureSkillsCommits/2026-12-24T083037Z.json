@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-24T083037Z",
+  "day": "2026-12-24",
+  "sourceKey": "natureSkillsCommits",
+  "savedAt": "2026-12-24T08:30:37Z",
+  "label": "最近提交",
+  "description": "最近 15 条提交动态",
+  "updateFrequency": "daily",
+  "repo": "Yuan1z0825/nature-skills",
+  "latestSha": "14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+  "items": [
+    {
+      "title": "Merge pull request #309 from FBBer/fix/paper2ppt-connector-bounds",
+      "description": "Merge pull request #309 from FBBer/fix/paper2ppt-connector-bounds\n\nfix(nature-paper2ppt): detect native connectors outside slide bounds",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+      "sha": "14e087a",
+      "fullSha": "14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #310 from FBBer/fix/paired-heatmap-and-results",
+      "description": "Merge pull request #310 from FBBer/fix/paired-heatmap-and-results\n\nfix(nature-figure, nature-writing): align paired heatmaps with Results",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/7f8674fd87c5139dd703ee1d77897add3e6fd3ae",
+      "sha": "7f8674f",
+      "fullSha": "7f8674fd87c5139dd703ee1d77897add3e6fd3ae",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "fix(nature-figure, nature-writing): align paired heatmaps with Results",
+      "description": "fix(nature-figure, nature-writing): align paired heatmaps with Results\n\nFix the reversed normalization bounds in the heatmap example. Keep zeros and timeouts distinct and follow the same four cases into a caption and Results paragraph. Exercise the documented Python example and verify its editable SVG labels.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/b823e93aaff6eef6382bbad3c273eefd8d7c0c58",
+      "sha": "b823e93",
+      "fullSha": "b823e93aaff6eef6382bbad3c273eefd8d7c0c58",
+      "owner": "FBBer",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "fix(nature-paper2ppt): check native connectors for slide overflow",
+      "description": "fix(nature-paper2ppt): check native connectors for slide overflow\n\nInclude p:cxnSp in the existing group transform and bounds checks. Use the two endpoints for straight connectors so rotating the unused corners cannot trigger a false alarm. Exclude connector geometry from box alignment checks.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/461eebe52bc77fab6137e0cecd65d3a9416aca80",
+      "sha": "461eebe",
+      "fullSha": "461eebe52bc77fab6137e0cecd65d3a9416aca80",
+      "owner": "FBBer",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "Delete .codex-plugin directory",
+      "description": "Delete .codex-plugin directory",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/cf5e7ec8c26565bda71cdc1574b93e9022afc990",
+      "sha": "cf5e7ec",
+      "fullSha": "cf5e7ec8c26565bda71cdc1574b93e9022afc990",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "Delete .agents/plugins directory",
+      "description": "Delete .agents/plugins directory",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/8548777076dd2a540bbe1644bc9f0e6ac7ca2c6d",
+      "sha": "8548777",
+      "fullSha": "8548777076dd2a540bbe1644bc9f0e6ac7ca2c6d",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "Update index.html",
+      "description": "Update index.html",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f942db8a9035de88f9ee11528757be7a89d5826e",
+      "sha": "f942db8",
+      "fullSha": "f942db8a9035de88f9ee11528757be7a89d5826e",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "Update README_EN.md",
+      "description": "Update README_EN.md",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ebefe6493f81ae13415a80114fbed02b61bf9dd8",
+      "sha": "ebefe64",
+      "fullSha": "ebefe6493f81ae13415a80114fbed02b61bf9dd8",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "更新readme文件布局",
+      "description": "更新readme文件布局",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ed72cca2e2d155872631ec55e88ba15043f3cd26",
+      "sha": "ed72cca",
+      "fullSha": "ed72cca2e2d155872631ec55e88ba15043f3cd26",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/bbfb140bf5ce6172eac39a92f705cd187d0402bf",
+      "sha": "bbfb140",
+      "fullSha": "bbfb140bf5ce6172eac39a92f705cd187d0402bf",
+      "owner": "github-actions",
+      "published": "2026-12-22",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+      "sha": "4924448",
+      "fullSha": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+      "owner": "github-actions",
+      "published": "2026-12-19",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #307 from KeithZhai/feat/tinyfish-reader-search",
+      "description": "Merge pull request #307 from KeithZhai/feat/tinyfish-reader-search\n\ndocs(nature-academic-search, nature-citation): optional TinyFish Fetch reader and TinyFish Search for papers and works the indexes miss",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/53cecc0d65c9a0113bd34e00e1e0567c8c38f60e",
+      "sha": "53cecc0",
+      "fullSha": "53cecc0d65c9a0113bd34e00e1e0567c8c38f60e",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-17",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/2d9b0f4665526241009ac582f420a83b4f136aa0",
+      "sha": "2d9b0f4",
+      "fullSha": "2d9b0f4665526241009ac582f420a83b4f136aa0",
+      "owner": "github-actions",
+      "published": "2026-12-16",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/0f3ef4c81e813a12114347567689365f09b8bd7a",
+      "sha": "0f3ef4c",
+      "fullSha": "0f3ef4c81e813a12114347567689365f09b8bd7a",
+      "owner": "github-actions",
+      "published": "2026-12-13",
+      "label": "commit"
+    },
+    {
+      "title": "docs(nature-academic-search, nature-citation): optional TinyFish Fetc…",
+      "description": "docs(nature-academic-search, nature-citation): optional TinyFish Fetch reader and TinyFish Search for papers and works the indexes miss",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/1b050679f768e5d019e3525b5db402e9ca1c99d4",
+      "sha": "1b05067",
+      "fullSha": "1b050679f768e5d019e3525b5db402e9ca1c99d4",
+      "owner": "KeithZhai",
+      "published": "2026-12-11",
+      "label": "commit"
+    }
+  ]
+}
