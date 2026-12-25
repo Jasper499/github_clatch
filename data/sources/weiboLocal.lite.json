@@ -1,120 +1,100 @@
 {
   "sourceKey": "weiboLocal",
-  "savedAt": "2026-12-25T05:47:31Z",
+  "savedAt": "2026-12-25T09:30:21Z",
   "label": "同城",
-  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-25，共 11 条，约每 6 小时更新）",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-25，共 9 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
   "fetchedDate": "2026-12-25",
   "items": [
     {
-      "title": "海底捞工作人员回应午餐肉像假的",
+      "title": "香港中文大学深圳经管学院发声",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9B%9E%E5%BA%94%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84&t=31&band_rank=1&Refer=top",
-      "score": 2176741,
+      "url": "https://s.weibo.com/weibo?q=%23%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%A6%E6%B7%B1%E5%9C%B3%E7%BB%8F%E7%AE%A1%E5%AD%A6%E9%99%A2%E5%8F%91%E5%A3%B0%23&t=31&band_rank=1&Refer=top",
+      "score": 938964,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1798173142
+      "onboardTime": 1798189521
     },
     {
-      "title": "海底捞称午餐肉事件会与当事人沟通",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E4%BA%8B%E4%BB%B6%E4%BC%9A%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%B2%9F%E9%80%9A%23&t=31&band_rank=1&Refer=top",
-      "score": 1225698,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1798174882
-    },
-    {
-      "title": "城市更新让老百姓住得更舒心",
+      "title": "上海司机一天跑3600像回十年前",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%AE%A9%E8%80%81%E7%99%BE%E5%A7%93%E4%BD%8F%E5%BE%97%E6%9B%B4%E8%88%92%E5%BF%83%23&t=31&band_rank=1&Refer=top",
-      "score": 944140,
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E5%8F%B8%E6%9C%BA%E4%B8%80%E5%A4%A9%E8%B7%913600%E5%83%8F%E5%9B%9E%E5%8D%81%E5%B9%B4%E5%89%8D&t=31&band_rank=1&Refer=top",
+      "score": 877496,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1798167440
+      "onboardTime": 1798184960
+    },
+    {
+      "title": "做CT摔落身亡15岁少年患恶性淋巴瘤",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%81%9ACT%E6%91%94%E8%90%BD%E8%BA%AB%E4%BA%A115%E5%B2%81%E5%B0%91%E5%B9%B4%E6%82%A3%E6%81%B6%E6%80%A7%E6%B7%8B%E5%B7%B4%E7%98%A4%23&t=31&band_rank=1&Refer=top",
+      "score": 573076,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1798176020
+    },
+    {
+      "title": "新娘姓主父全国仅3000人",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%A8%98%E5%A7%93%E4%B8%BB%E7%88%B6%E5%85%A8%E5%9B%BD%E4%BB%853000%E4%BA%BA&t=31&band_rank=1&Refer=top",
+      "score": 539874,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1798176861
+    },
+    {
+      "title": "港中大深圳经管学院称深感悲痛",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B8%AF%E4%B8%AD%E5%A4%A7%E6%B7%B1%E5%9C%B3%E7%BB%8F%E7%AE%A1%E5%AD%A6%E9%99%A2%E7%A7%B0%E6%B7%B1%E6%84%9F%E6%82%B2%E7%97%9B%23&t=31&band_rank=1&Refer=top",
+      "score": 524012,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1798190480
+    },
+    {
+      "title": "女子花3万相亲被介绍负债4000万男子",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%8A%B13%E4%B8%87%E7%9B%B8%E4%BA%B2%E8%A2%AB%E4%BB%8B%E7%BB%8D%E8%B4%9F%E5%80%BA4000%E4%B8%87%E7%94%B7%E5%AD%90%23&t=31&band_rank=1&Refer=top",
+      "score": 226490,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1798184420
+    },
+    {
+      "title": "母亲冒用22岁女儿身份出境证件被收缴",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AF%8D%E4%BA%B2%E5%86%92%E7%94%A822%E5%B2%81%E5%A5%B3%E5%84%BF%E8%BA%AB%E4%BB%BD%E5%87%BA%E5%A2%83%E8%AF%81%E4%BB%B6%E8%A2%AB%E6%94%B6%E7%BC%B4%23&t=31&band_rank=1&Refer=top",
+      "score": 218333,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1798176020
     },
     {
       "title": "1.5cm肺结节2年后确诊肺癌",
       "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%231.5cm%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C%23&t=31&band_rank=1&Refer=top",
-      "score": 771360,
+      "score": 214450,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
       "onboardTime": 1798165460
     },
     {
-      "title": "美国限制中国获取先进芯片",
-      "description": "新 · 民生新闻,互联网",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E9%99%90%E5%88%B6%E4%B8%AD%E5%9B%BD%E8%8E%B7%E5%8F%96%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%23&t=31&band_rank=1&Refer=top",
-      "score": 684490,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻,互联网",
-      "onboardTime": 1798177041
-    },
-    {
-      "title": "网传许艺馨怕转不了正",
+      "title": "如果我不在了请给我儿子留点剩饭吃",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E4%BC%A0%E8%AE%B8%E8%89%BA%E9%A6%A8%E6%80%95%E8%BD%AC%E4%B8%8D%E4%BA%86%E6%AD%A3&t=31&band_rank=1&Refer=top",
-      "score": 315433,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A6%82%E6%9E%9C%E6%88%91%E4%B8%8D%E5%9C%A8%E4%BA%86%E8%AF%B7%E7%BB%99%E6%88%91%E5%84%BF%E5%AD%90%E7%95%99%E7%82%B9%E5%89%A9%E9%A5%AD%E5%90%83%23&t=31&band_rank=1&Refer=top",
+      "score": 207238,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1798174221
-    },
-    {
-      "title": "母亲冒用22岁女儿身份出境证件被收缴",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%AF%8D%E4%BA%B2%E5%86%92%E7%94%A822%E5%B2%81%E5%A5%B3%E5%84%BF%E8%BA%AB%E4%BB%BD%E5%87%BA%E5%A2%83%E8%AF%81%E4%BB%B6%E8%A2%AB%E6%94%B6%E7%BC%B4%23&t=31&band_rank=1&Refer=top",
-      "score": 250466,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1798176020
-    },
-    {
-      "title": "山东一新娘名为主父洪静",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E4%B8%9C%E4%B8%80%E6%96%B0%E5%A8%98%E5%90%8D%E4%B8%BA%E4%B8%BB%E7%88%B6%E6%B4%AA%E9%9D%99%23&t=31&band_rank=1&Refer=top",
-      "score": 249804,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1798163901
-    },
-    {
-      "title": "七旬老人贷款买880万保险无力续保",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%83%E6%97%AC%E8%80%81%E4%BA%BA%E8%B4%B7%E6%AC%BE%E4%B9%B0880%E4%B8%87%E4%BF%9D%E9%99%A9%E6%97%A0%E5%8A%9B%E7%BB%AD%E4%BF%9D%23&t=31&band_rank=1&Refer=top",
-      "score": 209398,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1798158020
-    },
-    {
-      "title": "爱生吃甜椒的天塌了",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%88%B1%E7%94%9F%E5%90%83%E7%94%9C%E6%A4%92%E7%9A%84%E5%A4%A9%E5%A1%8C%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "score": 197822,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1798172842
-    },
-    {
-      "title": "新娘姓主父全国仅3000人",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%A8%98%E5%A7%93%E4%B8%BB%E7%88%B6%E5%85%A8%E5%9B%BD%E4%BB%853000%E4%BA%BA&t=31&band_rank=1&Refer=top",
-      "score": 180284,
-      "owner": "微博同城",
-      "label": "新",
-      "category": "民生新闻",
-      "onboardTime": 1798176861
+      "onboardTime": 1798187661
     }
   ]
 }
