@@ -1,44 +1,44 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-24T20:02:26Z",
+  "changed": true,
+  "fetchedAt": "2026-12-25T06:55:09Z",
   "previousSha": "14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
-  "latestSha": "14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+  "latestSha": "f8896bc3cd762aedb1cd5297174574ea9e36da18",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "Merge pull request #309 from FBBer/fix/paper2ppt-connector-bounds",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
-    "sha": "14e087a",
-    "published": "2026-12-23"
+    "title": "Merge pull request #315 from FBBer/fix/nature-figure-title-spacing",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/f8896bc3cd762aedb1cd5297174574ea9e36da18",
+    "sha": "f8896bc",
+    "published": "2026-12-25"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
     {
-      "title": "Merge pull request #309 from FBBer/fix/paper2ppt-connector-bounds",
-      "sha": "14e087a",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/14e087af4d798b2b096c7bd1f4d6d31e3ac928f5"
+      "title": "Merge pull request #315 from FBBer/fix/nature-figure-title-spacing",
+      "sha": "f8896bc",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f8896bc3cd762aedb1cd5297174574ea9e36da18"
     },
     {
-      "title": "Merge pull request #310 from FBBer/fix/paired-heatmap-and-results",
-      "sha": "7f8674f",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/7f8674fd87c5139dd703ee1d77897add3e6fd3ae"
+      "title": "Merge upstream main into fix/nature-figure-title-spacing after #316",
+      "sha": "9f169fa",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/9f169fa086c04aa89d4270ce42eca5d0cebbd398"
     },
     {
-      "title": "fix(nature-figure, nature-writing): align paired heatmaps with Results",
-      "sha": "b823e93",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/b823e93aaff6eef6382bbad3c273eefd8d7c0c58"
+      "title": "Merge pull request #316 from FBBer/fix/image2ppt-utf8-baseline",
+      "sha": "fee6faa",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/fee6faae3df3e978455928ddc465929fcfb5368d"
     },
     {
-      "title": "fix(nature-paper2ppt): check native connectors for slide overflow",
-      "sha": "461eebe",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/461eebe52bc77fab6137e0cecd65d3a9416aca80"
+      "title": "test(nature-image2ppt): align migration baseline with UTF-8 console o…",
+      "sha": "e60a9bb",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e60a9bbe65cd67482d8ec843712be2a23c7fae81"
     },
     {
-      "title": "Delete .codex-plugin directory",
-      "sha": "cf5e7ec",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/cf5e7ec8c26565bda71cdc1574b93e9022afc990"
+      "title": "fix(nature-figure): target 8 pt below automatic journal suptitles",
+      "sha": "b7d4a75",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/b7d4a75ba137f2e25404e60bdcbae747be6cae96"
     }
   ]
 }
