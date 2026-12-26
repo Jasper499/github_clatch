@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-26T054146Z",
+  "day": "2026-12-26",
+  "sourceKey": "hackernews",
+  "savedAt": "2026-12-26T05:41:46Z",
+  "label": "Hacker News 热门",
+  "description": "近 7 天 HN 高互动讨论（2026-12-26，共 20 条）",
+  "updateFrequency": "twice-daily",
+  "fetchedDate": "2026-12-26",
+  "items": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "description": "See also <a href=\"https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256</a>",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "score": 2949,
+      "comments": 970,
+      "owner": "fauigerzigerk",
+      "published": "2026-12-19T14:06:24Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50965083"
+    },
+    {
+      "title": "“I can't give you that tokenizer”",
+      "description": "",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "score": 2917,
+      "comments": 814,
+      "owner": "ubutler",
+      "published": "2026-12-21T23:34:20Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50999227"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "description": "",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 2163,
+      "comments": 545,
+      "owner": "grej",
+      "published": "2026-12-19T16:14:51Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50966598"
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "description": "",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 1907,
+      "comments": 690,
+      "owner": "jorispeeters",
+      "published": "2026-12-23T19:17:45Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51027595"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "description": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It&#x27;s a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>&gt; Details: [bio]<p>There&#x27;s no reason to flag the work from the biosafety perspective, of course. I&#x27;m simply analyzing steady-state data from healthy donors. I&#x27;ve also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What&#x27;s surprising is that Fable 5.2 continues to work (for now).<p>There&#x27;s no moral of the story, I&#x27;ve got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my &quot;machine learning for biology&quot; code.",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "score": 1893,
+      "comments": 564,
+      "owner": "f6v",
+      "published": "2026-12-19T18:29:30Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "description": "",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "score": 1795,
+      "comments": 925,
+      "owner": "v_e_r_n_e",
+      "published": "2026-12-20T23:50:36Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983207"
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "description": "",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "score": 1767,
+      "comments": 524,
+      "owner": "hoodied",
+      "published": "2026-12-22T06:05:14Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002442"
+    },
+    {
+      "title": "Starship Caught",
+      "description": "<a href=\"https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt</a><p><a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-starship-flight-16-double-catch-attempt\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-star...</a><p><i>Starship Flight 16</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50997451\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50997451</a> (135 comments)",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 1705,
+      "comments": 1071,
+      "owner": "iamronaldo",
+      "published": "2026-12-22T19:46:26Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51012156"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "description": "",
+      "url": "https://github.com/LEXUGE/robotic",
+      "score": 1661,
+      "comments": 656,
+      "owner": "ashbreaker",
+      "published": "2026-12-20T12:37:23Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50976255"
+    },
+    {
+      "title": "Tell HN: Claude is stopping my everything",
+      "description": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier.<p>I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.<p>There&#x27;s no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release.",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "score": 1645,
+      "comments": 742,
+      "owner": "cik",
+      "published": "2026-12-23T08:07:08Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51019938"
+    },
+    {
+      "title": "Tell HN: Merry Christmas",
+      "description": "<p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth                  \n  w06: 011101  E5  quarter                 \n  w07: 011100  E5  eighth                  \n  w08: 100100  G5  eighth                  \n  w09: 010100  C5  eighth                  \n  w10: 011000  D5  eighth                  \n  w11: 011110  E5  half                    \n  w12: 100000  F5  eighth                  \n  w13: 100000  F5  eighth                  \n  w14: 100000  F5  eighth                  \n  w15: 100001  F5  quarter                 \n  w16: 100000  F5  eighth                  \n  w17: 011100  E5  eighth                  \n  w18: 011101  E5  quarter                 \n  w19: 011100  E5  eighth                  \n  w20: 011000  D5  eighth                  \n  w21: 011001  D5  quarter                 \n  w22: 011100  E5  eighth                  \n  w23: 011001  D5  quarter                 \n  w24: 100110  G5  half                    \n\n  w25: 001000  G4  eighth                  Santa Claus Is Coming to Town\n  w26: 001000  G4  eighth                  \n  w27: 011100  E5  eighth                  \n  w28: 100000  F5  eighth                  \n  w29: 100101  G5  quarter                 \n  w30: 001100  A4  eighth                  \n  w31: 001100  A4  eighth                  \n  w32: 100000  F5  eighth                  \n  w33: 100100  G5  eighth                  \n  w34: 101001  A5  quarter                 \n  w35: 010000  B4  eighth                  \n  w36: 010000  B4  eighth                  \n  w37: 100100  G5  eighth                  \n  w38: 101000  A5  eighth                  \n  w39: 101101  B5  quarter                 \n  w40: 110010  C6  half                    \n\n  w41: 010101  C5  quarter                 We Wish You a Merry Christmas\n  w42: 100000  F5  eighth                  \n  w43: 100000  F5  eighth                  \n  w44: 100100  G5  eighth                  \n  w45: 100000  F5  eighth                  \n  w46: 011100  E5  eighth                  \n  w47: 011001  D5  quarter                 \n  w48: 011001  D5  quarter                 \n  w49: 010101  C5  quarter                 \n  w50: 100000  F5  eighth                  \n  w51: 100000  F5  eighth                  \n  w52: 100100  G5  eighth                  \n  w53: 100000  F5  eighth                  \n  w54: 011100  E5  eighth                  \n  w55: 011101  E5  quarter                 \n  w56: 011101  E5  quarter                 \n  w57: 100100  G5  eighth                  \n  w58: 100100  G5  eighth                  \n  w59: 101000  A5  eighth                  \n  w60: 100100  G5  eighth                  \n  w61: 100000  F5  eighth                  \n  w62: 011110  E5  half                    \n  w63: 000100  START&#x2F;loop code             (loop back)\n\n  Scale ROM (reconstructed; N = LFSR shifts, f = 32768&#x2F;N):\n    code  note     start    N    f_out  cents off\n  000010    G4 1001010   84   390.1      -8.4\n  000011    A4 0000101   74   442.8     +11.0\n  000100    B4 0100011   66   496.5      +9.1\n  000101    C5 0100100   63   520.1     -10.4\n  000110    D5 0110110   56   585.1      -6.5\n  000111    E5 1011010   50   655.4     -10.3\n  001000    F5 1111011   47   697.2      -3.1\n  001001    G5 0011011   42   780.2      -8.4\n  001010    A5 1011000   37   885.6     +11.0\n  001011    B5 0100101   33   993.0      +9.1\n  001100    C6 1101001   31  1057.0     +17.3</code></pre>",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "score": 1628,
+      "comments": 470,
+      "owner": "Bluestein",
+      "published": "2026-12-24T15:58:26Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51039205"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "description": "",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 1592,
+      "comments": 335,
+      "owner": "notfried",
+      "published": "2026-12-22T15:58:09Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51008586"
+    },
+    {
+      "title": "Shellvetica",
+      "description": "",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 1448,
+      "comments": 168,
+      "owner": "samwho",
+      "published": "2026-12-23T17:13:48Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51025885"
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "description": "",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "score": 1446,
+      "comments": 459,
+      "owner": "pr337h4m",
+      "published": "2026-12-25T05:34:38Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51046440"
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "description": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks!",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "score": 1409,
+      "comments": 560,
+      "owner": "fnoef",
+      "published": "2026-12-22T07:21:28Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002896"
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "description": "Author here. This is a tidied-up GiST of a comment thread on another article: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354</a><p>I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. I&#x27;m just trying to get the word out for folks who have heard of open models but haven&#x27;t taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up.<p>Suggestions for improvements or clarifications welcome and encouraged.",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "score": 1393,
+      "comments": 194,
+      "owner": "abalashov",
+      "published": "2026-12-21T14:59:51Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50991550"
+    },
+    {
+      "title": "Not a great way for paying back what you learned from others",
+      "description": "",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "score": 1374,
+      "comments": 587,
+      "owner": "matthieu_bl",
+      "published": "2026-12-21T09:32:34Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50988103"
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "description": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "score": 1327,
+      "comments": 586,
+      "owner": "pif",
+      "published": "2026-12-22T09:36:14Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51004044"
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "description": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "score": 1313,
+      "comments": 361,
+      "owner": "Can_K",
+      "published": "2026-12-22T07:34:38Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002983"
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "description": "System card: <a href=\"https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...</a>",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "score": 1292,
+      "comments": 1400,
+      "owner": "_hmj",
+      "published": "2026-12-21T19:36:02Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50995718"
+    }
+  ]
+}
