@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-26T084840Z",
+  "day": "2026-12-26",
+  "sourceKey": "natureSkillsCommits",
+  "savedAt": "2026-12-26T08:48:40Z",
+  "label": "最近提交",
+  "description": "最近 15 条提交动态",
+  "updateFrequency": "daily",
+  "repo": "Yuan1z0825/nature-skills",
+  "latestSha": "f8896bc3cd762aedb1cd5297174574ea9e36da18",
+  "items": [
+    {
+      "title": "Merge pull request #315 from FBBer/fix/nature-figure-title-spacing",
+      "description": "Merge pull request #315 from FBBer/fix/nature-figure-title-spacing\n\nfix(nature-figure): tighten journal title spacing and audit rendered gaps",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f8896bc3cd762aedb1cd5297174574ea9e36da18",
+      "sha": "f8896bc",
+      "fullSha": "f8896bc3cd762aedb1cd5297174574ea9e36da18",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "Merge upstream main into fix/nature-figure-title-spacing after #316",
+      "description": "Merge upstream main into fix/nature-figure-title-spacing after #316",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/9f169fa086c04aa89d4270ce42eca5d0cebbd398",
+      "sha": "9f169fa",
+      "fullSha": "9f169fa086c04aa89d4270ce42eca5d0cebbd398",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #316 from FBBer/fix/image2ppt-utf8-baseline",
+      "description": "Merge pull request #316 from FBBer/fix/image2ppt-utf8-baseline\n\ntest(nature-image2ppt): update migration baseline for UTF-8 console output",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/fee6faae3df3e978455928ddc465929fcfb5368d",
+      "sha": "fee6faa",
+      "fullSha": "fee6faae3df3e978455928ddc465929fcfb5368d",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "test(nature-image2ppt): align migration baseline with UTF-8 console o…",
+      "description": "test(nature-image2ppt): align migration baseline with UTF-8 console output\n\nPin the two scripts updated in 2bd443a and exercise Chinese file names in both error paths under cp1252. Verified that the same CellSpliceNet PNG and object manifest produce identical package parts and rendered slides on both sides of the encoding change.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e60a9bbe65cd67482d8ec843712be2a23c7fae81",
+      "sha": "e60a9bb",
+      "fullSha": "e60a9bbe65cd67482d8ec843712be2a23c7fae81",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "fix(nature-figure): target 8 pt below automatic journal suptitles",
+      "description": "fix(nature-figure): target 8 pt below automatic journal suptitles\n\nApply vertical padding before measuring the final constrained layout. Keep manual title positions, custom spacing and untitled figures unchanged.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/b7d4a75ba137f2e25404e60bdcbae747be6cae96",
+      "sha": "b7d4a75",
+      "fullSha": "b7d4a75ba137f2e25404e60bdcbae747be6cae96",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "fix(nature-figure): tighten journal title spacing and audit rendered …",
+      "description": "fix(nature-figure): tighten journal title spacing and audit rendered gaps\n\nMeasure panel titles and shared headings in points after layout. Keep legends and colorbars in the clearance calculation, cover single panels and tall grids, and preserve the requested page size across template exports.\n\nRefs #312",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f1378db2965fc261e229cd1e50b164d18c7fd46f",
+      "sha": "f1378db",
+      "fullSha": "f1378db2965fc261e229cd1e50b164d18c7fd46f",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/55d0a6443a684f5d820c710f002e9f40b427f203",
+      "sha": "55d0a64",
+      "fullSha": "55d0a6443a684f5d820c710f002e9f40b427f203",
+      "owner": "github-actions",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #314 from czechiuu/feat/nature-gds-figure",
+      "description": "Merge pull request #314 from czechiuu/feat/nature-gds-figure\n\nfeat: add nature-gds-figure for 3D fabrication and assembly figures from GDSII layouts",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/6fa894a465a2bf092ad1a71b249ecf843c0d93a6",
+      "sha": "6fa894a",
+      "fullSha": "6fa894a465a2bf092ad1a71b249ecf843c0d93a6",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "feat(nature-gds-figure): build editable device figures from GDSII lay…",
+      "description": "feat(nature-gds-figure): build editable device figures from GDSII layouts\n\nValidate retained layers and process steps before creating Blender scenes, exploded views and editable SVG labels. Include a cantilever release example, a fixture tutorial, source attribution, bilingual docs and regression tests. Register the Beta skill in both indexes and the site.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/a6e5d0f2ee432f902834ffd287dc5b4b87c8d06f",
+      "sha": "a6e5d0f",
+      "fullSha": "a6e5d0f2ee432f902834ffd287dc5b4b87c8d06f",
+      "owner": "czechiuu",
+      "published": "2026-12-24",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #309 from FBBer/fix/paper2ppt-connector-bounds",
+      "description": "Merge pull request #309 from FBBer/fix/paper2ppt-connector-bounds\n\nfix(nature-paper2ppt): detect native connectors outside slide bounds",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+      "sha": "14e087a",
+      "fullSha": "14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #310 from FBBer/fix/paired-heatmap-and-results",
+      "description": "Merge pull request #310 from FBBer/fix/paired-heatmap-and-results\n\nfix(nature-figure, nature-writing): align paired heatmaps with Results",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/7f8674fd87c5139dd703ee1d77897add3e6fd3ae",
+      "sha": "7f8674f",
+      "fullSha": "7f8674fd87c5139dd703ee1d77897add3e6fd3ae",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "fix(nature-figure, nature-writing): align paired heatmaps with Results",
+      "description": "fix(nature-figure, nature-writing): align paired heatmaps with Results\n\nFix the reversed normalization bounds in the heatmap example. Keep zeros and timeouts distinct and follow the same four cases into a caption and Results paragraph. Exercise the documented Python example and verify its editable SVG labels.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/b823e93aaff6eef6382bbad3c273eefd8d7c0c58",
+      "sha": "b823e93",
+      "fullSha": "b823e93aaff6eef6382bbad3c273eefd8d7c0c58",
+      "owner": "FBBer",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "fix(nature-paper2ppt): check native connectors for slide overflow",
+      "description": "fix(nature-paper2ppt): check native connectors for slide overflow\n\nInclude p:cxnSp in the existing group transform and bounds checks. Use the two endpoints for straight connectors so rotating the unused corners cannot trigger a false alarm. Exclude connector geometry from box alignment checks.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/461eebe52bc77fab6137e0cecd65d3a9416aca80",
+      "sha": "461eebe",
+      "fullSha": "461eebe52bc77fab6137e0cecd65d3a9416aca80",
+      "owner": "FBBer",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "Delete .codex-plugin directory",
+      "description": "Delete .codex-plugin directory",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/cf5e7ec8c26565bda71cdc1574b93e9022afc990",
+      "sha": "cf5e7ec",
+      "fullSha": "cf5e7ec8c26565bda71cdc1574b93e9022afc990",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    },
+    {
+      "title": "Delete .agents/plugins directory",
+      "description": "Delete .agents/plugins directory",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/8548777076dd2a540bbe1644bc9f0e6ac7ca2c6d",
+      "sha": "8548777",
+      "fullSha": "8548777076dd2a540bbe1644bc9f0e6ac7ca2c6d",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-23",
+      "label": "commit"
+    }
+  ]
+}
