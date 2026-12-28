@@ -1,6 +1,6 @@
 {
   "sourceKey": "hackernews",
-  "savedAt": "2026-12-28T09:31:10Z",
+  "savedAt": "2026-12-28T16:46:42Z",
   "label": "Hacker News 热门",
   "description": "近 7 天 HN 高互动讨论（2026-12-28，共 20 条）",
   "updateFrequency": "twice-daily",
@@ -10,18 +10,28 @@
       "title": "“I can't give you that tokenizer”",
       "description": "",
       "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "score": 2927,
+      "score": 2928,
       "comments": 815,
       "owner": "ubutler",
       "published": "2026-12-21T23:34:20Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=50999227"
     },
     {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "description": "",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 2194,
+      "comments": 614,
+      "owner": "stefan_",
+      "published": "2026-12-28T02:32:15Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51080837"
+    },
+    {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "description": "",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 2006,
-      "comments": 737,
+      "score": 2009,
+      "comments": 738,
       "owner": "jorispeeters",
       "published": "2026-12-23T19:17:45Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=51027595"
@@ -30,17 +40,27 @@
       "title": "Tell HN: Everyone is building something and no one is using anything",
       "description": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.<p>Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things.<p>All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.",
       "url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 1858,
-      "comments": 1333,
+      "score": 1883,
+      "comments": 1345,
       "owner": "thelamer",
       "published": "2026-12-26T15:10:46Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=51061881"
     },
     {
+      "title": "I'm Exhausted",
+      "description": "I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what.<p>It&#x27;s not just software. Life is changing too. We now talk to AI about everything and ask it for advice. If the baby runs a fever at night, we ask it what to do. We consult it for recipes. We tell it about the problems we have with our friends and get its opinion.<p>But all of this is very tiring, because it isn&#x27;t natural.<p>I&#x27;ll have a post on 2026 next week. I don&#x27;t want to talk about AI and 2026 here, but if I can give a mini spoiler: it completely threw me off.<p>As if the loneliness of remote work wasn&#x27;t enough, now AI has been added to the mix. We used to ask a coworker, and maybe spend hours looking at the problem together, trying to understand it, racking our brains. Now it&#x27;s done in seconds. That&#x27;s perfect, but it isn&#x27;t natural. It ends relationships. At least I think so.<p>On top of all this, because of the dopamine we release in this speed, we&#x27;ve started working more. And not just me. I see it, I read it, everyone is worn out and bent out of shape. The industry wants this, what can we do. Everyone is shipping apps. Everyone is building something. In this environment, I can&#x27;t close the computer, take a novel and a coffee, and just sit down. Even while watching a movie, I have app ideas in my head. Even while reading a book, I think maybe I should build a competitor to Goodreads. While eating, a diet app idea; while working out, a fitness app idea.<p>Ugh!<p>I&#x27;m very tired. Maybe this chaos and speed make me look productive from the outside. I have projects, ideas, products, but I&#x27;m tired. And the absurd part is that this isn&#x27;t a well-earned kind of tiredness. You know, the kind where you feel satisfied and the fatigue feels sweet? It&#x27;s not like that. It&#x27;s plain exhaustion. Really strange. All I can say is that I&#x27;m tired. I pointed to AI as the cause, but I don&#x27;t think it is. The cause is people. Our hunger, and the way we accept everything right away and rush at it as a herd. No creature other than humans is in a hurry. They have no concern other than living. We have plenty of concerns. While AI tries to soothe our troubles, it keeps producing new ones. In short, I&#x27;m very tired.<p>How are you?",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "score": 1855,
+      "comments": 742,
+      "owner": "eayurt",
+      "published": "2026-12-28T07:38:47Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51083345"
+    },
+    {
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "description": "",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 1774,
+      "score": 1775,
       "comments": 530,
       "owner": "hoodied",
       "published": "2026-12-22T06:05:14Z",
@@ -61,7 +81,7 @@
       "description": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier.<p>I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.<p>There&#x27;s no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release.",
       "url": "https://news.ycombinator.com/item?id=51019938",
       "score": 1650,
-      "comments": 747,
+      "comments": 748,
       "owner": "cik",
       "published": "2026-12-23T08:07:08Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=51019938"
@@ -70,17 +90,27 @@
       "title": "Tell HN: Merry Christmas",
       "description": "<p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth                  \n  w06: 011101  E5  quarter                 \n  w07: 011100  E5  eighth                  \n  w08: 100100  G5  eighth                  \n  w09: 010100  C5  eighth                  \n  w10: 011000  D5  eighth                  \n  w11: 011110  E5  half                    \n  w12: 100000  F5  eighth                  \n  w13: 100000  F5  eighth                  \n  w14: 100000  F5  eighth                  \n  w15: 100001  F5  quarter                 \n  w16: 100000  F5  eighth                  \n  w17: 011100  E5  eighth                  \n  w18: 011101  E5  quarter                 \n  w19: 011100  E5  eighth                  \n  w20: 011000  D5  eighth                  \n  w21: 011001  D5  quarter                 \n  w22: 011100  E5  eighth                  \n  w23: 011001  D5  quarter                 \n  w24: 100110  G5  half                    \n\n  w25: 001000  G4  eighth                  Santa Claus Is Coming to Town\n  w26: 001000  G4  eighth                  \n  w27: 011100  E5  eighth                  \n  w28: 100000  F5  eighth                  \n  w29: 100101  G5  quarter                 \n  w30: 001100  A4  eighth                  \n  w31: 001100  A4  eighth                  \n  w32: 100000  F5  eighth                  \n  w33: 100100  G5  eighth                  \n  w34: 101001  A5  quarter                 \n  w35: 010000  B4  eighth                  \n  w36: 010000  B4  eighth                  \n  w37: 100100  G5  eighth                  \n  w38: 101000  A5  eighth                  \n  w39: 101101  B5  quarter                 \n  w40: 110010  C6  half                    \n\n  w41: 010101  C5  quarter                 We Wish You a Merry Christmas\n  w42: 100000  F5  eighth                  \n  w43: 100000  F5  eighth                  \n  w44: 100100  G5  eighth                  \n  w45: 100000  F5  eighth                  \n  w46: 011100  E5  eighth                  \n  w47: 011001  D5  quarter                 \n  w48: 011001  D5  quarter                 \n  w49: 010101  C5  quarter                 \n  w50: 100000  F5  eighth                  \n  w51: 100000  F5  eighth                  \n  w52: 100100  G5  eighth                  \n  w53: 100000  F5  eighth                  \n  w54: 011100  E5  eighth                  \n  w55: 011101  E5  quarter                 \n  w56: 011101  E5  quarter                 \n  w57: 100100  G5  eighth                  \n  w58: 100100  G5  eighth                  \n  w59: 101000  A5  eighth                  \n  w60: 100100  G5  eighth                  \n  w61: 100000  F5  eighth                  \n  w62: 011110  E5  half                    \n  w63: 000100  START&#x2F;loop code             (loop back)\n\n  Scale ROM (reconstructed; N = LFSR shifts, f = 32768&#x2F;N):\n    code  note     start    N    f_out  cents off\n  000010    G4 1001010   84   390.1      -8.4\n  000011    A4 0000101   74   442.8     +11.0\n  000100    B4 0100011   66   496.5      +9.1\n  000101    C5 0100100   63   520.1     -10.4\n  000110    D5 0110110   56   585.1      -6.5\n  000111    E5 1011010   50   655.4     -10.3\n  001000    F5 1111011   47   697.2      -3.1\n  001001    G5 0011011   42   780.2      -8.4\n  001010    A5 1011000   37   885.6     +11.0\n  001011    B5 0100101   33   993.0      +9.1\n  001100    C6 1101001   31  1057.0     +17.3</code></pre>",
       "url": "https://news.ycombinator.com/item?id=51039205",
-      "score": 1646,
+      "score": 1647,
       "comments": 480,
       "owner": "Bluestein",
       "published": "2026-12-24T15:58:26Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=51039205"
     },
     {
+      "title": "Pulling up the ladder, locking down the future",
+      "description": "",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "score": 1601,
+      "comments": 665,
+      "owner": "joshstrange",
+      "published": "2026-12-27T15:02:38Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51074546"
+    },
+    {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "description": "",
       "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1595,
+      "score": 1596,
       "comments": 337,
       "owner": "notfried",
       "published": "2026-12-22T15:58:09Z",
@@ -90,8 +120,8 @@
       "title": "Opus had silently removed full protein sequences from our mutation SFT data",
       "description": "",
       "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "score": 1559,
-      "comments": 493,
+      "score": 1563,
+      "comments": 496,
       "owner": "pr337h4m",
       "published": "2026-12-25T05:34:38Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=51046440"
@@ -100,21 +130,11 @@
       "title": "Shellvetica",
       "description": "",
       "url": "https://eieio.games/shellvetica/",
-      "score": 1490,
+      "score": 1492,
       "comments": 168,
       "owner": "samwho",
       "published": "2026-12-23T17:13:48Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=51025885"
-    },
-    {
-      "title": "Pulling up the ladder, locking down the future",
-      "description": "",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1449,
-      "comments": 619,
-      "owner": "joshstrange",
-      "published": "2026-12-27T15:02:38Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51074546"
     },
     {
       "title": "Ask HN: Where did you move to from Claude Code",
@@ -130,47 +150,17 @@
       "title": "Freenet 1.0",
       "description": "",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 1413,
-      "comments": 584,
+      "score": 1416,
+      "comments": 585,
       "owner": "theanonymousone",
       "published": "2026-12-25T18:01:56Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=51052051"
     },
     {
-      "title": "Getting Started with Open Models",
-      "description": "Author here. This is a tidied-up GiST of a comment thread on another article: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354</a><p>I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. I&#x27;m just trying to get the word out for folks who have heard of open models but haven&#x27;t taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up.<p>Suggestions for improvements or clarifications welcome and encouraged.",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "score": 1406,
-      "comments": 204,
-      "owner": "abalashov",
-      "published": "2026-12-21T14:59:51Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50991550"
-    },
-    {
-      "title": "Not a great way for paying back what you learned from others",
-      "description": "",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "score": 1377,
-      "comments": 588,
-      "owner": "matthieu_bl",
-      "published": "2026-12-21T09:32:34Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50988103"
-    },
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "description": "",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 1348,
-      "comments": 383,
-      "owner": "stefan_",
-      "published": "2026-12-28T02:32:15Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51080837"
-    },
-    {
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "description": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
       "url": "https://news.ycombinator.com/item?id=51004044",
-      "score": 1333,
+      "score": 1334,
       "comments": 586,
       "owner": "pif",
       "published": "2026-12-22T09:36:14Z",
@@ -200,11 +190,21 @@
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "description": "",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "score": 1285,
+      "score": 1286,
       "comments": 758,
       "owner": "theanonymousone",
       "published": "2026-12-24T11:33:09Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=51036170"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "description": "",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "score": 1244,
+      "comments": 665,
+      "owner": "0xbadcafebee",
+      "published": "2026-12-22T02:18:16Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51000839"
     }
   ]
 }
