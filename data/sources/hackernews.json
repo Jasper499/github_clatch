@@ -1,6 +1,6 @@
 {
   "sourceKey": "hackernews",
-  "savedAt": "2026-12-28T07:42:51Z",
+  "savedAt": "2026-12-28T09:31:10Z",
   "label": "Hacker News 热门",
   "description": "近 7 天 HN 高互动讨论（2026-12-28，共 20 条）",
   "updateFrequency": "twice-daily",
@@ -30,8 +30,8 @@
       "title": "Tell HN: Everyone is building something and no one is using anything",
       "description": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.<p>Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things.<p>All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.",
       "url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 1853,
-      "comments": 1331,
+      "score": 1858,
+      "comments": 1333,
       "owner": "thelamer",
       "published": "2026-12-26T15:10:46Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=51061881"
@@ -107,6 +107,16 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=51025885"
     },
     {
+      "title": "Pulling up the ladder, locking down the future",
+      "description": "",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "score": 1449,
+      "comments": 619,
+      "owner": "joshstrange",
+      "published": "2026-12-27T15:02:38Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51074546"
+    },
+    {
       "title": "Ask HN: Where did you move to from Claude Code",
       "description": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks!",
       "url": "https://news.ycombinator.com/item?id=51002896",
@@ -130,7 +140,7 @@
       "title": "Getting Started with Open Models",
       "description": "Author here. This is a tidied-up GiST of a comment thread on another article: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354</a><p>I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. I&#x27;m just trying to get the word out for folks who have heard of open models but haven&#x27;t taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up.<p>Suggestions for improvements or clarifications welcome and encouraged.",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "score": 1405,
+      "score": 1406,
       "comments": 204,
       "owner": "abalashov",
       "published": "2026-12-21T14:59:51Z",
@@ -147,14 +157,14 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50988103"
     },
     {
-      "title": "Pulling up the ladder, locking down the future",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "description": "",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1375,
-      "comments": 595,
-      "owner": "joshstrange",
-      "published": "2026-12-27T15:02:38Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51074546"
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 1348,
+      "comments": 383,
+      "owner": "stefan_",
+      "published": "2026-12-28T02:32:15Z",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51080837"
     },
     {
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
@@ -195,16 +205,6 @@
       "owner": "theanonymousone",
       "published": "2026-12-24T11:33:09Z",
       "discussionUrl": "https://news.ycombinator.com/item?id=51036170"
-    },
-    {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "description": "",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "score": 1244,
-      "comments": 665,
-      "owner": "0xbadcafebee",
-      "published": "2026-12-22T02:18:16Z",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51000839"
     }
   ]
 }
