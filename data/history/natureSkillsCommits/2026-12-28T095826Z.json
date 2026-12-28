@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-28T095826Z",
+  "day": "2026-12-28",
+  "sourceKey": "natureSkillsCommits",
+  "savedAt": "2026-12-28T09:58:26Z",
+  "label": "最近提交",
+  "description": "最近 15 条提交动态",
+  "updateFrequency": "daily",
+  "repo": "Yuan1z0825/nature-skills",
+  "latestSha": "58efb6b443c25ce1e2a1dcbae200986f90310acc",
+  "items": [
+    {
+      "title": "Merge pull request #326 from Yuan1z0825/feat/nature-downloader-campus…",
+      "description": "Merge pull request #326 from Yuan1z0825/feat/nature-downloader-campus-ip-guard\n\nfeat(nature-downloader): add campus-IP anti-ban guard and restrict institutional batching",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/58efb6b443c25ce1e2a1dcbae200986f90310acc",
+      "sha": "58efb6b",
+      "fullSha": "58efb6b443c25ce1e2a1dcbae200986f90310acc",
+      "owner": "Flyme886",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
+    {
+      "title": "feat(nature-downloader): add campus-IP anti-ban guard and restrict in…",
+      "description": "feat(nature-downloader): add campus-IP anti-ban guard and restrict institutional batching",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f416cecf623fd9007a79ec3219c32bdc3a029914",
+      "sha": "f416cec",
+      "fullSha": "f416cecf623fd9007a79ec3219c32bdc3a029914",
+      "owner": "Flyme886",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #317 from zhengqiuyang/fix/audit-svg-import-math",
+      "description": "Merge pull request #317 from zhengqiuyang/fix/audit-svg-import-math\n\nfix(nature-figure): import math for SVG rotate transforms",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ac2fb6a7c7c537ce9e06688393b1fe8b2e3b00ca",
+      "sha": "ac2fb6a",
+      "fullSha": "ac2fb6a7c7c537ce9e06688393b1fe8b2e3b00ca",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #318 from zhengqiuyang/fix/collision-audit-hairlin…",
+      "description": "Merge pull request #318 from zhengqiuyang/fix/collision-audit-hairline-strokes\n\nfix(nature-figure): detect text collisions with zero-width hairline strokes",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/2c74463c1c5d7fae1a9619152f49958e03fca70a",
+      "sha": "2c74463",
+      "fullSha": "2c74463c1c5d7fae1a9619152f49958e03fca70a",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #319 from ls-open/docs/paper2word-sync-current-engine",
+      "description": "Merge pull request #319 from ls-open/docs/paper2word-sync-current-engine\n\ndocs(nature-paper2word): remove private helper and align with current contract",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/a9a7921ed026e601d7453761885b68de2aab1a91",
+      "sha": "a9a7921",
+      "fullSha": "a9a7921ed026e601d7453761885b68de2aab1a91",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/6ea4342e58661a1947bf598a93a4076214a8d8e8",
+      "sha": "6ea4342",
+      "fullSha": "6ea4342e58661a1947bf598a93a4076214a8d8e8",
+      "owner": "github-actions",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
+    {
+      "title": "docs(nature-paper2word): remove private helper and align with current…",
+      "description": "docs(nature-paper2word): remove private helper and align with current contract",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/89f6331d960dfe3fc19bd2e49feb95b1682b0b97",
+      "sha": "89f6331",
+      "fullSha": "89f6331d960dfe3fc19bd2e49feb95b1682b0b97",
+      "owner": "ls-wq",
+      "published": "2026-12-26",
+      "label": "commit"
+    },
+    {
+      "title": "fix(nature-figure): detect text collisions with zero-width hairline s…",
+      "description": "fix(nature-figure): detect text collisions with zero-width hairline strokes",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/1eeb5ffc61b2ece25aab7198a2df2045c4c41d25",
+      "sha": "1eeb5ff",
+      "fullSha": "1eeb5ffc61b2ece25aab7198a2df2045c4c41d25",
+      "owner": "zhengqiuyang",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "fix(nature-figure): import math for SVG rotate transforms",
+      "description": "fix(nature-figure): import math for SVG rotate transforms",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/68e8f196ab6022aa6c7991abf2accc991c151317",
+      "sha": "68e8f19",
+      "fullSha": "68e8f196ab6022aa6c7991abf2accc991c151317",
+      "owner": "zhengqiuyang",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #315 from FBBer/fix/nature-figure-title-spacing",
+      "description": "Merge pull request #315 from FBBer/fix/nature-figure-title-spacing\n\nfix(nature-figure): tighten journal title spacing and audit rendered gaps",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f8896bc3cd762aedb1cd5297174574ea9e36da18",
+      "sha": "f8896bc",
+      "fullSha": "f8896bc3cd762aedb1cd5297174574ea9e36da18",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "Merge upstream main into fix/nature-figure-title-spacing after #316",
+      "description": "Merge upstream main into fix/nature-figure-title-spacing after #316",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/9f169fa086c04aa89d4270ce42eca5d0cebbd398",
+      "sha": "9f169fa",
+      "fullSha": "9f169fa086c04aa89d4270ce42eca5d0cebbd398",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #316 from FBBer/fix/image2ppt-utf8-baseline",
+      "description": "Merge pull request #316 from FBBer/fix/image2ppt-utf8-baseline\n\ntest(nature-image2ppt): update migration baseline for UTF-8 console output",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/fee6faae3df3e978455928ddc465929fcfb5368d",
+      "sha": "fee6faa",
+      "fullSha": "fee6faae3df3e978455928ddc465929fcfb5368d",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "test(nature-image2ppt): align migration baseline with UTF-8 console o…",
+      "description": "test(nature-image2ppt): align migration baseline with UTF-8 console output\n\nPin the two scripts updated in 2bd443a and exercise Chinese file names in both error paths under cp1252. Verified that the same CellSpliceNet PNG and object manifest produce identical package parts and rendered slides on both sides of the encoding change.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e60a9bbe65cd67482d8ec843712be2a23c7fae81",
+      "sha": "e60a9bb",
+      "fullSha": "e60a9bbe65cd67482d8ec843712be2a23c7fae81",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "fix(nature-figure): target 8 pt below automatic journal suptitles",
+      "description": "fix(nature-figure): target 8 pt below automatic journal suptitles\n\nApply vertical padding before measuring the final constrained layout. Keep manual title positions, custom spacing and untitled figures unchanged.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/b7d4a75ba137f2e25404e60bdcbae747be6cae96",
+      "sha": "b7d4a75",
+      "fullSha": "b7d4a75ba137f2e25404e60bdcbae747be6cae96",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    },
+    {
+      "title": "fix(nature-figure): tighten journal title spacing and audit rendered …",
+      "description": "fix(nature-figure): tighten journal title spacing and audit rendered gaps\n\nMeasure panel titles and shared headings in points after layout. Keep legends and colorbars in the clearance calculation, cover single panels and tall grids, and preserve the requested page size across template exports.\n\nRefs #312",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f1378db2965fc261e229cd1e50b164d18c7fd46f",
+      "sha": "f1378db",
+      "fullSha": "f1378db2965fc261e229cd1e50b164d18c7fd46f",
+      "owner": "FBBer",
+      "published": "2026-12-25",
+      "label": "commit"
+    }
+  ]
+}
