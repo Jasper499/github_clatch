@@ -1,44 +1,44 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-27T18:57:53Z",
+  "changed": true,
+  "fetchedAt": "2026-12-28T09:32:00Z",
   "previousSha": "f8896bc3cd762aedb1cd5297174574ea9e36da18",
-  "latestSha": "f8896bc3cd762aedb1cd5297174574ea9e36da18",
+  "latestSha": "58efb6b443c25ce1e2a1dcbae200986f90310acc",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "Merge pull request #315 from FBBer/fix/nature-figure-title-spacing",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/f8896bc3cd762aedb1cd5297174574ea9e36da18",
-    "sha": "f8896bc",
-    "published": "2026-12-25"
+    "title": "Merge pull request #326 from Yuan1z0825/feat/nature-downloader-campus…",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/58efb6b443c25ce1e2a1dcbae200986f90310acc",
+    "sha": "58efb6b",
+    "published": "2026-12-28"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
     {
-      "title": "Merge pull request #315 from FBBer/fix/nature-figure-title-spacing",
-      "sha": "f8896bc",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f8896bc3cd762aedb1cd5297174574ea9e36da18"
+      "title": "Merge pull request #326 from Yuan1z0825/feat/nature-downloader-campus…",
+      "sha": "58efb6b",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/58efb6b443c25ce1e2a1dcbae200986f90310acc"
     },
     {
-      "title": "Merge upstream main into fix/nature-figure-title-spacing after #316",
-      "sha": "9f169fa",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/9f169fa086c04aa89d4270ce42eca5d0cebbd398"
+      "title": "feat(nature-downloader): add campus-IP anti-ban guard and restrict in…",
+      "sha": "f416cec",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f416cecf623fd9007a79ec3219c32bdc3a029914"
     },
     {
-      "title": "Merge pull request #316 from FBBer/fix/image2ppt-utf8-baseline",
-      "sha": "fee6faa",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/fee6faae3df3e978455928ddc465929fcfb5368d"
+      "title": "Merge pull request #317 from zhengqiuyang/fix/audit-svg-import-math",
+      "sha": "ac2fb6a",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ac2fb6a7c7c537ce9e06688393b1fe8b2e3b00ca"
     },
     {
-      "title": "test(nature-image2ppt): align migration baseline with UTF-8 console o…",
-      "sha": "e60a9bb",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e60a9bbe65cd67482d8ec843712be2a23c7fae81"
+      "title": "Merge pull request #318 from zhengqiuyang/fix/collision-audit-hairlin…",
+      "sha": "2c74463",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/2c74463c1c5d7fae1a9619152f49958e03fca70a"
     },
     {
-      "title": "fix(nature-figure): target 8 pt below automatic journal suptitles",
-      "sha": "b7d4a75",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/b7d4a75ba137f2e25404e60bdcbae747be6cae96"
+      "title": "Merge pull request #319 from ls-open/docs/paper2word-sync-current-engine",
+      "sha": "a9a7921",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/a9a7921ed026e601d7453761885b68de2aab1a91"
     }
   ]
 }
