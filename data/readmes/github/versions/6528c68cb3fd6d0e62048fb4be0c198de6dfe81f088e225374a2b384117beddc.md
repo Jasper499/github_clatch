@@ -1,0 +1,133 @@
+# Terminus
+
+Terminus uses the Apple Neural Engine (ANE) to establish kernel access on iOS
+27.0 through 27.2.1. It derives addresses from the exact kernelcache and
+selects a carrier from the live ANE architecture. Compatible targets create
+one persistent socket, so later reads and writes load no ANE models. Terminus
+has no runtime device-profile table or dependency on another kernel-access
+project. iOS 26.x and iOS 18.x are not susceptible to this bug.
+
+The repository also includes a demo that uses Terminus to demonstrate
+RemoteCall access to and interaction with SpringBoard.
+
+## Device support
+
+Terminus checks support from the exact kernelcache and the live ANE hardware
+description at runtime. The following device/build pairs have completed
+separate hardware validation:
+
+| Device | iOS version | Build |
+| --- | --- | --- |
+| iPad mini (A17 Pro, `iPad16,1`) | 27.2.1 | `24B156` |
+| iPhone 11 (`iPhone12,1`) | 27.2.1 | `24B156` |
+| iPhone 11 Pro (`iPhone12,3`) | 27.2.1 | `24B156` |
+| iPhone 11 Pro Max (`iPhone12,5`) | 27.2.1 | `24B156` |
+| iPhone SE (2nd generation, `iPhone12,8`) | 27.0.1 | `24A446` |
+| iPhone SE (2nd generation, `iPhone12,8`) | 27.2.1 | `24B156` |
+| iPhone 18 Pro (`iPhone19,2`) | 27.0.1 | `24A446` |
+| iPhone Duo (`iPhone19,4`) | 27.1 | `24A94425` |
+
+The app does not load [device_profiles](device_profiles/). It derives moving
+kernel globals from instructions, Mach-O ownership and chained pointers. It
+derives HWX patch locations from model symbols, relocations and graph shape.
+The live ANE subtype and the derived driver geometry select one sealed model
+set. Unknown or ambiguous layouts fail before the first model load.
+
+## ANE parser bug
+
+ANE models describe their inputs and outputs as numbered planes. As of iOS
+27.2.1, the HWX parser trusted the plane ID supplied by each `PlanarMap`
+through property `0x581`, even though only values 0 through 3 were valid. It
+then used that number as an index into temporary stack and heap tables. A much
+larger ID could therefore make the parser read or overwrite 32-bit values
+outside those tables.
+
+Terminus arranges otherwise valid HWX graphs so those misplaced writes become
+useful zero and unsigned-max kernel stores. It combines them with a normal
+kernel copyout path to provide the read/write primitive below.
+
+Apple fixed the issue in iOS 27.3 beta 1 (`24C5037i`) by rejecting plane IDs
+above 3 before they reach the vulnerable code.
+
+## Primitive
+
+ANE redirects a `host_statistics64` cache for temporary reads and composes
+kernel writes. It restores the cache before it returns. The public API in
+[krw.h](sources/krw/krw.h) exposes initialization, deinitialization, one buffer
+read and one buffer write. Buffer operations accept unaligned ranges across
+kernel pages. The caller supplies a mapped kernel address.
+
+Compatible 39-bit targets use ANE during `krw_init` to inspect the process,
+page tables and socket, then create a persistent socket carrier. Terminus
+closes the temporary read session and waits for ANE to stop. Each later socket
+operation copies at most eight bytes within one 16 KiB kernel page. Writes use
+readback and attempt restoration on failure. `krw_deinit` restores the socket
+queue and releases the sockets, mapping and locked page.
+
+An iPhone 11 Pro Max on `24B156` passed cold and same-boot cached launches,
+socket read/write activation and background cleanup without a device profile.
+
+### How the stable carrier works
+
+During `krw_init`, ANE finds the app's socket and the kernel address that
+maps the same physical memory as one locked 16 KiB app page. The app puts a
+synthetic `mbuf` header, the metadata for a socket message, on that page.
+One ANE write points the kernel-owned receive queue's tail at this header.
+Terminus then stops ANE.
+
+For each chunk, the app sets the header's data address to a mapped kernel
+address supplied by the caller. `recv(MSG_PEEK)` copies up to eight bytes
+from that address; `send` copies up to eight bytes to it. Writes are read
+back, with a restore attempt on failure. `krw_deinit` restores the queue,
+closes the sockets, and unlocks and unmaps the page.
+
+## Demo
+
+`Demo` contains a SpringBoard remote-call demonstration built on
+Terminus. It installs an animated overlay that remains active after Demo exits.
+Reboot before retrying if `Documents/bulk_session.open` survives a run.
+
+## KASLR slide recovery
+
+Terminus recovers the slide from freed kernel-stack pages. A truncated
+LZFSE `bvxn` stream makes a sandboxed compressed-file read return pages that
+the decompressor did not initialize. The resolver grooms freed kernel stacks,
+recognizes frame chains, and votes their saved return addresses against the
+exact kernelcache. It publishes a slide only when the leading vote has at
+least 12 distinct return addresses and twice the runner-up's support.
+
+On a cold run, `libgrabkernel2` downloads and caches the exact kernelcache. A
+bundled `kernelcache.<machine>-<build>` or `kernelcache` also works. Terminus
+checks the kernel UUID or `kern.version`, then derives the target descriptor.
+It binds the recovered slide and layout to the current boot.
+
+The LZFSE disclosure is fixed in iOS 27.3. Terminus's supported 27.0 through
+27.2.1 builds remain in range; a fixed build fails closed after the trigger
+stops returning pages.
+
+
+## Credits
+
+- [0xjohnny](https://x.com/0xjohnny) for developing the ANE kernel exploit.
+- [@ecc521](https://x.com/ecc521) for the freed-page KASLR slide resolver.
+- [forcequit](https://x.com/forcequitOS) for the RemoteCall work.
+- [htrowii](https://x.com/htrowii) for ANE research that helped exploit the
+  bug.
+- [weezerOSINT](https://x.com/weezerOSINT) for facilitating the team effort
+  and creating [Zword](https://github.com/sai2fast/zword), used for high-speed
+  reverse engineering.
+
+### Additional credits
+
+- [libgrabkernel2](https://github.com/alfiecg24/libgrabkernel2) by
+  [Alfie CG](https://github.com/alfiecg24) for exact-build kernelcache
+  downloading.
+- [XPF](https://github.com/opa334/XPF) by opa334.
+- [darksword-kexploit-fun](https://github.com/wh1te4ever/darksword-kexploit-fun)
+  by wh1te4ever.
+- [Dopamine](https://github.com/opa334/Dopamine) by opa334.
+- [libkrw](https://github.com/Siguza/libkrw) by Siguza.
+
+## License
+
+Terminus is licensed under the GNU General Public License 3.0, with exceptions to [Dopamine](https://github.com/opa334/Dopamine) and any **open-source, MIT licensed** forks derived from Dopamine.
