@@ -1,12 +1,23 @@
 {
   "sourceKey": "scientificSkillsCommits",
-  "savedAt": "2026-12-27T19:08:18Z",
+  "savedAt": "2026-12-28T09:59:20Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "K-Dense-AI/scientific-agent-skills",
-  "latestSha": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+  "latestSha": "cf1d86a151032053f89089b79f24642240b754cb",
   "items": [
+    {
+      "title": "chore: update security scan report [skip ci]",
+      "description": "chore: update security scan report [skip ci]",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/cf1d86a151032053f89089b79f24642240b754cb",
+      "sha": "cf1d86a",
+      "fullSha": "cf1d86a151032053f89089b79f24642240b754cb",
+      "owner": "github-actions",
+      "published": "2026-12-28",
+      "label": "commit",
+      "repo": "K-Dense-AI/scientific-agent-skills"
+    },
     {
       "title": "chore: update security scan report [skip ci]",
       "description": "chore: update security scan report [skip ci]",
@@ -156,17 +167,6 @@
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/526ebce143bc326f44471554e33d66a19c840360",
       "sha": "526ebce",
       "fullSha": "526ebce143bc326f44471554e33d66a19c840360",
-      "owner": "timothykassis",
-      "published": "2026-10-01",
-      "label": "commit",
-      "repo": "K-Dense-AI/scientific-agent-skills"
-    },
-    {
-      "title": "Remove vendored Anthropic document skills (docx, pdf, pptx, xlsx)",
-      "description": "Remove vendored Anthropic document skills (docx, pdf, pptx, xlsx)\n\nThese four skills were vendored from anthropics/skills under Anthropic&#39;s\nproprietary license. Remove them with their tests, illustrated guides,\ndiagrams, and skill-requirements entries.\n\n- Drop the office/ test contract that only those skills used; move the\n  schematic-generator drift check it also held into schematic.py.\n- scientific-slides no longer calls skills/pptx/ scripts: PowerPoint decks\n  are built with PptxGenJS or python-pptx and reviewed through LibreOffice\n  plus the bundled pdf_to_images.py and validate_presentation.py.\n- liteparse and markitdown point PDF manipulation at pypdf.\n- Update skill counts to 177 across README and docs, remove the skills from\n  the catalog, guide index, and workflow examples, and prune them from the\n  security report.\n\nCo-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/commit/f7a50ed2956fb45e32bd44cc5c713d4f0ac99f93",
-      "sha": "f7a50ed",
-      "fullSha": "f7a50ed2956fb45e32bd44cc5c713d4f0ac99f93",
       "owner": "timothykassis",
       "published": "2026-10-01",
       "label": "commit",

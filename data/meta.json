@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:58:26Z",
+  "updatedAt": "2026-12-28T09:59:20Z",
   "periodDays": 7,
   "weekLabel": "2026-12-21 ~ 2026-12-28",
   "githubUpdatedAt": "2026-12-28T07:42:08Z",
@@ -7,9 +7,9 @@
   "weiboUpdatedAt": "2026-12-28T06:03:02Z",
   "journalsUpdatedAt": "2026-12-15T21:02:33Z",
   "natureSkillsUpdatedAt": "2026-12-28T09:58:26Z",
-  "scientificSkillsUpdatedAt": "2026-12-27T19:08:17Z",
+  "scientificSkillsUpdatedAt": "2026-12-28T09:59:20Z",
   "natureSkillsLatestSha": "58efb6b443c25ce1e2a1dcbae200986f90310acc",
-  "scientificSkillsLatestSha": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+  "scientificSkillsLatestSha": "cf1d86a151032053f89089b79f24642240b754cb",
   "catalog": [
     {
       "id": "github",
@@ -171,10 +171,10 @@
     },
     "scientificSkills": {
       "label": "Skills 清单",
-      "description": "跟踪 K-Dense-AI/scientific-agent-skills：共 177 个技能（最近同步 2026-12-21）",
+      "description": "跟踪 K-Dense-AI/scientific-agent-skills：共 177 个技能（最近同步 2026-12-28）",
       "updateFrequency": "daily",
       "repo": "K-Dense-AI/scientific-agent-skills",
-      "latestSha": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "latestSha": "cf1d86a151032053f89089b79f24642240b754cb",
       "itemCount": 178
     },
     "scientificSkillsCommits": {
@@ -182,7 +182,7 @@
       "description": "最近 15 条提交动态",
       "updateFrequency": "daily",
       "repo": "K-Dense-AI/scientific-agent-skills",
-      "latestSha": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "latestSha": "cf1d86a151032053f89089b79f24642240b754cb",
       "itemCount": 15
     },
     "weiboRealtime": {
@@ -207,7 +207,7 @@
       "itemCount": 20
     }
   },
-  "generatedAt": "2026-12-28T09:58:26Z",
+  "generatedAt": "2026-12-28T09:59:20Z",
   "journalsPeriod": "2026-10-31 ~ 2026-12-15",
   "chinaDailyUpdatedAt": "2026-12-27T09:51:32Z"
 }
