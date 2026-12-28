@@ -1,60 +1,60 @@
 {
   "sourceKey": "weiboLocal",
-  "savedAt": "2026-12-28T16:46:00Z",
+  "savedAt": "2026-12-28T23:52:44Z",
   "label": "同城",
   "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-28，共 5 条，约每 6 小时更新）",
   "updateFrequency": "every-6h",
   "fetchedDate": "2026-12-28",
   "items": [
     {
-      "title": "我国经济交出亮眼成绩单",
+      "title": "山姆499元羊毛大衣被抢断货",
+      "description": "热 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%23&t=31&band_rank=1&Refer=top",
+      "score": 1053978,
+      "owner": "微博同城",
+      "label": "热",
+      "category": "民生新闻",
+      "onboardTime": 1798474879
+    },
+    {
+      "title": "我国黑土地体检指标不断转优",
       "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%BA%A4%E5%87%BA%E4%BA%AE%E7%9C%BC%E6%88%90%E7%BB%A9%E5%8D%95%23&t=31&band_rank=1&Refer=top",
-      "score": 462464,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E9%BB%91%E5%9C%9F%E5%9C%B0%E4%BD%93%E6%A3%80%E6%8C%87%E6%A0%87%E4%B8%8D%E6%96%AD%E8%BD%AC%E4%BC%98%23&t=31&band_rank=1&Refer=top",
+      "score": 608925,
       "owner": "微博同城",
       "label": "",
       "category": "民生新闻",
-      "onboardTime": 1798457961
+      "onboardTime": 1798458261
     },
     {
-      "title": "黄斌疑似投资失败被追讨欠款",
-      "description": "民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E6%96%8C%E7%96%91%E4%BC%BC%E6%8A%95%E8%B5%84%E5%A4%B1%E8%B4%A5%E8%A2%AB%E8%BF%BD%E8%AE%A8%E6%AC%A0%E6%AC%BE%23&t=31&band_rank=1&Refer=top",
-      "score": 191941,
-      "owner": "微博同城",
-      "label": "",
-      "category": "民生新闻",
-      "onboardTime": 1798470260
-    },
-    {
-      "title": "多地宣布结婚发钱了",
+      "title": "丹凤中学 老师该怎么管学生",
       "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1%E4%BA%86%23&t=31&band_rank=1&Refer=top",
-      "score": 191048,
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%B9%E5%87%A4%E4%B8%AD%E5%AD%A6%20%E8%80%81%E5%B8%88%E8%AF%A5%E6%80%8E%E4%B9%88%E7%AE%A1%E5%AD%A6%E7%94%9F&t=31&band_rank=1&Refer=top",
+      "score": 139571,
       "owner": "微博同城",
       "label": "新",
       "category": "民生新闻",
-      "onboardTime": 1798473080
+      "onboardTime": 1798499898
     },
     {
       "title": "围堵女教师涉事学生停课家长道歉",
-      "description": "新 · 民生新闻",
+      "description": "民生新闻",
       "url": "https://s.weibo.com/weibo?q=%23%E5%9B%B4%E5%A0%B5%E5%A5%B3%E6%95%99%E5%B8%88%E6%B6%89%E4%BA%8B%E5%AD%A6%E7%94%9F%E5%81%9C%E8%AF%BE%E5%AE%B6%E9%95%BF%E9%81%93%E6%AD%89%23&t=31&band_rank=1&Refer=top",
-      "score": 189310,
+      "score": 129501,
       "owner": "微博同城",
-      "label": "新",
+      "label": "",
       "category": "民生新闻",
       "onboardTime": 1798472120
     },
     {
-      "title": "山姆499元羊毛大衣被抢断货",
-      "description": "新 · 民生新闻",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%23&t=31&band_rank=1&Refer=top",
-      "score": 109999,
+      "title": "多地宣布结婚发钱了",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E5%8F%91%E9%92%B1%E4%BA%86%23&t=31&band_rank=1&Refer=top",
+      "score": 127010,
       "owner": "微博同城",
-      "label": "新",
+      "label": "",
       "category": "民生新闻",
-      "onboardTime": 1798474879
+      "onboardTime": 1798473080
     }
   ]
 }
