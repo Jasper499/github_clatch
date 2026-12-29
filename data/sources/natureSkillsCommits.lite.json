@@ -1,12 +1,32 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-28T23:51:58Z",
+  "savedAt": "2026-12-29T09:16:40Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "58efb6b443c25ce1e2a1dcbae200986f90310acc",
+  "latestSha": "6e09c67fd12bb7e9daa1b30acaa1ce8c4f57c3fc",
   "items": [
+    {
+      "title": "Merge pull request #327 from FBBer/fix/star-history-graphql-tests",
+      "description": "Merge pull request #327 from FBBer/fix/star-history-graphql-tests\n\ntest(star-history): 修复两项过期测试并将两套用例纳入 CI",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/6e09c67fd12bb7e9daa1b30acaa1ce8c4f57c3fc",
+      "sha": "6e09c67",
+      "fullSha": "6e09c67fd12bb7e9daa1b30acaa1ce8c4f57c3fc",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-29",
+      "label": "commit"
+    },
+    {
+      "title": "test(star-history): cover empty GraphQL pages and preserve charts on …",
+      "description": "test(star-history): cover empty GraphQL pages and preserve charts on missing timestamps\n\nExercise the real argument parser with caching disabled and mock the GraphQL boundary. Namespace script tests for joint pytest collection and run both suites in repository validation.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e0375603859afedc5af2a2bbd30231321a72979a",
+      "sha": "e037560",
+      "fullSha": "e0375603859afedc5af2a2bbd30231321a72979a",
+      "owner": "FBBer",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
     {
       "title": "Merge pull request #326 from Yuan1z0825/feat/nature-downloader-campus…",
       "description": "Merge pull request #326 from Yuan1z0825/feat/nature-downloader-campus-ip-guard\n\nfeat(nature-downloader): add campus-IP anti-ban guard and restrict institutional batching",
@@ -133,26 +153,6 @@
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/e60a9bbe65cd67482d8ec843712be2a23c7fae81",
       "sha": "e60a9bb",
       "fullSha": "e60a9bbe65cd67482d8ec843712be2a23c7fae81",
-      "owner": "FBBer",
-      "published": "2026-12-25",
-      "label": "commit"
-    },
-    {
-      "title": "fix(nature-figure): target 8 pt below automatic journal suptitles",
-      "description": "fix(nature-figure): target 8 pt below automatic journal suptitles\n\nApply vertical padding before measuring the final constrained layout. Keep manual title positions, custom spacing and untitled figures unchanged.",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/b7d4a75ba137f2e25404e60bdcbae747be6cae96",
-      "sha": "b7d4a75",
-      "fullSha": "b7d4a75ba137f2e25404e60bdcbae747be6cae96",
-      "owner": "FBBer",
-      "published": "2026-12-25",
-      "label": "commit"
-    },
-    {
-      "title": "fix(nature-figure): tighten journal title spacing and audit rendered …",
-      "description": "fix(nature-figure): tighten journal title spacing and audit rendered gaps\n\nMeasure panel titles and shared headings in points after layout. Keep legends and colorbars in the clearance calculation, cover single panels and tall grids, and preserve the requested page size across template exports.\n\nRefs #312",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f1378db2965fc261e229cd1e50b164d18c7fd46f",
-      "sha": "f1378db",
-      "fullSha": "f1378db2965fc261e229cd1e50b164d18c7fd46f",
       "owner": "FBBer",
       "published": "2026-12-25",
       "label": "commit"
