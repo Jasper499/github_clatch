@@ -1,12 +1,32 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-29T21:21:49Z",
+  "savedAt": "2026-12-30T09:07:12Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "6e09c67fd12bb7e9daa1b30acaa1ce8c4f57c3fc",
+  "latestSha": "1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
   "items": [
+    {
+      "title": "Use GitHub tarball URLs for npm 10 npx compatibility",
+      "description": "Use GitHub tarball URLs for npm 10 npx compatibility",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
+      "sha": "1486a1f",
+      "fullSha": "1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
+      "owner": "Travisma2233",
+      "published": "2026-12-30",
+      "label": "commit"
+    },
+    {
+      "title": "Add a cross-platform npx installer for Pi, oh-my-pi and custom skills…",
+      "description": "Add a cross-platform npx installer for Pi, oh-my-pi and custom skills directories (#321)",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e5aeb3dc6574770bc2583bc7c1c03d6510eb202c",
+      "sha": "e5aeb3d",
+      "fullSha": "e5aeb3dc6574770bc2583bc7c1c03d6510eb202c",
+      "owner": "Travisma2233",
+      "published": "2026-12-30",
+      "label": "commit"
+    },
     {
       "title": "Merge pull request #327 from FBBer/fix/star-history-graphql-tests",
       "description": "Merge pull request #327 from FBBer/fix/star-history-graphql-tests\n\ntest(star-history): 修复两项过期测试并将两套用例纳入 CI",
@@ -133,26 +153,6 @@
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/9f169fa086c04aa89d4270ce42eca5d0cebbd398",
       "sha": "9f169fa",
       "fullSha": "9f169fa086c04aa89d4270ce42eca5d0cebbd398",
-      "owner": "FBBer",
-      "published": "2026-12-25",
-      "label": "commit"
-    },
-    {
-      "title": "Merge pull request #316 from FBBer/fix/image2ppt-utf8-baseline",
-      "description": "Merge pull request #316 from FBBer/fix/image2ppt-utf8-baseline\n\ntest(nature-image2ppt): update migration baseline for UTF-8 console output",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/fee6faae3df3e978455928ddc465929fcfb5368d",
-      "sha": "fee6faa",
-      "fullSha": "fee6faae3df3e978455928ddc465929fcfb5368d",
-      "owner": "FBBer",
-      "published": "2026-12-25",
-      "label": "commit"
-    },
-    {
-      "title": "test(nature-image2ppt): align migration baseline with UTF-8 console o…",
-      "description": "test(nature-image2ppt): align migration baseline with UTF-8 console output\n\nPin the two scripts updated in 2bd443a and exercise Chinese file names in both error paths under cp1252. Verified that the same CellSpliceNet PNG and object manifest produce identical package parts and rendered slides on both sides of the encoding change.",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e60a9bbe65cd67482d8ec843712be2a23c7fae81",
-      "sha": "e60a9bb",
-      "fullSha": "e60a9bbe65cd67482d8ec843712be2a23c7fae81",
       "owner": "FBBer",
       "published": "2026-12-25",
       "label": "commit"

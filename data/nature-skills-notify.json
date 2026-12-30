@@ -1,20 +1,30 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-29T21:21:49Z",
+  "changed": true,
+  "fetchedAt": "2026-12-30T09:07:12Z",
   "previousSha": "6e09c67fd12bb7e9daa1b30acaa1ce8c4f57c3fc",
-  "latestSha": "6e09c67fd12bb7e9daa1b30acaa1ce8c4f57c3fc",
+  "latestSha": "1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "Merge pull request #327 from FBBer/fix/star-history-graphql-tests",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/6e09c67fd12bb7e9daa1b30acaa1ce8c4f57c3fc",
-    "sha": "6e09c67",
-    "published": "2026-12-29"
+    "title": "Use GitHub tarball URLs for npm 10 npx compatibility",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
+    "sha": "1486a1f",
+    "published": "2026-12-30"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
+    {
+      "title": "Use GitHub tarball URLs for npm 10 npx compatibility",
+      "sha": "1486a1f",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/1486a1fe39fb175152ec4ee71b093bb4c26b2e41"
+    },
+    {
+      "title": "Add a cross-platform npx installer for Pi, oh-my-pi and custom skills…",
+      "sha": "e5aeb3d",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e5aeb3dc6574770bc2583bc7c1c03d6510eb202c"
+    },
     {
       "title": "Merge pull request #327 from FBBer/fix/star-history-graphql-tests",
       "sha": "6e09c67",
@@ -29,16 +39,6 @@
       "title": "Merge pull request #326 from Yuan1z0825/feat/nature-downloader-campus…",
       "sha": "58efb6b",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/58efb6b443c25ce1e2a1dcbae200986f90310acc"
-    },
-    {
-      "title": "feat(nature-downloader): add campus-IP anti-ban guard and restrict in…",
-      "sha": "f416cec",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f416cecf623fd9007a79ec3219c32bdc3a029914"
-    },
-    {
-      "title": "Merge pull request #317 from zhengqiuyang/fix/audit-svg-import-math",
-      "sha": "ac2fb6a",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ac2fb6a7c7c537ce9e06688393b1fe8b2e3b00ca"
     }
   ]
 }
