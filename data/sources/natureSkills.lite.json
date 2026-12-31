@@ -1,11 +1,11 @@
 {
   "sourceKey": "natureSkills",
-  "savedAt": "2026-12-31T09:36:58Z",
+  "savedAt": "2026-12-31T20:50:13Z",
   "label": "Skills 清单",
   "description": "跟踪 Yuan1z0825/nature-skills：共 17 个技能（最近同步 2026-12-31）",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "d2c70cd48ef7e606acd81ca4a59ed2be50e6a204",
+  "latestSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
   "items": [
     {
       "title": "Yuan1z0825/nature-skills · 仓库总览",
@@ -19,8 +19,8 @@
       "readmeTruncated": false,
       "readmeFile": "README.md",
       "skillCount": 17,
-      "latestSha": "d2c70cd48ef7e606acd81ca4a59ed2be50e6a204",
-      "readmePath": "data/readmes/natureSkills/versions/0602db937296912e1c6fa8eabc2556e5e327c1f911cbe5660302853eb7719ccb.md"
+      "latestSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
+      "readmePath": "data/readmes/natureSkills/versions/0470d066876440e02bb25eab22617a305a1ca6b7c0e71b99d9e727a283bced09.md"
     },
     {
       "title": "nature-academic-search",
@@ -32,7 +32,7 @@
       "author": "",
       "label": "skill",
       "owner": "Yuan1z0825",
-      "readmePath": "data/readmes/natureSkills/versions/3ed327e3e9c56cddfaa0e48ffb3503b1f9e27f917916013798ef57bf8131101a.md"
+      "readmePath": "data/readmes/natureSkills/versions/0811cdd4c21cca218c9dab2b44b3381bb803c368109deb28487eac1be07fc43e.md"
     },
     {
       "title": "nature-citation",
@@ -164,7 +164,7 @@
       "author": "Community contribution, refactored into static/dynamic layers",
       "label": "skill",
       "owner": "Yuan1z0825",
-      "readmePath": "data/readmes/natureSkills/versions/999a5c1b116558133d0389ce6c1bbc3dc9cf5242d1be2870358789769d97a84e.md"
+      "readmePath": "data/readmes/natureSkills/versions/3e43f9ead8a8aa1684334df9dce2e074b3218392afa86a7c64e70ffa928e42f9.md"
     },
     {
       "title": "nature-ref-verifier",

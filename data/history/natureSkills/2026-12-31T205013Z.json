@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-25T110016Z",
-  "day": "2026-11-25",
+  "date": "2026-12-31T205013Z",
+  "day": "2026-12-31",
   "sourceKey": "natureSkills",
-  "savedAt": "2026-11-25T11:00:16Z",
+  "savedAt": "2026-12-31T20:50:13Z",
   "label": "Skills 清单",
-  "description": "跟踪 Yuan1z0825/nature-skills：共 17 个技能（最近同步 2026-11-25）",
+  "description": "跟踪 Yuan1z0825/nature-skills：共 17 个技能（最近同步 2026-12-31）",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "c300047218d1015f3edeeea33a72cd298a7e9de5",
+  "latestSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
   "items": [
     {
       "title": "Yuan1z0825/nature-skills · 仓库总览",
@@ -17,12 +17,12 @@
       "language": "Python",
       "owner": "Yuan1z0825",
       "label": "overview",
-      "published": "2026-11-25",
+      "published": "2026-12-31",
       "readmeTruncated": false,
       "readmeFile": "README.md",
       "skillCount": 17,
-      "latestSha": "c300047218d1015f3edeeea33a72cd298a7e9de5",
-      "readmePath": "data/readmes/natureSkills/versions/5e234b32ab954b75e1f3848abd823b5889955169636ac2b14892a6dd8f782bcd.md"
+      "latestSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
+      "readmePath": "data/readmes/natureSkills/versions/0470d066876440e02bb25eab22617a305a1ca6b7c0e71b99d9e727a283bced09.md"
     },
     {
       "title": "nature-academic-search",
@@ -34,7 +34,7 @@
       "author": "",
       "label": "skill",
       "owner": "Yuan1z0825",
-      "readmePath": "data/readmes/natureSkills/versions/3ed327e3e9c56cddfaa0e48ffb3503b1f9e27f917916013798ef57bf8131101a.md"
+      "readmePath": "data/readmes/natureSkills/versions/0811cdd4c21cca218c9dab2b44b3381bb803c368109deb28487eac1be07fc43e.md"
     },
     {
       "title": "nature-citation",
@@ -70,7 +70,7 @@
       "author": "",
       "label": "skill",
       "owner": "Yuan1z0825",
-      "readmePath": "data/readmes/natureSkills/versions/d57f02ec3fc3a5341819a132df039f192d3beaf5709b57dee552589254ef6b85.md"
+      "readmePath": "data/readmes/natureSkills/versions/bd636d3851d0c3a0cbc1cd734f869000aeff2df26799c18d41a850dc519b37a9.md"
     },
     {
       "title": "nature-experiment-log",
@@ -94,7 +94,7 @@
       "author": "",
       "label": "skill",
       "owner": "Yuan1z0825",
-      "readmePath": "data/readmes/natureSkills/versions/5aefe708a2531c5ddaa8ee74d5155d747e96c0f21a33143d38316b7c5c88ffc4.md"
+      "readmePath": "data/readmes/natureSkills/versions/27a52e6d048677199d036542645fa8c7524e284c3e0cc51cc392acfb05cdbae6.md"
     },
     {
       "title": "nature-literature-pipeline",
@@ -166,7 +166,7 @@
       "author": "Community contribution, refactored into static/dynamic layers",
       "label": "skill",
       "owner": "Yuan1z0825",
-      "readmePath": "data/readmes/natureSkills/versions/999a5c1b116558133d0389ce6c1bbc3dc9cf5242d1be2870358789769d97a84e.md"
+      "readmePath": "data/readmes/natureSkills/versions/3e43f9ead8a8aa1684334df9dce2e074b3218392afa86a7c64e70ffa928e42f9.md"
     },
     {
       "title": "nature-ref-verifier",

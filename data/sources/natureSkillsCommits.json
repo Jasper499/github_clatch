@@ -1,12 +1,32 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-31T09:36:58Z",
+  "savedAt": "2026-12-31T20:50:13Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "d2c70cd48ef7e606acd81ca4a59ed2be50e6a204",
+  "latestSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
   "items": [
+    {
+      "title": "Move Pi and custom installation details into bilingual guides",
+      "description": "Move Pi and custom installation details into bilingual guides",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
+      "sha": "ae4466c",
+      "fullSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
+      "owner": "Travisma2233",
+      "published": "2026-12-31",
+      "label": "commit"
+    },
+    {
+      "title": "Add shared paper reading checks and a local coverage log for four res…",
+      "description": "Add shared paper reading checks and a local coverage log for four research skills",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e09c94ea3fa481b7ab55dc1ff80b7b964b9764d1",
+      "sha": "e09c94e",
+      "fullSha": "e09c94ea3fa481b7ab55dc1ff80b7b964b9764d1",
+      "owner": "Travisma2233",
+      "published": "2026-12-31",
+      "label": "commit"
+    },
     {
       "title": "Update README.md",
       "description": "Update README.md",
@@ -135,26 +155,6 @@
       "fullSha": "89f6331d960dfe3fc19bd2e49feb95b1682b0b97",
       "owner": "ls-wq",
       "published": "2026-12-26",
-      "label": "commit"
-    },
-    {
-      "title": "fix(nature-figure): detect text collisions with zero-width hairline s…",
-      "description": "fix(nature-figure): detect text collisions with zero-width hairline strokes",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/1eeb5ffc61b2ece25aab7198a2df2045c4c41d25",
-      "sha": "1eeb5ff",
-      "fullSha": "1eeb5ffc61b2ece25aab7198a2df2045c4c41d25",
-      "owner": "zhengqiuyang",
-      "published": "2026-12-25",
-      "label": "commit"
-    },
-    {
-      "title": "fix(nature-figure): import math for SVG rotate transforms",
-      "description": "fix(nature-figure): import math for SVG rotate transforms",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/68e8f196ab6022aa6c7991abf2accc991c151317",
-      "sha": "68e8f19",
-      "fullSha": "68e8f196ab6022aa6c7991abf2accc991c151317",
-      "owner": "zhengqiuyang",
-      "published": "2026-12-25",
       "label": "commit"
     }
   ]

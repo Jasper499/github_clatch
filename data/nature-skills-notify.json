@@ -1,20 +1,30 @@
 {
   "changed": true,
-  "fetchedAt": "2026-12-31T09:36:58Z",
-  "previousSha": "c1e0fd6b2407fa0be5bd4ae5709396597d7cef01",
-  "latestSha": "d2c70cd48ef7e606acd81ca4a59ed2be50e6a204",
+  "fetchedAt": "2026-12-31T20:50:13Z",
+  "previousSha": "d2c70cd48ef7e606acd81ca4a59ed2be50e6a204",
+  "latestSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "Update README.md",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/d2c70cd48ef7e606acd81ca4a59ed2be50e6a204",
-    "sha": "d2c70cd",
+    "title": "Move Pi and custom installation details into bilingual guides",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
+    "sha": "ae4466c",
     "published": "2026-12-31"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
+    {
+      "title": "Move Pi and custom installation details into bilingual guides",
+      "sha": "ae4466c",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ae4466cda3e73eeecfe4b52009a5bb227e69fe2b"
+    },
+    {
+      "title": "Add shared paper reading checks and a local coverage log for four res…",
+      "sha": "e09c94e",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e09c94ea3fa481b7ab55dc1ff80b7b964b9764d1"
+    },
     {
       "title": "Update README.md",
       "sha": "d2c70cd",
@@ -29,16 +39,6 @@
       "title": "Use GitHub tarball URLs for npm 10 npx compatibility",
       "sha": "1486a1f",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/1486a1fe39fb175152ec4ee71b093bb4c26b2e41"
-    },
-    {
-      "title": "Add a cross-platform npx installer for Pi, oh-my-pi and custom skills…",
-      "sha": "e5aeb3d",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e5aeb3dc6574770bc2583bc7c1c03d6510eb202c"
-    },
-    {
-      "title": "Merge pull request #327 from FBBer/fix/star-history-graphql-tests",
-      "sha": "6e09c67",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/6e09c67fd12bb7e9daa1b30acaa1ce8c4f57c3fc"
     }
   ]
 }
