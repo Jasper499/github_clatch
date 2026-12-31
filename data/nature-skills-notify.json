@@ -1,20 +1,25 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-30T23:00:04Z",
+  "changed": true,
+  "fetchedAt": "2026-12-31T07:16:15Z",
   "previousSha": "1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
-  "latestSha": "1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
+  "latestSha": "c1e0fd6b2407fa0be5bd4ae5709396597d7cef01",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "Use GitHub tarball URLs for npm 10 npx compatibility",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
-    "sha": "1486a1f",
-    "published": "2026-12-30"
+    "title": "chore: update star history",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/c1e0fd6b2407fa0be5bd4ae5709396597d7cef01",
+    "sha": "c1e0fd6",
+    "published": "2026-12-31"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
+    {
+      "title": "chore: update star history",
+      "sha": "c1e0fd6",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c1e0fd6b2407fa0be5bd4ae5709396597d7cef01"
+    },
     {
       "title": "Use GitHub tarball URLs for npm 10 npx compatibility",
       "sha": "1486a1f",
@@ -34,11 +39,6 @@
       "title": "test(star-history): cover empty GraphQL pages and preserve charts on …",
       "sha": "e037560",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/e0375603859afedc5af2a2bbd30231321a72979a"
-    },
-    {
-      "title": "Merge pull request #326 from Yuan1z0825/feat/nature-downloader-campus…",
-      "sha": "58efb6b",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/58efb6b443c25ce1e2a1dcbae200986f90310acc"
     }
   ]
 }

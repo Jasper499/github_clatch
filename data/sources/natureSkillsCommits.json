@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-30T23:00:04Z",
+  "savedAt": "2026-12-31T07:16:15Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
+  "latestSha": "c1e0fd6b2407fa0be5bd4ae5709396597d7cef01",
   "items": [
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c1e0fd6b2407fa0be5bd4ae5709396597d7cef01",
+      "sha": "c1e0fd6",
+      "fullSha": "c1e0fd6b2407fa0be5bd4ae5709396597d7cef01",
+      "owner": "github-actions",
+      "published": "2026-12-31",
+      "label": "commit"
+    },
     {
       "title": "Use GitHub tarball URLs for npm 10 npx compatibility",
       "description": "Use GitHub tarball URLs for npm 10 npx compatibility",
@@ -143,16 +153,6 @@
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/f8896bc3cd762aedb1cd5297174574ea9e36da18",
       "sha": "f8896bc",
       "fullSha": "f8896bc3cd762aedb1cd5297174574ea9e36da18",
-      "owner": "FBBer",
-      "published": "2026-12-25",
-      "label": "commit"
-    },
-    {
-      "title": "Merge upstream main into fix/nature-figure-title-spacing after #316",
-      "description": "Merge upstream main into fix/nature-figure-title-spacing after #316",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/9f169fa086c04aa89d4270ce42eca5d0cebbd398",
-      "sha": "9f169fa",
-      "fullSha": "9f169fa086c04aa89d4270ce42eca5d0cebbd398",
       "owner": "FBBer",
       "published": "2026-12-25",
       "label": "commit"
