@@ -1,12 +1,22 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-31T07:16:15Z",
+  "savedAt": "2026-12-31T09:36:58Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "c1e0fd6b2407fa0be5bd4ae5709396597d7cef01",
+  "latestSha": "d2c70cd48ef7e606acd81ca4a59ed2be50e6a204",
   "items": [
+    {
+      "title": "Update README.md",
+      "description": "Update README.md",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/d2c70cd48ef7e606acd81ca4a59ed2be50e6a204",
+      "sha": "d2c70cd",
+      "fullSha": "d2c70cd48ef7e606acd81ca4a59ed2be50e6a204",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-31",
+      "label": "commit"
+    },
     {
       "title": "chore: update star history",
       "description": "chore: update star history",
@@ -144,16 +154,6 @@
       "sha": "68e8f19",
       "fullSha": "68e8f196ab6022aa6c7991abf2accc991c151317",
       "owner": "zhengqiuyang",
-      "published": "2026-12-25",
-      "label": "commit"
-    },
-    {
-      "title": "Merge pull request #315 from FBBer/fix/nature-figure-title-spacing",
-      "description": "Merge pull request #315 from FBBer/fix/nature-figure-title-spacing\n\nfix(nature-figure): tighten journal title spacing and audit rendered gaps",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f8896bc3cd762aedb1cd5297174574ea9e36da18",
-      "sha": "f8896bc",
-      "fullSha": "f8896bc3cd762aedb1cd5297174574ea9e36da18",
-      "owner": "FBBer",
       "published": "2026-12-25",
       "label": "commit"
     }
