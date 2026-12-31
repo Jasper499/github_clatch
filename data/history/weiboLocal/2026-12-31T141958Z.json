@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31T141958Z",
+  "day": "2026-12-31",
+  "sourceKey": "weiboLocal",
+  "savedAt": "2026-12-31T14:19:58Z",
+  "label": "同城",
+  "description": "城事/社会民生向热搜（公开接口暂无官方同城榜；2026-12-31，共 2 条，约每 6 小时更新）",
+  "updateFrequency": "every-6h",
+  "fetchedDate": "2026-12-31",
+  "items": [
+    {
+      "title": "跨年文案",
+      "description": "民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88&t=31&band_rank=1&Refer=top",
+      "score": 573205,
+      "owner": "微博同城",
+      "label": "",
+      "category": "民生新闻",
+      "onboardTime": 1798710982
+    },
+    {
+      "title": "126岁老人生日还是元旦",
+      "description": "新 · 民生新闻",
+      "url": "https://s.weibo.com/weibo?q=%23126%E5%B2%81%E8%80%81%E4%BA%BA%E7%94%9F%E6%97%A5%E8%BF%98%E6%98%AF%E5%85%83%E6%97%A6%23&t=31&band_rank=1&Refer=top",
+      "score": 565767,
+      "owner": "微博同城",
+      "label": "新",
+      "category": "民生新闻",
+      "onboardTime": 1798723587
+    }
+  ]
+}
