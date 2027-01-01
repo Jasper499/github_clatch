@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T06:37:47Z",
+  "updatedAt": "2027-01-01T08:59:12Z",
   "periodDays": 7,
   "weekLabel": "2026-12-21 ~ 2026-12-28",
   "githubUpdatedAt": "2026-12-28T07:42:08Z",
   "hackernewsUpdatedAt": "2027-01-01T06:37:47Z",
   "weiboUpdatedAt": "2027-01-01T06:37:15Z",
-  "journalsUpdatedAt": "2026-12-15T21:02:33Z",
+  "journalsUpdatedAt": "2027-01-01T08:59:12Z",
   "natureSkillsUpdatedAt": "2026-12-31T20:57:34Z",
   "scientificSkillsUpdatedAt": "2026-12-31T21:02:25Z",
   "natureSkillsLatestSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
@@ -137,21 +137,21 @@
     },
     "mrm": {
       "label": "Magnetic Resonance in Medicine",
-      "description": "近 45 天 MRM 期刊 MRI 相关论文（2026-10-31 ~ 2026-12-15，共 15 篇，暂无可用 OA PDF 链接）",
+      "description": "近 45 天 MRM 期刊 MRI 相关论文（2026-11-17 ~ 2027-01-01，共 15 篇，暂无可用 OA PDF 链接）",
       "updateFrequency": "biweekly",
       "itemCount": 15
     },
     "tmi": {
       "label": "IEEE Transactions on Medical Imaging",
-      "description": "近 45 天 TMI 期刊 MRI 相关论文（2026-10-31 ~ 2026-12-15，共 9 篇，本地已存 OA PDF 1 篇）",
+      "description": "近 45 天 TMI 期刊 MRI 相关论文（2026-11-17 ~ 2027-01-01，共 6 篇，本地已存 OA PDF 1 篇）",
       "updateFrequency": "biweekly",
-      "itemCount": 9
+      "itemCount": 6
     },
     "media": {
       "label": "Medical Image Analysis",
-      "description": "近 45 天 MedIA 期刊 MRI 相关论文（2026-10-31 ~ 2026-12-15，共 10 篇，本地已存 OA PDF 1 篇）",
+      "description": "近 45 天 MedIA 期刊 MRI 相关论文（2026-11-17 ~ 2027-01-01，共 11 篇，本地已存 OA PDF 1 篇）",
       "updateFrequency": "biweekly",
-      "itemCount": 10
+      "itemCount": 11
     },
     "natureSkills": {
       "label": "Skills 清单",
@@ -207,7 +207,7 @@
       "itemCount": 20
     }
   },
-  "generatedAt": "2027-01-01T06:37:48Z",
-  "journalsPeriod": "2026-10-31 ~ 2026-12-15",
+  "generatedAt": "2027-01-01T08:59:12Z",
+  "journalsPeriod": "2026-11-17 ~ 2027-01-01",
   "chinaDailyUpdatedAt": "2026-12-31T10:15:30Z"
 }

@@ -1,10 +1,24 @@
 {
   "sourceKey": "media",
-  "savedAt": "2026-12-15T21:02:33Z",
+  "savedAt": "2027-01-01T08:59:12Z",
   "label": "Medical Image Analysis",
-  "description": "近 45 天 MedIA 期刊 MRI 相关论文（2026-10-31 ~ 2026-12-15，共 10 篇，本地已存 OA PDF 1 篇）",
+  "description": "近 45 天 MedIA 期刊 MRI 相关论文（2026-11-17 ~ 2027-01-01，共 11 篇，本地已存 OA PDF 1 篇）",
   "updateFrequency": "biweekly",
   "items": [
+    {
+      "title": "PaGeNet: Multiscale pathology and genomic data fusion for predicting HER2-low expression in breast cancer",
+      "description": "Breast cancer, the most prevalent malignancy among women worldwide, requires precise identification of human epidermal growth factor receptor 2 (HER2) expression status for optimal therapeutic decision-making and prognostic evaluation. With recent advances in targeted therapies, patients with HER2-low tumors have emerg…",
+      "url": "https://doi.org/10.1016/j.media.2026.104424",
+      "doi": "10.1016/j.media.2026.104424",
+      "authors": "Junyi Wu, Jiping Wei, Jiaqi Yuan, Qingyin Zhou, et al.",
+      "published": "2027-03-01",
+      "journal": "MedIA",
+      "owner": "MedIA",
+      "isOpenAccess": false,
+      "pdfAvailable": false,
+      "pdfUrl": null,
+      "pdfSourceUrl": ""
+    },
     {
       "title": "FedSTAR: Addressing clinical acquisition heterogeneity for robust federated multimodal brain tumor segmentation",
       "description": "Multimodal brain tumor segmentation benefits from complementary information provided by different MRI modalities. However, in multi-center clinical practice, complete modality acquisition is often unavailable due to variations in scanning protocols, equipment availability, and patient conditions. Such acquisition heter…",
@@ -25,6 +39,34 @@
       "url": "https://doi.org/10.1016/j.media.2026.104420",
       "doi": "10.1016/j.media.2026.104420",
       "authors": "Yingni Wang, Lei Zhang, Chuanhao Zhang, Zhuhao Wang, et al.",
+      "published": "2027-03-01",
+      "journal": "MedIA",
+      "owner": "MedIA",
+      "isOpenAccess": false,
+      "pdfAvailable": false,
+      "pdfUrl": null,
+      "pdfSourceUrl": ""
+    },
+    {
+      "title": "High-fidelity 3D multi-slab diffusion MRI using Slab-shifting for Harmonized 3D Acquisition and Reconstruction with Profile Encoding Networks (SHARPEN)",
+      "description": "MedIA · 2027-03-01",
+      "url": "https://doi.org/10.1016/j.media.2026.104447",
+      "doi": "10.1016/j.media.2026.104447",
+      "authors": "Ziyu Li, Karla L. Miller, Wenchuan Wu",
+      "published": "2027-03-01",
+      "journal": "MedIA",
+      "owner": "MedIA",
+      "isOpenAccess": false,
+      "pdfAvailable": false,
+      "pdfUrl": null,
+      "pdfSourceUrl": ""
+    },
+    {
+      "title": "Personalized 3D myocardial infarct geometry reconstruction from cine MRI for cardiac digital twins",
+      "description": "MedIA · 2027-03-01",
+      "url": "https://doi.org/10.1016/j.media.2026.104433",
+      "doi": "10.1016/j.media.2026.104433",
+      "authors": "Yilin Lyu, Xiaohan Yuan, Mengxiao Wang, Mark Y.Y. Chan, et al.",
       "published": "2027-03-01",
       "journal": "MedIA",
       "owner": "MedIA",
@@ -116,34 +158,6 @@
       "pdfAvailable": true,
       "pdfUrl": "papers/media/10.1016_j.media.2026.104353.pdf",
       "pdfSourceUrl": "https://arxiv.org/pdf/2501.04284"
-    },
-    {
-      "title": "KAMP-Net: Knowledge-aligned Multi-modal Prompt-tuning Network for Prostate Cancer Diagnosis from bpMRI",
-      "description": "Bi-parametric magnetic resonance imaging (bpMRI) is widely used for non-invasive diagnosis of clinically significant prostate cancer (csPCa). Although the Prostate Imaging Reporting and Data System (PI-RADS) standardizes interpretation through structured diagnostic criteria, clinical assessment remains highly operator-…",
-      "url": "https://doi.org/10.1016/j.media.2026.104363",
-      "doi": "10.1016/j.media.2026.104363",
-      "authors": "Yuchen Yuan, Jie Bao, Xiuqi Ge, Libiao Ji, et al.",
-      "published": "2027-02-01",
-      "journal": "MedIA",
-      "owner": "MedIA",
-      "isOpenAccess": true,
-      "pdfAvailable": false,
-      "pdfUrl": null,
-      "pdfSourceUrl": "https://www.sciencedirect.com/science/article/pii/S1361841526004329/pdf"
-    },
-    {
-      "title": "CAHAL: Clinically Applicable resolution enHAncement for Low-resolution MRI scans",
-      "description": "MedIA · 2027-02-01",
-      "url": "https://doi.org/10.1016/j.media.2026.104406",
-      "doi": "10.1016/j.media.2026.104406",
-      "authors": "Sergio Morell-Ortega, Ángela González-Cebrián, Boris Mansencal, Floreal Morandat, et al.",
-      "published": "2027-02-01",
-      "journal": "MedIA",
-      "owner": "MedIA",
-      "isOpenAccess": false,
-      "pdfAvailable": false,
-      "pdfUrl": null,
-      "pdfSourceUrl": ""
     }
   ]
 }
