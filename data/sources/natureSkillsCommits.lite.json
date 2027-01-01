@@ -1,12 +1,32 @@
 {
   "sourceKey": "natureSkillsCommits",
-  "savedAt": "2026-12-31T20:57:34Z",
+  "savedAt": "2027-01-01T08:59:57Z",
   "label": "最近提交",
   "description": "最近 15 条提交动态",
   "updateFrequency": "daily",
   "repo": "Yuan1z0825/nature-skills",
-  "latestSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
+  "latestSha": "912dda8ff4c4fed4f1518a52504cb903bd3c83eb",
   "items": [
+    {
+      "title": "fix(nature-academic-search, nature-citation): export full PubMed page…",
+      "description": "fix(nature-academic-search, nature-citation): export full PubMed page ranges\n\nMEDLINE shortens the last page of a range to the digits that change, so\n&quot;436-44&quot; means 436-444. Both PubMed exports wrote the shortened number as\nthe last page (EP  - 44). Expand it in the MEDLINE converters, and read\nPubMed&#39;s own StartPage/EndPage in nature-citation.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/912dda8ff4c4fed4f1518a52504cb903bd3c83eb",
+      "sha": "912dda8",
+      "fullSha": "912dda8ff4c4fed4f1518a52504cb903bd3c83eb",
+      "owner": "iskhakovzak",
+      "published": "2027-01-01",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/3df8ba81819f71de73496126a9fb39a04e216c2d",
+      "sha": "3df8ba8",
+      "fullSha": "3df8ba81819f71de73496126a9fb39a04e216c2d",
+      "owner": "github-actions",
+      "published": "2027-01-01",
+      "label": "commit"
+    },
     {
       "title": "Move Pi and custom installation details into bilingual guides",
       "description": "Move Pi and custom installation details into bilingual guides",
@@ -135,26 +155,6 @@
       "fullSha": "a9a7921ed026e601d7453761885b68de2aab1a91",
       "owner": "Yuan1z0825",
       "published": "2026-12-28",
-      "label": "commit"
-    },
-    {
-      "title": "chore: update star history",
-      "description": "chore: update star history",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/6ea4342e58661a1947bf598a93a4076214a8d8e8",
-      "sha": "6ea4342",
-      "fullSha": "6ea4342e58661a1947bf598a93a4076214a8d8e8",
-      "owner": "github-actions",
-      "published": "2026-12-28",
-      "label": "commit"
-    },
-    {
-      "title": "docs(nature-paper2word): remove private helper and align with current…",
-      "description": "docs(nature-paper2word): remove private helper and align with current contract",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/89f6331d960dfe3fc19bd2e49feb95b1682b0b97",
-      "sha": "89f6331",
-      "fullSha": "89f6331d960dfe3fc19bd2e49feb95b1682b0b97",
-      "owner": "ls-wq",
-      "published": "2026-12-26",
       "label": "commit"
     }
   ]

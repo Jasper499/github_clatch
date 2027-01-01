@@ -1,20 +1,30 @@
 {
-  "changed": false,
-  "fetchedAt": "2026-12-31T20:57:34Z",
+  "changed": true,
+  "fetchedAt": "2027-01-01T08:59:57Z",
   "previousSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
-  "latestSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
+  "latestSha": "912dda8ff4c4fed4f1518a52504cb903bd3c83eb",
   "repo": "Yuan1z0825/nature-skills",
   "repoUrl": "https://github.com/Yuan1z0825/nature-skills",
   "stars": 0,
   "skillCount": 17,
   "latestCommit": {
-    "title": "Move Pi and custom installation details into bilingual guides",
-    "url": "https://github.com/Yuan1z0825/nature-skills/commit/ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
-    "sha": "ae4466c",
-    "published": "2026-12-31"
+    "title": "fix(nature-academic-search, nature-citation): export full PubMed page…",
+    "url": "https://github.com/Yuan1z0825/nature-skills/commit/912dda8ff4c4fed4f1518a52504cb903bd3c83eb",
+    "sha": "912dda8",
+    "published": "2027-01-01"
   },
   "siteUrl": "https://jasper499.github.io/github_clatch/",
   "recentCommits": [
+    {
+      "title": "fix(nature-academic-search, nature-citation): export full PubMed page…",
+      "sha": "912dda8",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/912dda8ff4c4fed4f1518a52504cb903bd3c83eb"
+    },
+    {
+      "title": "chore: update star history",
+      "sha": "3df8ba8",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/3df8ba81819f71de73496126a9fb39a04e216c2d"
+    },
     {
       "title": "Move Pi and custom installation details into bilingual guides",
       "sha": "ae4466c",
@@ -29,16 +39,6 @@
       "title": "Update README.md",
       "sha": "d2c70cd",
       "url": "https://github.com/Yuan1z0825/nature-skills/commit/d2c70cd48ef7e606acd81ca4a59ed2be50e6a204"
-    },
-    {
-      "title": "chore: update star history",
-      "sha": "c1e0fd6",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c1e0fd6b2407fa0be5bd4ae5709396597d7cef01"
-    },
-    {
-      "title": "Use GitHub tarball URLs for npm 10 npx compatibility",
-      "sha": "1486a1f",
-      "url": "https://github.com/Yuan1z0825/nature-skills/commit/1486a1fe39fb175152ec4ee71b093bb4c26b2e41"
     }
   ]
 }

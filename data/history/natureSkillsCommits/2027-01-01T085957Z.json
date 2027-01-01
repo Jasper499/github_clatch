@@ -1,0 +1,163 @@
+{
+  "date": "2027-01-01T085957Z",
+  "day": "2027-01-01",
+  "sourceKey": "natureSkillsCommits",
+  "savedAt": "2027-01-01T08:59:57Z",
+  "label": "最近提交",
+  "description": "最近 15 条提交动态",
+  "updateFrequency": "daily",
+  "repo": "Yuan1z0825/nature-skills",
+  "latestSha": "912dda8ff4c4fed4f1518a52504cb903bd3c83eb",
+  "items": [
+    {
+      "title": "fix(nature-academic-search, nature-citation): export full PubMed page…",
+      "description": "fix(nature-academic-search, nature-citation): export full PubMed page ranges\n\nMEDLINE shortens the last page of a range to the digits that change, so\n&quot;436-44&quot; means 436-444. Both PubMed exports wrote the shortened number as\nthe last page (EP  - 44). Expand it in the MEDLINE converters, and read\nPubMed&#39;s own StartPage/EndPage in nature-citation.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/912dda8ff4c4fed4f1518a52504cb903bd3c83eb",
+      "sha": "912dda8",
+      "fullSha": "912dda8ff4c4fed4f1518a52504cb903bd3c83eb",
+      "owner": "iskhakovzak",
+      "published": "2027-01-01",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/3df8ba81819f71de73496126a9fb39a04e216c2d",
+      "sha": "3df8ba8",
+      "fullSha": "3df8ba81819f71de73496126a9fb39a04e216c2d",
+      "owner": "github-actions",
+      "published": "2027-01-01",
+      "label": "commit"
+    },
+    {
+      "title": "Move Pi and custom installation details into bilingual guides",
+      "description": "Move Pi and custom installation details into bilingual guides",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
+      "sha": "ae4466c",
+      "fullSha": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
+      "owner": "Travisma2233",
+      "published": "2026-12-31",
+      "label": "commit"
+    },
+    {
+      "title": "Add shared paper reading checks and a local coverage log for four res…",
+      "description": "Add shared paper reading checks and a local coverage log for four research skills",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e09c94ea3fa481b7ab55dc1ff80b7b964b9764d1",
+      "sha": "e09c94e",
+      "fullSha": "e09c94ea3fa481b7ab55dc1ff80b7b964b9764d1",
+      "owner": "Travisma2233",
+      "published": "2026-12-31",
+      "label": "commit"
+    },
+    {
+      "title": "Update README.md",
+      "description": "Update README.md",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/d2c70cd48ef7e606acd81ca4a59ed2be50e6a204",
+      "sha": "d2c70cd",
+      "fullSha": "d2c70cd48ef7e606acd81ca4a59ed2be50e6a204",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-31",
+      "label": "commit"
+    },
+    {
+      "title": "chore: update star history",
+      "description": "chore: update star history",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/c1e0fd6b2407fa0be5bd4ae5709396597d7cef01",
+      "sha": "c1e0fd6",
+      "fullSha": "c1e0fd6b2407fa0be5bd4ae5709396597d7cef01",
+      "owner": "github-actions",
+      "published": "2026-12-31",
+      "label": "commit"
+    },
+    {
+      "title": "Use GitHub tarball URLs for npm 10 npx compatibility",
+      "description": "Use GitHub tarball URLs for npm 10 npx compatibility",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
+      "sha": "1486a1f",
+      "fullSha": "1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
+      "owner": "Travisma2233",
+      "published": "2026-12-30",
+      "label": "commit"
+    },
+    {
+      "title": "Add a cross-platform npx installer for Pi, oh-my-pi and custom skills…",
+      "description": "Add a cross-platform npx installer for Pi, oh-my-pi and custom skills directories (#321)",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e5aeb3dc6574770bc2583bc7c1c03d6510eb202c",
+      "sha": "e5aeb3d",
+      "fullSha": "e5aeb3dc6574770bc2583bc7c1c03d6510eb202c",
+      "owner": "Travisma2233",
+      "published": "2026-12-30",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #327 from FBBer/fix/star-history-graphql-tests",
+      "description": "Merge pull request #327 from FBBer/fix/star-history-graphql-tests\n\ntest(star-history): 修复两项过期测试并将两套用例纳入 CI",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/6e09c67fd12bb7e9daa1b30acaa1ce8c4f57c3fc",
+      "sha": "6e09c67",
+      "fullSha": "6e09c67fd12bb7e9daa1b30acaa1ce8c4f57c3fc",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-29",
+      "label": "commit"
+    },
+    {
+      "title": "test(star-history): cover empty GraphQL pages and preserve charts on …",
+      "description": "test(star-history): cover empty GraphQL pages and preserve charts on missing timestamps\n\nExercise the real argument parser with caching disabled and mock the GraphQL boundary. Namespace script tests for joint pytest collection and run both suites in repository validation.",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/e0375603859afedc5af2a2bbd30231321a72979a",
+      "sha": "e037560",
+      "fullSha": "e0375603859afedc5af2a2bbd30231321a72979a",
+      "owner": "FBBer",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #326 from Yuan1z0825/feat/nature-downloader-campus…",
+      "description": "Merge pull request #326 from Yuan1z0825/feat/nature-downloader-campus-ip-guard\n\nfeat(nature-downloader): add campus-IP anti-ban guard and restrict institutional batching",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/58efb6b443c25ce1e2a1dcbae200986f90310acc",
+      "sha": "58efb6b",
+      "fullSha": "58efb6b443c25ce1e2a1dcbae200986f90310acc",
+      "owner": "Flyme886",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
+    {
+      "title": "feat(nature-downloader): add campus-IP anti-ban guard and restrict in…",
+      "description": "feat(nature-downloader): add campus-IP anti-ban guard and restrict institutional batching",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/f416cecf623fd9007a79ec3219c32bdc3a029914",
+      "sha": "f416cec",
+      "fullSha": "f416cecf623fd9007a79ec3219c32bdc3a029914",
+      "owner": "Flyme886",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #317 from zhengqiuyang/fix/audit-svg-import-math",
+      "description": "Merge pull request #317 from zhengqiuyang/fix/audit-svg-import-math\n\nfix(nature-figure): import math for SVG rotate transforms",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/ac2fb6a7c7c537ce9e06688393b1fe8b2e3b00ca",
+      "sha": "ac2fb6a",
+      "fullSha": "ac2fb6a7c7c537ce9e06688393b1fe8b2e3b00ca",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #318 from zhengqiuyang/fix/collision-audit-hairlin…",
+      "description": "Merge pull request #318 from zhengqiuyang/fix/collision-audit-hairline-strokes\n\nfix(nature-figure): detect text collisions with zero-width hairline strokes",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/2c74463c1c5d7fae1a9619152f49958e03fca70a",
+      "sha": "2c74463",
+      "fullSha": "2c74463c1c5d7fae1a9619152f49958e03fca70a",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-28",
+      "label": "commit"
+    },
+    {
+      "title": "Merge pull request #319 from ls-open/docs/paper2word-sync-current-engine",
+      "description": "Merge pull request #319 from ls-open/docs/paper2word-sync-current-engine\n\ndocs(nature-paper2word): remove private helper and align with current contract",
+      "url": "https://github.com/Yuan1z0825/nature-skills/commit/a9a7921ed026e601d7453761885b68de2aab1a91",
+      "sha": "a9a7921",
+      "fullSha": "a9a7921ed026e601d7453761885b68de2aab1a91",
+      "owner": "Yuan1z0825",
+      "published": "2026-12-28",
+      "label": "commit"
+    }
+  ]
+}
